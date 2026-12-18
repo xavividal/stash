@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>stash · enlaces útiles</title>
+  <meta name="description" content="Colección personal de herramientas y webs útiles, agrupadas por temas.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗃️</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top__inner">
+      <a class="brand" href="./" aria-label="stash, inicio">
+        <span class="brand__mark" aria-hidden="true">🗃️</span>
+        <span class="brand__name">stash</span>
+      </a>
+      <label class="search">
+        <span class="visually-hidden">Buscar</span>
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.06l4.74 4.74-1.4 1.4-4.74-4.74A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+        <input id="q" type="search" placeholder="Buscar herramientas, webs, etiquetas…" autocomplete="off" spellcheck="false">
+        <kbd class="search__kbd" aria-hidden="true">/</kbd>
+      </label>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="side" aria-label="Categorías">
+      <ul id="cats" class="cats"></ul>
+      <div class="tags">
+        <p class="side__title">Etiquetas</p>
+        <div id="tags" class="tags__list"></div>
+      </div>
+    </nav>
+
+    <main id="main" class="main">
+      <p id="summary" class="summary" aria-live="polite"></p>
+      <div id="results"></div>
+      <p id="empty" class="empty" hidden>No hay nada que coincida. Prueba con otra búsqueda.</p>
+    </main>
+  </div>
+
+  <footer class="foot">
+    <p>Una colección personal de enlaces. Los datos están en <a href="data/links.json">data/links.json</a>.</p>
+  </footer>
+</body>
+</html>

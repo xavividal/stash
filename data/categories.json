@@ -1,0 +1,113 @@
+[
+  {
+    "slug": "utilidades",
+    "name": "Utilidades",
+    "icon": "🛠️",
+    "subcategories": [
+      { "slug": "generadores", "name": "Generadores" },
+      { "slug": "pdf", "name": "PDF" },
+      { "slug": "conversores", "name": "Conversores" },
+      { "slug": "descargas", "name": "Descargas" },
+      { "slug": "seguridad", "name": "Seguridad y privacidad" },
+      { "slug": "web", "name": "Web y rendimiento" },
+      { "slug": "productividad", "name": "Productividad" }
+    ]
+  },
+  {
+    "slug": "diseno",
+    "name": "Diseño",
+    "icon": "🎨",
+    "subcategories": [
+      { "slug": "iconos-emoji", "name": "Iconos y emoji" },
+      { "slug": "imagenes", "name": "Bancos de imágenes" },
+      { "slug": "edicion", "name": "Edición de imágenes" },
+      { "slug": "tipografias", "name": "Tipografías" },
+      { "slug": "color", "name": "Color" },
+      { "slug": "avatares", "name": "Avatares e ilustraciones" },
+      { "slug": "diagramas", "name": "Diagramas" },
+      { "slug": "inspiracion", "name": "Inspiración" }
+    ]
+  },
+  {
+    "slug": "ia",
+    "name": "IA",
+    "icon": "🤖",
+    "subcategories": [
+      { "slug": "asistentes", "name": "Asistentes y texto" },
+      { "slug": "imagen", "name": "Imagen y vídeo" },
+      { "slug": "audio", "name": "Voz y música" },
+      { "slug": "plataformas", "name": "Plataformas" }
+    ]
+  },
+  {
+    "slug": "desarrollo",
+    "name": "Desarrollo",
+    "icon": "💻",
+    "subcategories": [
+      { "slug": "herramientas", "name": "Herramientas" },
+      { "slug": "apis", "name": "APIs y datos" },
+      { "slug": "frontend", "name": "Frontend" },
+      { "slug": "go", "name": "Go" },
+      { "slug": "php", "name": "PHP" },
+      { "slug": "rust", "name": "Rust" },
+      { "slug": "javascript", "name": "JavaScript" },
+      { "slug": "erlang", "name": "Erlang" },
+      { "slug": "datos", "name": "Bases de datos" },
+      { "slug": "devops", "name": "DevOps y sistemas" },
+      { "slug": "testing", "name": "Testing" },
+      { "slug": "arquitectura", "name": "Arquitectura" }
+    ]
+  },
+  {
+    "slug": "aprender",
+    "name": "Aprender",
+    "icon": "📚",
+    "subcategories": [
+      { "slug": "cursos", "name": "Cursos y roadmaps" },
+      { "slug": "libros", "name": "Libros" },
+      { "slug": "ciencia", "name": "Ciencia y escritura" }
+    ]
+  },
+  {
+    "slug": "musica",
+    "name": "Música",
+    "icon": "🎵",
+    "subcategories": [
+      { "slug": "plugins", "name": "Plugins y samples" },
+      { "slug": "daw", "name": "DAWs" },
+      { "slug": "teoria", "name": "Teoría y producción" },
+      { "slug": "ambiente", "name": "Sonidos ambientales" },
+      { "slug": "comunidad", "name": "Comunidad y distribución" }
+    ]
+  },
+  {
+    "slug": "foto-video",
+    "name": "Foto y vídeo",
+    "icon": "📷",
+    "subcategories": [
+      { "slug": "fotografia", "name": "Fotografía" },
+      { "slug": "video", "name": "Vídeo" }
+    ]
+  },
+  {
+    "slug": "juegos",
+    "name": "Juegos",
+    "icon": "🎮",
+    "subcategories": [
+      { "slug": "online", "name": "Juegos online" },
+      { "slug": "retro", "name": "Retro" }
+    ]
+  },
+  {
+    "slug": "cine-series",
+    "name": "Cine y series",
+    "icon": "🎬",
+    "subcategories": [{ "slug": "general", "name": "General" }]
+  },
+  {
+    "slug": "curiosidades",
+    "name": "Curiosidades",
+    "icon": "🌍",
+    "subcategories": [{ "slug": "general", "name": "General" }]
+  }
+]

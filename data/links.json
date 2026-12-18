@@ -1,0 +1,4515 @@
+[
+  {
+    "name": "123apps",
+    "url": "https://123apps.com/",
+    "description": "Aplicaciones web para editar, convertir y crear audio, vídeo y PDF",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Anti-Twin",
+    "url": "https://antitwin.org/en/",
+    "description": "Busca y elimina archivos duplicados en el equipo",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Audio Trimmer",
+    "url": "https://audiotrimmer.com/",
+    "description": "Corta archivos MP3 y de audio online",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MiniTools",
+    "url": "https://getminitools.com/",
+    "description": "Colección de herramientas online gratuitas sin registro",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MiniTools Subida Salarial",
+    "url": "https://getminitools.com/es/calculadora-subida-salarial/",
+    "description": "Calculadora del salario neto tras una subida, con IRPF y Seguridad Social",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "mothereff.in HTML entities",
+    "url": "https://mothereff.in/html-entities",
+    "description": "Codifica y decodifica entidades HTML online",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "UnitJuggler",
+    "url": "https://www.unitjuggler.com/index-es.html",
+    "description": "Convertidor de unidades de medida online",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Webatic HTML Entities",
+    "url": "https://www.webatic.com/html-entities-convertor",
+    "description": "Codifica y decodifica entidades HTML de forma rápida en el navegador",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Download Twitter Video",
+    "url": "https://www.downloadtwittervideo.com/es/",
+    "description": "Descarga vídeos de Twitter en formato MP4 o MP3",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "review"
+  },
+  {
+    "name": "iGram",
+    "url": "https://igram.io/es/",
+    "description": "Descarga vídeos, fotos y álbumes de Instagram",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "RedditSave",
+    "url": "https://redditsave.com/",
+    "description": "Descarga vídeos de Reddit con sonido",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RedKetchup Twitter Downloader",
+    "url": "https://redketchup.io/twitter-downloader",
+    "description": "Descargador de vídeos y GIFs de Twitter, servicio cerrado",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "SaveTheVideo",
+    "url": "https://www.savethevideo.com/es/",
+    "description": "Descarga y convierte vídeos online de múltiples plataformas",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SSSlideShare",
+    "url": "https://ssslideshare.com/",
+    "description": "Descarga presentaciones de SlideShare en PPT o PDF",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Transkriptor YouTube Audio Downloader",
+    "url": "https://transkriptor.com/youtube-audio-downloader/",
+    "description": "Descarga el audio de vídeos de YouTube",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "review"
+  },
+  {
+    "name": "Y2Mate",
+    "url": "https://y2mate.nu/en-FzLi/",
+    "description": "Convierte vídeos de YouTube a MP3",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "AppSorteos Equipos",
+    "url": "https://app-sorteos.com/en/apps/random-teams-generator",
+    "description": "Divide una lista en grupos o equipos aleatorios",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Barcode Generator",
+    "url": "http://www.barcode-generator.org/",
+    "description": "Genera códigos de barras online en distintos formatos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Business Name Generator",
+    "url": "https://businessnamegenerator.com/",
+    "description": "Genera ideas de nombres para empresas y negocios",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "CardGuru",
+    "url": "https://cardguru.io/",
+    "description": "Genera números de tarjeta válidos para pruebas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Chiquito Ipsum",
+    "url": "http://www.chiquitoipsum.com/",
+    "description": "Generador de texto de relleno con frases de Chiquito de la Calzada",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Credit Card Generator",
+    "url": "https://ccardgenerator.com/generat-visa-card-numbers.php",
+    "description": "Genera números de tarjeta válidos para pruebas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cálculo de CUIT",
+    "url": "http://www0.unsl.edu.ar/~jolguin/cuit.php?tipo=Varones&dni=12312312&cuit=20-39839489-6&Calcula=Calcula",
+    "description": "Calcula el CUIT argentino a partir del DNI y el sexo",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Códigos QR",
+    "url": "https://www.codigos-qr.com/en/qr-code-generator/",
+    "description": "Generador gratuito de códigos QR sin registro",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Data Gif Maker",
+    "url": "https://datagifmaker.withgoogle.com/",
+    "description": "Crea GIF animados de gráficos a partir de tus datos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Fake Name Generator",
+    "url": "https://www.fakenamegenerator.com",
+    "description": "Genera identidades falsas con nombre, dirección y datos de prueba",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FakeWhats",
+    "url": "https://www.fakewhats.com/generator",
+    "description": "Genera conversaciones falsas de WhatsApp para maquetas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de DNI",
+    "url": "https://generadordni.es/",
+    "description": "Genera números de DNI españoles válidos para pruebas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gridzzly",
+    "url": "http://gridzzly.com/",
+    "description": "Crea papel cuadriculado personalizado para imprimir",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Imgflip",
+    "url": "https://imgflip.com/",
+    "description": "Crea y comparte memes e imágenes divertidas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Imgflip Meme Generator",
+    "url": "https://imgflip.com/memegenerator",
+    "description": "Generador de memes con plantillas populares",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Interview Question Generator",
+    "url": "https://interviewquestiongenerator.com/es-es#",
+    "description": "Genera preguntas de entrevista de trabajo según el puesto",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "LCD/LED Screenshot Generator",
+    "url": "http://avtanski.net/projects/lcd/",
+    "description": "Genera capturas con estilo de pantalla LCD o LED",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Mobilefish htpasswd",
+    "url": "https://www.mobilefish.com/services/htpasswd_generator/htpasswd_generator.php",
+    "description": "Genera ficheros .htpasswd y .htaccess con contraseñas cifradas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Name Generator",
+    "url": "https://www.name-generator.org.uk/",
+    "description": "Generador de nombres aleatorios para personajes y proyectos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "O'RLY Cover Generator",
+    "url": "https://make.orlybooks.com/",
+    "description": "Genera portadas de libros al estilo O'Reilly",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pokécardmaker",
+    "url": "https://pokecardmaker.net/creator",
+    "description": "Editor online para crear cartas Pokémon personalizadas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "QR.io",
+    "url": "https://qr.io/",
+    "description": "Generador de códigos QR personalizables",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RANDOM.ORG",
+    "url": "https://www.random.org/",
+    "description": "Servicio de números aleatorios verdaderos, sorteos y listas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Screenmessage",
+    "url": "https://screenmessage.com/xerr",
+    "description": "Muestra un mensaje a pantalla completa desde una URL",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Star Wars Intro Creator",
+    "url": "https://starwarsintrocreator.kassellabs.io/?ref=redirect#!/BLXcHeNXVC8V0WxZVUxi",
+    "description": "Crea tu propio texto de apertura al estilo Star Wars",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TablesGenerator",
+    "url": "https://www.tablesgenerator.com/markdown_tables",
+    "description": "Generador de tablas Markdown online",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Testing Data Generator",
+    "url": "https://testingdatagenerator.com/",
+    "description": "Genera datos de prueba personalizados para testing",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "UUID Generator",
+    "url": "https://www.uuidgenerator.net/version4",
+    "description": "Genera identificadores UUID versión 4 online",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "iLovePDF",
+    "url": "https://www.ilovepdf.com/",
+    "description": "Herramientas online para unir, dividir y convertir PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "iLovePDF Comprimir",
+    "url": "https://www.ilovepdf.com/compress_pdf",
+    "description": "Comprime archivos PDF reduciendo su tamaño manteniendo la calidad",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MD2PDF",
+    "url": "https://md2pdf.my/",
+    "description": "Convierte Markdown a PDF online, compatible con Notion",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MergedPDF",
+    "url": "https://www.mergedpdf.com/",
+    "description": "Edita y convierte archivos PDF online rápidamente",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Soda PDF Online Tools",
+    "url": "https://www.sodapdf.com/freeonlinetools/",
+    "description": "Herramientas online gratuitas para editar y convertir PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TinyWow",
+    "url": "https://tinywow.com/",
+    "description": "Colección de herramientas gratuitas de PDF, vídeo e imagen",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "AlternativeTo",
+    "url": "https://alternativeto.net/",
+    "description": "Buscador de alternativas a cualquier software y aplicación",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cálculo de despido",
+    "url": "http://www.calculo-despido.com/",
+    "description": "Calculadora de la indemnización por despido en España",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Daily Toast",
+    "url": "https://dailytoast.io/",
+    "description": "Temporizador online para reuniones diarias de equipos ágiles",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ferendum",
+    "url": "https://ferendum.com/en/",
+    "description": "Crea encuestas y votaciones online gratis",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Score7",
+    "url": "https://score7.io/",
+    "description": "Gestor online de torneos, clasificaciones y resultados",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Syncthing",
+    "url": "https://syncthing.net/",
+    "description": "Sincronización continua de archivos entre dispositivos, descentralizada",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Xiuxiuejar",
+    "url": "https://xiuxiuejar.com/inici",
+    "description": "Plataforma en catalán para susurrar y compartir mensajes de forma anónima",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "catalán",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "1time",
+    "url": "https://1time.io/",
+    "description": "Envía contraseñas y archivos mediante un enlace que se destruye tras abrirlo",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OSINT UI",
+    "url": "https://osint-ui.com/",
+    "description": "Laboratorio de inteligencia de fuentes abiertas en el navegador",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PrivacyTools",
+    "url": "https://www.privacytools.io",
+    "description": "Guía de herramientas y software que respetan la privacidad",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TinEye",
+    "url": "https://tineye.com/",
+    "description": "Buscador de imágenes inverso para encontrar el origen de una foto",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Downdetector",
+    "url": "https://downdetector.es/",
+    "description": "Informa de caídas e incidencias de servicios en tiempo real",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Fast.com",
+    "url": "https://fast.com/#",
+    "description": "Test de velocidad de conexión a internet de Netflix",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GTmetrix",
+    "url": "https://gtmetrix.com/",
+    "description": "Analiza la velocidad y el rendimiento de una página web",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PageSpeed Insights",
+    "url": "https://pagespeed.web.dev/",
+    "description": "Analiza el rendimiento de una web con Lighthouse",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rodalies hoy",
+    "url": "https://www.lavanguardia.com/movilidad/rodalies/",
+    "description": "Estado en directo de todas las líneas de Rodalies de Catalunya",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Test My Site",
+    "url": "https://testmysite.withgoogle.com/intl/en-gb",
+    "description": "Test de velocidad y rendimiento de sitios web móviles de Google",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "webhint",
+    "url": "https://webhint.io",
+    "description": "Motor de análisis de buenas prácticas para sitios web",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WebPageTest",
+    "url": "http://www.webpagetest.org/",
+    "description": "Pruebas de rendimiento y optimización de sitios web",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Avatar Maker",
+    "url": "http://avatarmaker.com/",
+    "description": "Crea tu propio avatar personalizado online",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bitmoji",
+    "url": "https://www.bitmoji.com/",
+    "description": "Crea tu avatar personalizado y úsalo como emojis",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ouch",
+    "url": "https://icons8.com/ouch",
+    "description": "Ilustraciones vectoriales gratuitas de Icons8",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PFP Maker",
+    "url": "https://pfpmaker.com/",
+    "description": "Crea y edita fotos de perfil con ayuda de IA",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HexPalette",
+    "url": "https://hexpalette.com",
+    "description": "Generador de paletas de color y laboratorio de colores",
+    "category": "diseno",
+    "subcategory": "color",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "description": "Pizarra colaborativa para dibujar diagramas con aspecto de boceto",
+    "category": "diseno",
+    "subcategory": "diagramas",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SankeyDiagram",
+    "url": "https://www.sankeydiagram.ai/?gbraid=0AAAABAIiCQi-VGzcnpvs05vv80EhSg_DP",
+    "description": "Crea diagramas de Sankey online",
+    "category": "diseno",
+    "subcategory": "diagramas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SequenceDiagram.org",
+    "url": "https://sequencediagram.org/",
+    "description": "Crea diagramas de secuencia UML online",
+    "category": "diseno",
+    "subcategory": "diagramas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "BeFunky",
+    "url": "https://www.befunky.com/es/",
+    "description": "Editor de fotos, collages y diseño gráfico online",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cleanup.pictures",
+    "url": "https://cleanup.pictures/",
+    "description": "Elimina objetos, personas y defectos de las fotos con IA",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Designer",
+    "url": "https://designer.io",
+    "description": "Editor gráfico online de CorelDRAW para diseño rápido",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Fotor",
+    "url": "https://www.fotor.com/es/",
+    "description": "Editor de fotos online con herramientas de retoque y diseño",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hotpot AI",
+    "url": "https://hotpot.ai/tools",
+    "description": "Herramientas de IA para generar arte, mejorar fotos y quitar fondos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "iLoveIMG",
+    "url": "https://www.iloveimg.com/",
+    "description": "Herramientas online para redimensionar, comprimir y editar imágenes",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Inpaint",
+    "url": "https://theinpaint.com/",
+    "description": "Borra objetos no deseados y repara imperfecciones en fotos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "iPiccy",
+    "url": "https://ipiccy.com/",
+    "description": "Editor de imágenes online gratuito para editar y compartir fotos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "LunaPic",
+    "url": "https://www2.lunapic.com/editor/",
+    "description": "Editor de fotos online gratuito con muchos efectos y ajustes",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Photopea",
+    "url": "https://www.photopea.com/",
+    "description": "Editor de imágenes en el navegador similar a Photoshop",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pixlr",
+    "url": "https://pixlr.com/es/",
+    "description": "Editor de fotos online con herramientas de IA y diseño",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Polarr",
+    "url": "https://photoeditor.polarr.co/",
+    "description": "Editor de fotos profesional online con filtros y ajustes",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Removal.AI",
+    "url": "https://removal.ai/",
+    "description": "Quita el fondo de las imágenes automáticamente",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "remove.bg",
+    "url": "https://www.remove.bg/",
+    "description": "Elimina el fondo de imágenes automáticamente",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "review"
+  },
+  {
+    "name": "TextStudio",
+    "url": "https://www.textstudio.com/",
+    "description": "Generador de fuentes y efectos de texto 3D online",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tinkercad",
+    "url": "https://www.tinkercad.com/",
+    "description": "Editor online sencillo de modelado 3D y circuitos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Donger List",
+    "url": "http://dongerlist.com/",
+    "description": "Lista de emoticonos unicode para copiar y pegar",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Emoji Cheat Sheet",
+    "url": "https://www.webfx.com/tools/emoji-cheat-sheet/",
+    "description": "Chuleta de códigos de emoji para GitHub, Slack y más",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Emojipedia",
+    "url": "https://emojipedia.org/",
+    "description": "Enciclopedia con el significado de los emojis",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Flaticon (Freepik)",
+    "url": "https://www.flaticon.com/authors/freepik",
+    "description": "Iconos gratuitos diseñados por Freepik",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Freepik Icons",
+    "url": "https://www.freepik.com/icons",
+    "description": "Banco de iconos vectoriales en SVG y PNG",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Get Emoji",
+    "url": "https://getemoji.com/",
+    "description": "Todos los emojis para copiar y pegar",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "i2Symbol",
+    "url": "http://www.i2symbol.com/emoticons",
+    "description": "Emoticonos y caras de texto para copiar y pegar",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "theSVG",
+    "url": "https://github.com/glincker/thesvg",
+    "description": "Más de 5.600 iconos SVG de marcas listos para usar",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Thiings",
+    "url": "https://www.thiings.co/",
+    "description": "Colección de iconos 3D de objetos cotidianos",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Unicode Full Emoji List",
+    "url": "https://unicode.org/emoji/charts/full-emoji-list.html",
+    "description": "Lista oficial completa de emojis de Unicode",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gratisography",
+    "url": "https://gratisography.com/",
+    "description": "Fotos gratuitas de alta resolución con estilo peculiar",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Kraken Images",
+    "url": "https://krakenimages.com/en/",
+    "description": "Banco de fotos de personas libres de derechos",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Morguefile",
+    "url": "https://morguefile.com/",
+    "description": "Banco de fotografías gratuitas para uso comercial",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pexels",
+    "url": "https://www.pexels.com/",
+    "description": "Banco de fotos y vídeos de stock gratuitos",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "picjumbo",
+    "url": "https://picjumbo.com/",
+    "description": "Banco de fotos de stock gratuitas de alta calidad",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PikWizard",
+    "url": "https://pikwizard.com/",
+    "description": "Banco de fotos de stock gratuitas para uso comercial",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pixabay",
+    "url": "https://pixabay.com/",
+    "description": "Banco de imágenes y vídeos gratuitos libres de derechos",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PNGOcean",
+    "url": "https://www.pngocean.com/",
+    "description": "Banco de PNG e imágenes transparentes gratuitas",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "rawpixel",
+    "url": "https://www.rawpixel.com/",
+    "description": "Banco de imágenes, vectores y mockups PSD gratuitos",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sprite Database",
+    "url": "http://spritedatabase.net/",
+    "description": "Base de datos de sprites de videojuegos clásicos",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "StockVault",
+    "url": "https://www.stockvault.net/",
+    "description": "Banco de fotos, imágenes y vectores gratuitos",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tenor",
+    "url": "https://tenor.com/",
+    "description": "Buscador y teclado de GIFs animados",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Unsplash",
+    "url": "https://unsplash.com/",
+    "description": "Banco de fotografías gratuitas de alta calidad",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Astronomy Picture of the Day",
+    "url": "https://science.nasa.gov/apod/archive/",
+    "description": "Archivo de la imagen astronómica diaria de la NASA",
+    "category": "diseno",
+    "subcategory": "inspiracion",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Simon Stålenhag",
+    "url": "https://www.simonstalenhag.se/index.html",
+    "description": "Galería de ilustraciones retrofuturistas de paisajes con máquinas",
+    "category": "diseno",
+    "subcategory": "inspiracion",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "UI Movement",
+    "url": "https://uimovement.com/",
+    "description": "Inspiración diaria de diseño de interfaces de usuario",
+    "category": "diseno",
+    "subcategory": "inspiracion",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Zoo Portraits",
+    "url": "https://www.yagopartal.com/zoo-portraits/",
+    "description": "Retratos artísticos de animales con datos y curiosidades",
+    "category": "diseno",
+    "subcategory": "inspiracion",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Fonts In Use",
+    "url": "https://fontsinuse.com",
+    "description": "Archivo de ejemplos de tipografías usadas en diseños reales",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Google Fonts",
+    "url": "https://fonts.google.com/",
+    "description": "Catálogo de tipografías libres para usar en la web",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Programming Fonts",
+    "url": "https://app.programmingfonts.org/#agave",
+    "description": "Prueba tipografías de programación en un editor online",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Andrej Karpathy Skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "description": "Fichero CLAUDE.md que mejora el comportamiento de Claude Code según Karpathy",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Compose AI",
+    "url": "https://www.compose.ai/",
+    "description": "Extensión de IA para autocompletar y redactar textos más rápido",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Google Gemini",
+    "url": "https://gemini.google.com/",
+    "description": "Asistente de IA conversacional de Google para texto, código e imágenes",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Insulaia",
+    "url": "https://www.insulaia.com/",
+    "description": "Agente de inteligencia artificial local en español",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "app",
+      "español"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OpenClaw",
+    "url": "https://openclaw.ai/",
+    "description": "Asistente personal de IA de código abierto que ejecuta tareas",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Paraphraser.io Summarizer",
+    "url": "https://www.paraphraser.io/text-summarizer",
+    "description": "Resumidor de textos online basado en IA",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai/",
+    "description": "Buscador conversacional con IA que responde citando las fuentes",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Audimee",
+    "url": "https://www.audimee.com/",
+    "description": "Cantante con IA, cambio de voz y clonación de voz",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FakeYou",
+    "url": "https://fakeyou.com/tts",
+    "description": "Convierte texto en voz imitando voces de famosos y personajes con IA",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Suno",
+    "url": "https://suno.com/",
+    "description": "Genera canciones completas con voz a partir de texto con IA",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TTS Tool",
+    "url": "https://ttstool.com/",
+    "description": "Convierte texto en voz con distintas voces",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ArtCraft",
+    "url": "https://app.getartcraft.com/",
+    "description": "Aplicación de escritorio abierta para crear imágenes y vídeo con IA",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DALL·E mini",
+    "url": "https://huggingface.co/spaces/dalle-mini/dalle-mini",
+    "description": "Genera imágenes a partir de texto con el modelo DALL·E mini en Hugging Face",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Diffuse The Rest",
+    "url": "https://huggingface.co/spaces/huggingface/diffuse-the-rest",
+    "description": "Space de Hugging Face para generar imágenes a partir de dibujos",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DreamStudio",
+    "url": "https://beta.dreamstudio.ai/dream",
+    "description": "Plataforma de generación de imágenes con Stable Diffusion",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Generated Photos Anonymizer",
+    "url": "https://generated.photos/anonymizer",
+    "description": "Genera rostros similares para proteger la identidad en fotos",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Infinite Slop",
+    "url": "https://infiniteslop.ai/",
+    "description": "Generador de imágenes con IA infinito creado por levelsio con fal.ai",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Microsoft Designer",
+    "url": "https://designer.microsoft.com/",
+    "description": "Diseña imágenes y publicaciones gráficas con ayuda de IA de Microsoft",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OpenArt",
+    "url": "https://openart.ai/",
+    "description": "Plataforma para crear y modificar imágenes y vídeos con IA",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RenderNet",
+    "url": "https://rendernet.ai/",
+    "description": "Genera imágenes y vídeos con IA con control detallado de poses y personajes",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Stable Diffusion Online",
+    "url": "https://stablediffusionweb.com/#demo",
+    "description": "Genera imágenes y vídeos con IA a partir de texto en el navegador",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "This Cat Does Not Exist",
+    "url": "https://thiscatdoesnotexist.com/",
+    "description": "Muestra imágenes de gatos inexistentes generadas por IA en cada recarga",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "This Person Does Not Exist",
+    "url": "https://thispersondoesnotexist.com/",
+    "description": "Muestra rostros de personas inexistentes generados por IA en cada recarga",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "This X Does Not Exist",
+    "url": "https://thisxdoesnotexist.com/",
+    "description": "Colección de webs que muestran cosas inexistentes generadas por inteligencia artificial",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/",
+    "description": "Comunidad y plataforma de modelos, datasets y demos de IA",
+    "category": "ia",
+    "subcategory": "plataformas",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com/",
+    "description": "Plataforma de ciencia de datos con datasets, competiciones y notebooks",
+    "category": "ia",
+    "subcategory": "plataformas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tabla periódica de apps de IA",
+    "url": "https://andreaoviedov.com/ia/",
+    "description": "Tabla visual con aplicaciones gratuitas de inteligencia artificial clasificadas por tipo",
+    "category": "ia",
+    "subcategory": "plataformas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Apipheny Free APIs",
+    "url": "https://apipheny.io/free-api/",
+    "description": "Lista de APIs públicas gratuitas sin clave para pruebas",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Chuck Norris API",
+    "url": "https://api.chucknorris.io/",
+    "description": "API gratuita de chistes de Chuck Norris",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RapidAPI",
+    "url": "https://rapidapi.com/",
+    "description": "Marketplace de APIs con documentación y claves de acceso",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Reqres",
+    "url": "https://reqres.in/",
+    "description": "API REST de prueba lista para responder peticiones",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Servei de Mapa Base ICGC",
+    "url": "https://www.icgc.cat/ca/Geoinformacio-i-mapes/Servei-de-Mapa-Base",
+    "description": "Servicio de mapa base del Institut Cartogràfic de Catalunya",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api",
+      "catalán"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SWAPI",
+    "url": "https://swapi.dev/",
+    "description": "API pública con datos del universo de Star Wars",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SWAPI Tech",
+    "url": "https://www.swapi.tech/",
+    "description": "Versión alternativa de la API de Star Wars",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Movie Database",
+    "url": "https://www.themoviedb.org/",
+    "description": "Base de datos colaborativa de cine y series con API pública",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "APIs You Won't Hate",
+    "url": "https://apisyouwonthate.com/",
+    "description": "Comunidad sobre diseño y desarrollo de buenas APIs",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Elegant Objects",
+    "url": "https://www.elegantobjects.org/",
+    "description": "Recursos sobre programación orientada a objetos elegante",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Engineering Levels",
+    "url": "https://levels.patreon.com/",
+    "description": "Guía de niveles y carreras de ingeniería de software",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Raft",
+    "url": "http://thesecretlivesofdata.com/raft/",
+    "description": "Visualización interactiva del algoritmo de consenso Raft",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Refactoring Guru",
+    "url": "https://refactoring.guru/",
+    "description": "Catálogo de patrones de diseño y refactorización con ejemplos",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ROCA",
+    "url": "https://roca-style.org/",
+    "description": "Estilo de arquitectura cliente orientada a recursos para web",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Self-Contained Systems",
+    "url": "https://scs-architecture.org/",
+    "description": "Estilo de arquitectura de sistemas autocontenidos",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "The Twelve-Factor App",
+    "url": "https://12factor.net/",
+    "description": "Metodología de doce factores para aplicaciones SaaS",
+    "category": "desarrollo",
+    "subcategory": "arquitectura",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Dragonfly",
+    "url": "https://www.dragonflydb.io/",
+    "description": "Almacén de datos en memoria compatible con Redis",
+    "category": "desarrollo",
+    "subcategory": "datos",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MySQL EXPLAIN Explained",
+    "url": "https://mysqlexplain.com/",
+    "description": "Guía visual para entender la salida de EXPLAIN en MySQL",
+    "category": "desarrollo",
+    "subcategory": "datos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PouchDB",
+    "url": "https://pouchdb.com",
+    "description": "Base de datos JavaScript que sincroniza con CouchDB",
+    "category": "desarrollo",
+    "subcategory": "datos",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "rqlite",
+    "url": "https://rqlite.io/",
+    "description": "Base de datos relacional distribuida ligera basada en SQLite",
+    "category": "desarrollo",
+    "subcategory": "datos",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SurrealDB",
+    "url": "https://surrealdb.com/",
+    "description": "Base de datos multimodelo distribuida escrita en Rust",
+    "category": "desarrollo",
+    "subcategory": "datos",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TablePlus",
+    "url": "https://tableplus.com/",
+    "description": "Cliente nativo para gestionar bases de datos relacionales",
+    "category": "desarrollo",
+    "subcategory": "datos",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "alwaysdata",
+    "url": "https://www.alwaysdata.com/",
+    "description": "Hosting web con administración flexible y planes gratuitos",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Caddy",
+    "url": "https://caddyserver.com/",
+    "description": "Servidor web con HTTPS automático",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "cdmon",
+    "url": "https://www.cdmon.com/ca/",
+    "description": "Hosting, dominios y correo profesional en catalán",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "catalán"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cronhub Crontab",
+    "url": "https://crontab.cronhub.io/",
+    "description": "Generador de expresiones cron con explicación legible",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "dwm",
+    "url": "http://dwm.suckless.org",
+    "description": "Gestor de ventanas dinámico minimalista para Linux de suckless",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Let's Encrypt",
+    "url": "https://letsencrypt.org/",
+    "description": "Autoridad certificadora que emite certificados SSL/TLS gratuitos",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Mole",
+    "url": "https://github.com/tw93/Mole",
+    "description": "App para limpiar y optimizar macOS en profundidad",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rufus",
+    "url": "https://rufus.ie/es/",
+    "description": "Crea unidades USB arrancables fácilmente",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ShellCheck",
+    "url": "https://www.shellcheck.net/",
+    "description": "Analiza scripts de shell y detecta errores comunes",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Vim Cheat Sheet",
+    "url": "https://vim.rtorr.com/lang/es_es/",
+    "description": "Chuleta de comandos de Vim en español",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Vim Cheat Sheet",
+    "url": "https://vim.rtorr.com/",
+    "description": "Chuleta de comandos de Vim en inglés",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Awesome Erlang",
+    "url": "https://github.com/drobakowski/awesome-erlang",
+    "description": "Lista curada de librerías y recursos de Erlang",
+    "category": "desarrollo",
+    "subcategory": "erlang",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "amCharts",
+    "url": "https://www.amcharts.com/",
+    "description": "Librería JavaScript de gráficos, mapas y diagramas de Gantt",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Animate.css",
+    "url": "https://animate.style/",
+    "description": "Biblioteca CSS de animaciones listas para usar",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Appscope",
+    "url": "https://appsco.pe/",
+    "description": "Catálogo de ejemplos de aplicaciones web progresivas",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Bootstrap Build",
+    "url": "https://bootstrap.build/app",
+    "description": "Constructor online de temas para Bootstrap 5",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bootstrap Build",
+    "url": "https://bootstrap.build/",
+    "description": "Constructor online de temas y plantillas Bootstrap",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bulma",
+    "url": "https://bulma.io/",
+    "description": "Framework CSS moderno basado en Flexbox",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Can I Include",
+    "url": "https://caninclude.onrender.com/",
+    "description": "Comprueba qué elementos HTML pueden incluirse dentro de otros",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Chart.js",
+    "url": "https://www.chartjs.org/",
+    "description": "Librería JavaScript de código abierto para gráficos en HTML5",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "CSS Loaders",
+    "url": "https://cssloaders.github.io/",
+    "description": "Colección de spinners y loaders hechos en CSS",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Framework7",
+    "url": "http://framework7.io/",
+    "description": "Framework para crear apps iOS, Android y escritorio con HTML",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Framework7",
+    "url": "https://framework7.io/",
+    "description": "Framework para crear apps iOS, Android y escritorio con HTML",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Front-End Checklist",
+    "url": "https://frontendchecklist.io/",
+    "description": "Lista de comprobación de buenas prácticas para el frontend web",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Lit",
+    "url": "https://lit.dev/",
+    "description": "Librería para crear web components rápidos y ligeros",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Material UI",
+    "url": "https://mui.com/material-ui/",
+    "description": "Librería de componentes React que implementa Material Design",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Materialize",
+    "url": "https://materializecss.com/",
+    "description": "Framework CSS basado en Material Design",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "mini.css",
+    "url": "https://minicss.org/",
+    "description": "Framework CSS minimalista y responsive",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "review"
+  },
+  {
+    "name": "MobileUI",
+    "url": "https://mobileui.github.io/",
+    "description": "Componentes de interfaz para aplicaciones web móviles",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Mobirise",
+    "url": "https://mobirise.com/bootstrap-builder/",
+    "description": "Constructor de sitios web con Bootstrap sin código",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PaperCSS",
+    "url": "https://www.getpapercss.com/",
+    "description": "Framework CSS con estilo dibujado a mano",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PurgeCSS",
+    "url": "https://purgecss.com/#sponsors-%F0%9F%A5%B0",
+    "description": "Elimina el CSS sin usar de tus proyectos",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "reveal.js",
+    "url": "https://revealjs.com/#/1",
+    "description": "Framework HTML para crear presentaciones en el navegador",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Skeleton",
+    "url": "http://getskeleton.com/",
+    "description": "Boilerplate CSS responsive minimalista",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Spectre.css",
+    "url": "https://github.com/picturepan2/spectre",
+    "description": "Framework CSS ligero y responsive",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "URL-encoder for SVG",
+    "url": "https://yoksel.github.io/url-encoder/",
+    "description": "Codifica SVG para usarlo en URLs de CSS",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Vite",
+    "url": "https://vite.dev/",
+    "description": "Herramienta de desarrollo y empaquetado frontend rápida",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Vue Native",
+    "url": "https://vue-native.io/",
+    "description": "Framework para crear apps móviles nativas con Vue.js",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "What CSS length unit",
+    "url": "https://whatunit.com/",
+    "description": "Guía interactiva para elegir la unidad de longitud CSS adecuada",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "µJS",
+    "url": "https://mujs.org/",
+    "description": "Librería ligera de navegación AJAX para webs",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "approf",
+    "url": "https://github.com/moderato-app/approf",
+    "description": "App nativa de macOS para analizar perfiles de rendimiento de Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Awesome Go",
+    "url": "https://go.libhunt.com/",
+    "description": "Catálogo de librerías Go con estadísticas de LibHunt",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Better Go Playground",
+    "url": "https://goplay.tools/",
+    "description": "Playground online para ejecutar y compartir código Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bombardier",
+    "url": "https://github.com/codesenberg/bombardier",
+    "description": "Herramienta rápida de benchmarking HTTP escrita en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "cyclop",
+    "url": "https://github.com/bkielbasa/cyclop",
+    "description": "Linter que mide la complejidad ciclomática en código Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ddd-go",
+    "url": "https://github.com/xavividal/ddd-go",
+    "description": "Aplicación de ejemplo en Go con Domain Driven Design",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Echo",
+    "url": "https://echo.labstack.com",
+    "description": "Framework web de Go minimalista y de alto rendimiento",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Fiber",
+    "url": "https://gofiber.io/",
+    "description": "Framework web para Go inspirado en Express",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "gcvis",
+    "url": "https://github.com/davecheney/gcvis",
+    "description": "Visualiza en tiempo real las trazas del recolector de basura de Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Go libraries",
+    "url": "https://golanglibs.com/",
+    "description": "Directorio de librerías y paquetes para Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Go Optimization Guide",
+    "url": "https://goperf.dev/",
+    "description": "Guía de optimización de rendimiento para programas en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "go-swagger-gen",
+    "url": "https://github.com/smacker/go-swagger-gen",
+    "description": "Genera especificaciones Swagger a partir de código fuente Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "go-tools (Staticcheck)",
+    "url": "https://github.com/dominikh/go-tools",
+    "description": "Herramientas de análisis estático para Go, incluido Staticcheck",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "gocyclo",
+    "url": "https://github.com/fzipp/gocyclo",
+    "description": "Calcula la complejidad ciclomática de funciones en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "godepgraph",
+    "url": "https://github.com/kisielk/godepgraph",
+    "description": "Genera grafos de dependencias entre paquetes de Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GoFr",
+    "url": "https://gofr.dev/",
+    "description": "Framework de Go con opiniones para crear microservicios",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Golang Example",
+    "url": "https://golangexample.com/",
+    "description": "Colección de ejemplos y proyectos en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "goreload",
+    "url": "https://github.com/acoshift/goreload",
+    "description": "Recarga automática de programas Go durante el desarrollo",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gorilla",
+    "url": "https://gorilla.github.io/",
+    "description": "Toolkit web de Go con router, sesiones y websockets",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "gotest",
+    "url": "https://github.com/rakyll/gotest",
+    "description": "Wrapper de go test que muestra la salida con colores",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hugo",
+    "url": "https://gohugo.io/",
+    "description": "Generador de sitios estáticos rápido escrito en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Kiwi",
+    "url": "https://kiwi.sdslabs.co/",
+    "description": "Base de datos clave-valor ligera escrita en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [],
+    "status": "dead"
+  },
+  {
+    "name": "Macaron",
+    "url": "https://go-macaron.com/",
+    "description": "Framework web modular y productivo para Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "NilAway",
+    "url": "https://github.com/uber-go/nilaway",
+    "description": "Análisis estático de Uber para detectar nil panics en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "pkg.go.dev",
+    "url": "https://pkg.go.dev/",
+    "description": "Buscador de paquetes y documentación de módulos Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PTerm",
+    "url": "https://pterm.sh/#/",
+    "description": "Librería Go para embellecer la salida de consola",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Surf",
+    "url": "https://surf.readthedocs.io/",
+    "description": "Librería Go para navegación web programática con estado",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Task",
+    "url": "https://taskfile.dev/",
+    "description": "Ejecutor de tareas y alternativa a Make, escrito en Go",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Wails",
+    "url": "https://wails.io/",
+    "description": "Framework para crear aplicaciones de escritorio con Go y tecnologías web",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Watermill",
+    "url": "https://watermill.io/",
+    "description": "Librería Go para construir aplicaciones dirigidas por eventos",
+    "category": "desarrollo",
+    "subcategory": "go",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ASCII Table",
+    "url": "https://www.asciitable.com/",
+    "description": "Tabla de caracteres ASCII con códigos HTML, octal y hex",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "cuid",
+    "url": "http://usecuid.org/",
+    "description": "Generador de identificadores únicos resistentes a colisiones",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DevDocs",
+    "url": "https://devdocs.io/",
+    "description": "Documentación de APIs de múltiples lenguajes en un solo sitio",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FreeFormatter XML Formatter",
+    "url": "https://www.freeformatter.com/xml-formatter.html#before-output",
+    "description": "Formatea y embellece XML online",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Google Static Markers",
+    "url": "https://www.birdtheme.org/useful/staticmarkers.html",
+    "description": "Generador de marcadores para la API de mapas estáticos de Google",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HTML Arrows",
+    "url": "https://www.toptal.com/designers/htmlarrows/",
+    "description": "Referencia de símbolos, entidades y códigos de caracteres HTML",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HTTP Cats",
+    "url": "https://http.cat/",
+    "description": "Códigos de estado HTTP ilustrados con imágenes de gatos",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HTTP.dev",
+    "url": "https://http.dev/",
+    "description": "Referencia sobre el protocolo HTTP, códigos de estado y cabeceras",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "httpstatuses",
+    "url": "https://httpstatuses.com/404",
+    "description": "Referencia de códigos de estado HTTP con descripciones",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "iHateRegex",
+    "url": "https://ihateregex.io",
+    "description": "Cheatsheet y herramienta para entender, probar y compartir expresiones regulares",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "IT Tools",
+    "url": "https://it-tools.tech/",
+    "description": "Colección de herramientas online útiles para desarrolladores",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSON ABC",
+    "url": "https://novicelab.org/jsonabc/",
+    "description": "Ordena alfabéticamente las claves de un JSON",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSON Crack",
+    "url": "https://jsoncrack.com/",
+    "description": "Visualizador de JSON como grafos interactivos",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSON Data AI",
+    "url": "https://www.jsondataai.com/",
+    "description": "Herramienta con IA para generar y trabajar con datos JSON",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSON Formatter & Validator",
+    "url": "https://jsonformatter.curiousconcept.com/#",
+    "description": "Formatea y valida JSON online",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSON Hero",
+    "url": "https://jsonhero.io/",
+    "description": "Visor de JSON con navegación y vistas enriquecidas",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSON Sorter",
+    "url": "https://codeshack.io/json-sorter/",
+    "description": "Ordena claves y valores de JSON online",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Markdown Cheat Sheet",
+    "url": "https://www.markdownguide.org/cheat-sheet/",
+    "description": "Chuleta con la sintaxis básica y extendida de Markdown",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OneCompiler",
+    "url": "https://onecompiler.com/",
+    "description": "Compilador online para escribir, ejecutar y compartir código en muchos lenguajes",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ParseHub",
+    "url": "https://www.parsehub.com/",
+    "description": "Herramienta de web scraping visual sin programar",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "regex101",
+    "url": "https://regex101.com/",
+    "description": "Probador y depurador online de expresiones regulares con explicación",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ReqBin",
+    "url": "https://reqbin.com/",
+    "description": "Herramienta online para probar peticiones a APIs",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "XML to Go Converter",
+    "url": "https://jsonformatter.org/xml-to-go",
+    "description": "Convierte XML en estructuras Go online",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "awesome-nodejs",
+    "url": "https://github.com/sindresorhus/awesome-nodejs",
+    "description": "Lista curada de paquetes y recursos para Node.js",
+    "category": "desarrollo",
+    "subcategory": "javascript",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "D3.js",
+    "url": "https://d3js.org/",
+    "description": "Biblioteca JavaScript para visualizaciones de datos interactivas",
+    "category": "desarrollo",
+    "subcategory": "javascript",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Three.js",
+    "url": "https://threejs.org/",
+    "description": "Biblioteca JavaScript para gráficos 3D en el navegador",
+    "category": "desarrollo",
+    "subcategory": "javascript",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "3v4l",
+    "url": "https://3v4l.org/",
+    "description": "Ejecuta código PHP online en cientos de versiones a la vez",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "AcmePHP",
+    "url": "https://github.com/acmephp/acmephp",
+    "description": "Cliente PHP del protocolo ACME para certificados Let's Encrypt",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Amp",
+    "url": "https://amphp.org/",
+    "description": "Librería PHP para programación asíncrona y concurrencia",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Buggregator",
+    "url": "https://github.com/buggregator/server",
+    "description": "Servidor ligero para depurar aplicaciones PHP: logs, excepciones y dumps",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Codeception",
+    "url": "https://codeception.com/",
+    "description": "Framework de testing PHP para pruebas unitarias, funcionales y end-to-end",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Deployer",
+    "url": "https://deployer.org/",
+    "description": "Herramienta de despliegue para aplicaciones PHP",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FrankenPHP",
+    "url": "https://frankenphp.dev/",
+    "description": "Servidor de aplicaciones PHP moderno basado en Caddy",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Magallanes",
+    "url": "https://www.magephp.com/",
+    "description": "Herramienta de despliegue automatizado para proyectos PHP",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Mago",
+    "url": "https://mago.carthage.software/",
+    "description": "Linter, formateador y analizador estático para PHP escrito en Rust",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "NativePHP",
+    "url": "https://nativephp.com/",
+    "description": "Crea aplicaciones nativas de escritorio y móvil usando PHP",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OnlinePHP",
+    "url": "https://onlinephp.io/",
+    "description": "Sandbox para ejecutar código PHP online desde el navegador",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OpenSwoole",
+    "url": "https://openswoole.com/",
+    "description": "Servidor PHP con E/S asíncrona, corrutinas y fibers",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PHP Benchmarks",
+    "url": "http://www.phpbenchmarks.com/en/",
+    "description": "Comparativa de rendimiento de frameworks y versiones de PHP",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PHP Sadness",
+    "url": "http://phpsadness.com/",
+    "description": "Colección de rarezas y problemas de diseño del lenguaje PHP",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PHP.Watch",
+    "url": "https://php.watch/",
+    "description": "Noticias, RFCs y cambios próximos de las versiones de PHP",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rector",
+    "url": "https://getrector.com/",
+    "description": "Herramienta para actualizar y refactorizar código PHP automáticamente",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rector (GitHub)",
+    "url": "https://github.com/rectorphp/rector",
+    "description": "Repositorio de Rector para actualizar y refactorizar código PHP",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Semver Checker",
+    "url": "https://semver.madewithlove.com/",
+    "description": "Comprueba qué versiones cumple una restricción semver de Composer",
+    "category": "desarrollo",
+    "subcategory": "php",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "crates.io",
+    "url": "https://crates.io/",
+    "description": "Registro oficial de paquetes de Rust",
+    "category": "desarrollo",
+    "subcategory": "rust",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tokio",
+    "url": "https://tokio.rs/",
+    "description": "Runtime asíncrono para Rust",
+    "category": "desarrollo",
+    "subcategory": "rust",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cucumber",
+    "url": "https://cucumber.io/",
+    "description": "Herramienta de testing BDD con especificaciones en lenguaje natural",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cypress",
+    "url": "https://www.cypress.io/",
+    "description": "Framework de testing end-to-end para aplicaciones web en JavaScript",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cypress Cheat Sheet",
+    "url": "https://cheatography.com/aiqbal/cheat-sheets/cypress-io/pdf/",
+    "description": "Chuleta de comandos de Cypress para testing end-to-end",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "online"
+    ],
+    "status": "review"
+  },
+  {
+    "name": "Ginkgo",
+    "url": "https://onsi.github.io/ginkgo/",
+    "description": "Framework de testing BDD para Go",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Katalon",
+    "url": "https://katalon.com/web-testing",
+    "description": "Plataforma de testing web automatizado con grabación",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MockServer",
+    "url": "https://www.mock-server.com/",
+    "description": "Servidor para simular y verificar APIs HTTP en pruebas",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "mountebank",
+    "url": "http://www.mbtest.org/",
+    "description": "Herramienta de dobles de prueba sobre la red para servicios",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Puppeteer",
+    "url": "https://pptr.dev",
+    "description": "Biblioteca Node.js para controlar Chrome y automatizar pruebas del navegador",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Blockchain Demo",
+    "url": "https://anders.com/blockchain/",
+    "description": "Demo visual e interactiva de cómo funciona una blockchain",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Blockchain Demo",
+    "url": "https://blockchaindemo.io/",
+    "description": "Demostración visual de la tecnología blockchain",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Blockchain Demo: Claves",
+    "url": "https://anders.com/blockchain/public-private-keys/blockchain.html",
+    "description": "Demo de claves públicas, privadas y firmas en blockchain",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Blockchain Demo: Hash",
+    "url": "https://andersbrownworth.com/blockchain/hash",
+    "description": "Demo interactiva de cómo funciona un hash SHA-256",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Diode",
+    "url": "https://www.withdiode.com/",
+    "description": "Simulador para diseñar, programar y simular hardware electrónico",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Estilector",
+    "url": "http://www.estilector.com/",
+    "description": "Programa de ayuda a la redacción de textos académicos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GeoGebra",
+    "url": "https://www.geogebra.org/?lang=es-ES",
+    "description": "Herramientas matemáticas gratuitas de geometría, álgebra y cálculo",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SciSpace",
+    "url": "https://scispace.com/",
+    "description": "Plataforma para descubrir, leer y publicar artículos científicos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Scribbr",
+    "url": "https://www.scribbr.com/",
+    "description": "Servicios y guías para redactar trabajos académicos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "A Tour of Go",
+    "url": "https://go.dev/tour/",
+    "description": "Tutorial interactivo oficial para aprender Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Algorithms with Go",
+    "url": "https://algorithmswithgo.com/",
+    "description": "Curso para aprender algoritmos y estructuras de datos con Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprehensive Rust",
+    "url": "https://google.github.io/comprehensive-rust/welcome.html",
+    "description": "Curso de Rust de Google para aprender el lenguaje",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Docker Curriculum",
+    "url": "https://docker-curriculum.com/",
+    "description": "Tutorial de Docker para principiantes",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Erlang by Example",
+    "url": "http://erlangbyexample.org/",
+    "description": "Aprende Erlang con ejemplos prácticos y breves",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Go Concurrency Rocks",
+    "url": "https://www.concurrency.rocks/",
+    "description": "Guía para aprender concurrencia en Go con ejemplos",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Go Web Examples",
+    "url": "https://gowebexamples.com/",
+    "description": "Ejemplos prácticos para crear aplicaciones web con Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "How to GraphQL",
+    "url": "https://www.howtographql.com/",
+    "description": "Tutorial completo para aprender GraphQL",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "javascript.info",
+    "url": "https://javascript.info/",
+    "description": "Tutorial moderno y completo de JavaScript",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JS: The Right Way",
+    "url": "http://jstherightway.org/",
+    "description": "Guía de buenas prácticas y recursos para JavaScript",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "KodeKloud Kubernetes",
+    "url": "https://kodekloud.com/learning-path/kubernetes",
+    "description": "Ruta de aprendizaje de Kubernetes con laboratorios",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Learn You Some Erlang",
+    "url": "https://learnyousomeerlang.com/",
+    "description": "Libro online para aprender Erlang paso a paso",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Makefile Tutorial",
+    "url": "http://makefiletutorial.com/",
+    "description": "Tutorial por ejemplos para aprender Makefiles",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Modern JavaScript by Example",
+    "url": "https://www.modernjsbyexample.net/",
+    "description": "Aprende JavaScript moderno mediante ejemplos prácticos",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PHP: The Right Way",
+    "url": "https://phptherightway.com/",
+    "description": "Guía de buenas prácticas para programar en PHP",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Programming Idioms",
+    "url": "https://programming-idioms.org/",
+    "description": "Comparador de idiomas de programación entre lenguajes como Go y Rust",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "roadmap.sh",
+    "url": "https://roadmap.sh/",
+    "description": "Hojas de ruta para aprender cada tecnología y rol de desarrollo",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rosetta Code",
+    "url": "https://rosettacode.org/",
+    "description": "Soluciones a las mismas tareas en múltiples lenguajes de programación",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rust by Example",
+    "url": "https://rustbyexample.io/",
+    "description": "Aprende Rust mediante ejemplos de código ejecutables",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rust By Example Extended",
+    "url": "https://rust-by-example-ext.com/",
+    "description": "Edición ampliada de Rust by Example con ejercicios",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Techie Delight",
+    "url": "https://www.techiedelight.com/",
+    "description": "Problemas de algoritmos y estructuras de datos para entrevistas",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Things I wish I knew",
+    "url": "https://things-i-wish-i-knew.com/",
+    "description": "Consejos que a muchos programadores les habría gustado saber al empezar",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tour of Rust",
+    "url": "https://tourofrust.com/",
+    "description": "Tutorial interactivo para aprender Rust paso a paso",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Unexpected Go",
+    "url": "https://unexpected-go.com/",
+    "description": "Colección de comportamientos inesperados y curiosidades del lenguaje Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "XSS Game",
+    "url": "https://xss-game.appspot.com/",
+    "description": "Juego de Google para aprender a explotar vulnerabilidades XSS",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "YourBasic Go",
+    "url": "https://yourbasic.org/golang/",
+    "description": "Guía práctica con tutoriales y ejemplos para aprender Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "BNE Digital",
+    "url": "https://bnedigital.bne.es/",
+    "description": "Biblioteca digital de la Biblioteca Nacional de España",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Free Programming Books",
+    "url": "https://github.com/EbookFoundation/free-programming-books",
+    "description": "Lista de libros gratuitos de programación en muchos idiomas",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GoalKicker",
+    "url": "https://books.goalkicker.com/",
+    "description": "Libros gratuitos de programación en PDF para muchos lenguajes",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Hola Ebook",
+    "url": "https://www.holaebook.com/",
+    "description": "Biblioteca de libros gratis en formato ePub y PDF",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "español"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OpenLibra",
+    "url": "https://openlibra.com/",
+    "description": "Biblioteca de libros gratuitos sobre informática y tecnología en español",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "dead"
+  },
+  {
+    "name": "Packt Free Learning",
+    "url": "https://www.packtpub.com/packt/offers/free-learning",
+    "description": "Un ebook técnico gratuito diario de la editorial Packt",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/",
+    "description": "Biblioteca digital de libros de dominio público gratuitos",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Defonic",
+    "url": "http://defonic.com/",
+    "description": "Generador de ruido ambiental configurable para concentrarse o relajarse",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Nature Sounds For Me",
+    "url": "http://naturesoundsfor.me/es",
+    "description": "Sonidos de la naturaleza para escuchar y descargar",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Noisli",
+    "url": "https://noisli.com",
+    "description": "Generador de sonidos ambientales y ruido para concentrarse",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "review"
+  },
+  {
+    "name": "Rainbow Hunt",
+    "url": "https://rainbowhunt.com/",
+    "description": "Simulador de lluvia y generador de sonido para dormir o estudiar",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RainbowHunt Light Rain",
+    "url": "https://rainbowhunt.com/light.html",
+    "description": "Simulador de lluvia ligera con sonido relajante",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tapedeck",
+    "url": "https://www.tapedeck.org/",
+    "description": "Reproductor web de ambiente nostálgico con sonido de cinta de casete",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ditto Music",
+    "url": "https://dittomusic.com/",
+    "description": "Servicio de distribución de música a plataformas de streaming",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Linux Audio Plugin Development",
+    "url": "https://linuxaudio.dev/",
+    "description": "Comunidad y recursos para desarrollar plugins de audio en Linux",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "r/MusicInTheMaking",
+    "url": "https://www.reddit.com/r/MusicInTheMaking/",
+    "description": "Comunidad de Reddit para colaborar con otros músicos en proyectos",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Radiooooo",
+    "url": "https://radiooooo.com/",
+    "description": "Radio que reproduce música de cualquier país y década",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TuneCore",
+    "url": "https://www.tunecore.com/",
+    "description": "Servicio para distribuir música en plataformas de streaming y cobrar royalties",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "DSP Ports JSFX",
+    "url": "https://github.com/chmaha/DSP-Ports-JSFX",
+    "description": "Repositorio de ReaPack con efectos DSP portados a JSFX para REAPER",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSFX para Reaper",
+    "url": "https://github.com/JoepVanlier/JSFX",
+    "description": "Colección de efectos y scripts JSFX para Reaper",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Paketti",
+    "url": "https://esaruoho.github.io/paketti-manual/",
+    "description": "Manual de Paketti, conjunto de herramientas y scripts para Renoise",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "ReaPack",
+    "url": "https://reapack.com/",
+    "description": "Gestor de paquetes para instalar scripts y extensiones en REAPER",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "ReaPack Repositories",
+    "url": "https://reapack.com/repos",
+    "description": "Lista de repositorios de ReaPack con scripts y extensiones para REAPER",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Simple Pianoroll",
+    "url": "https://www.renoise.com/tools/simple-pianoroll",
+    "description": "Herramienta de piano roll sencilla para Renoise",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tukan Studios Plugins",
+    "url": "https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS",
+    "description": "Plugins JSFX gratuitos para REAPER de Tukan Studios",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Audio Plugins for Free",
+    "url": "https://www.audiopluginsforfree.com/",
+    "description": "Directorio de plugins VST y de audio gratuitos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Free VST Plugins",
+    "url": "https://bedroomproducersblog.com/free-vst-plugins/",
+    "description": "Listado de plugins VST gratuitos de Bedroom Producers Blog",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Full Bucket Music",
+    "url": "https://www.fullbucket.de/music/",
+    "description": "Plugins y samples gratuitos de Full Bucket Music, sobre todo sintetizadores",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Full Bucket Plugs 3",
+    "url": "https://fullbucket.bandcamp.com/album/plugs-3",
+    "description": "Álbum de Bandcamp con plugins y samples de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Looperman Acapellas",
+    "url": "https://www.looperman.com/acapellas",
+    "description": "Biblioteca gratuita de acapellas, voces y raps para producir música",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MeldaProduction Effects",
+    "url": "https://www.meldaproduction.com/effects",
+    "description": "Catálogo de plugins de efectos de audio de MeldaProduction",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Open Source VST",
+    "url": "https://opensourcevst.com/",
+    "description": "Directorio de plugins VST, sintetizadores y efectos de código abierto gratuitos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Producer Presets",
+    "url": "https://www.producerpresets.com",
+    "description": "Presets, samples y recursos gratuitos para productores musicales",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SFZ Instruments",
+    "url": "https://sfzinstruments.github.io/",
+    "description": "Catálogo de instrumentos y samples en formato SFZ de libre uso",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Basic Live Audio Cheat Sheet",
+    "url": "https://cheatography.com/danthedrumguy/cheat-sheets/basic-live-audio/",
+    "description": "Chuleta de Cheatography con conceptos básicos de sonido en directo",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "review"
+  },
+  {
+    "name": "Interactive Circle of Fifths",
+    "url": "https://randscullard.com/CircleOfFifths/",
+    "description": "Círculo de quintas interactivo para aprender armonía y tonalidades",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "muted.io",
+    "url": "https://muted.io/",
+    "description": "Herramientas interactivas para aprender teoría musical online",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Syntorial",
+    "url": "https://www.syntorial.com/",
+    "description": "Curso interactivo para aprender síntesis y diseño de sonido",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tuner Online",
+    "url": "https://tuner-online.com/",
+    "description": "Afinador online de guitalele y otros instrumentos mediante el micrófono",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "CameraSim",
+    "url": "https://www.camerasim.com/original-camerasim",
+    "description": "Simulador web para entender la exposición y ajustes de una cámara",
+    "category": "foto-video",
+    "subcategory": "fotografia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comedy Wildlife Photography Awards",
+    "url": "https://www.comedywildlifephoto.com/",
+    "description": "Premios de fotografía con las imágenes más divertidas de fauna salvaje",
+    "category": "foto-video",
+    "subcategory": "fotografia",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "HandBrake",
+    "url": "https://handbrake.fr/",
+    "description": "Transcodificador de vídeo de código abierto para convertir formatos",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Loom",
+    "url": "https://www.loom.com/",
+    "description": "Grabación de pantalla y mensajes de vídeo asíncronos para trabajo",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Synopsis",
+    "url": "https://synopsis.video",
+    "description": "Herramienta de vídeo (sin identificar con certeza)",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [],
+    "status": "dead"
+  },
+  {
+    "name": "TV Explorer",
+    "url": "https://tvexplorer.live/",
+    "description": "Ver miles de canales de televisión en directo gratis",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ABA Games",
+    "url": "https://www.asahi-net.or.jp/~cs8k-cyu/",
+    "description": "Colección de pequeños juegos arcade creados por un desarrollador japonés",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Beat the Couch",
+    "url": "https://beatthecouch.com/",
+    "description": "Juego para probar si sabes ganar al S&P 500 invirtiendo",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Chronophoto",
+    "url": "https://www.chronophoto.app/game.html",
+    "description": "Juego para adivinar el año en que se tomó una foto",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cuánto Crees",
+    "url": "https://cuantocrees.com/",
+    "description": "Juego para adivinar números y competir con amigos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hop.Earth",
+    "url": "https://hop.earth/",
+    "description": "Juego web para recorrer el mundo saltando entre lugares",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "NandGame",
+    "url": "http://nandgame.com/",
+    "description": "Juego para construir un ordenador desde cero con puertas NAND",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Starfling",
+    "url": "https://playstarfling.com/",
+    "description": "Juego web de reflejos donde se lanza y encadena",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Amiga Software Library",
+    "url": "https://archive.org/details/softwarelibrary_amiga",
+    "description": "Biblioteca de software y juegos de Amiga en Internet Archive",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Atari Online",
+    "url": "https://atarionline.org/",
+    "description": "Juegos de Atari para jugar en el navegador",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Back2OldGames",
+    "url": "https://back2oldgames.com/",
+    "description": "Juegos retro clásicos para jugar gratis en el navegador",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Emulator Zone SNES",
+    "url": "https://www.emulator-zone.com/snes/",
+    "description": "Directorio de emuladores de Super Nintendo",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Internet Archive MS-DOS Games",
+    "url": "https://archive.org/details/softwarelibrary_msdos_games?and%5B%5D=collection%3A%22softwarelibrary_msdos%22",
+    "description": "Biblioteca de juegos de MS-DOS jugables en el navegador",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "My Abandonware",
+    "url": "https://www.myabandonware.com/",
+    "description": "Catálogo para descargar videojuegos antiguos abandonados",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "OpenEmu",
+    "url": "https://openemu.org/",
+    "description": "Emulador de varias consolas retro para macOS",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PCjs",
+    "url": "https://www.pcjs.org/",
+    "description": "Emula ordenadores y máquinas clásicas directamente en el navegador",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PlayDOSGames",
+    "url": "https://www.playdosgames.com/",
+    "description": "Juegos clásicos de DOS para jugar en el navegador",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Blob Opera",
+    "url": "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw?hl=en&cp=e30.",
+    "description": "Experimento de Google para crear ópera con voces de blobs",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Casa × Truth",
+    "url": "https://casaxtruth.eu/es/",
+    "description": "Análisis 3D de una vivienda: horas de sol, sombras, inundabilidad y ruido",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "City Roads",
+    "url": "https://anvaka.github.io/city-roads/",
+    "description": "Dibuja todas las calles de cualquier ciudad en una imagen",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Drive & Listen",
+    "url": "https://driveandlisten.app/",
+    "description": "Escucha la radio de cualquier ciudad del mundo mientras conduces virtualmente",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ES-Alert Simulator",
+    "url": "https://esalert-simulator.com/",
+    "description": "Simulador de alertas ES-Alert de Protección Civil en Cataluña",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "catalán",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Fantasy Map Generator",
+    "url": "https://azgaar.github.io/Fantasy-Map-Generator/",
+    "description": "Genera mapas de fantasía personalizables desde el navegador",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Flight Atlas",
+    "url": "https://flights.theojaffee.net/",
+    "description": "Mapa interactivo para explorar rutas y datos de vuelos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Geotrain",
+    "url": "http://geotrain.crevola.org/",
+    "description": "Juego o curiosidad geográfica sobre trenes y mapas",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gravity Simulator",
+    "url": "https://trisolarchaos.com/?pr=butterfly&n=3&s=3.0&so=0.00&im=rk4&dt=4.00e-5&rt=1.0e-6&at=1.0e-8&bs=0.10&sf=0&sv=0&cm=free&kt=1&st=1&ag=0&tl=1500&cp=0.0000%2C0.0000%2C4.0000&ct=0.0000%2C0.0000%2C0.0000",
+    "description": "Simulador interactivo del problema de los tres cuerpos y gravedad n-cuerpos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "handle.horse",
+    "url": "https://handle.horse/",
+    "description": "Servicio curioso para gestionar un identificador o dominio",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Henge Finder",
+    "url": "https://hengefinder.rcdis.co/henge_near_me",
+    "description": "Mapa para encontrar círculos de piedra y henges cercanos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "If the Moon Were Only 1 Pixel",
+    "url": "https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html",
+    "description": "Recorrido a escala del sistema solar donde la Luna mide un píxel",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SimBrief",
+    "url": "https://dispatch.simbrief.com/",
+    "description": "Planificador de vuelos para simuladores de vuelo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The History of Microsoft Flight Simulator",
+    "url": "https://s-macke.github.io/FSHistory/",
+    "description": "Recorrido visual por la evolución de Microsoft Flight Simulator",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Virtual OS Museum",
+    "url": "https://virtualosmuseum.org/",
+    "description": "Museo virtual con emuladores de sistemas operativos antiguos en el navegador",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TimeMap",
+    "url": "https://www.oldmapsonline.org/",
+    "description": "Atlas histórico con mapas antiguos y de la historia del mundo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Update Faker",
+    "url": "https://updatefaker.com/",
+    "description": "Simula pantallas falsas de actualización de sistemas operativos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WaterwayMap",
+    "url": "https://waterwaymap.org/#map=2.5/40/15",
+    "description": "Mapa de cuencas fluviales del mundo basado en datos de OpenStreetMap",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  }
+]
