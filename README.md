@@ -46,9 +46,13 @@ y abre <http://localhost:8787>. Hace falta un servidor: abriendo `index.html` di
 ## Comprobar enlaces
 
 ```bash
-python3 scripts/check_links.py            # informa de cambios
-python3 scripts/check_links.py --write    # y actualiza el status en links.json
+python3 scripts/check_links.py                    # informa de cambios
+python3 scripts/check_links.py --write            # y actualiza el status en links.json
+python3 scripts/check_links.py --prune            # borra los "dead", preguntando uno a uno
+python3 scripts/check_links.py --write --prune    # comprueba, marca y luego pregunta
 ```
+
+Con `--prune`, para cada enlace caído responde `s` (borrar), `n` o Intro (conservar) o `q` (parar). Lo confirmado se guarda aunque pares a medias o pulses Ctrl+C. `--prune` solo no hace peticiones: usa los status que ya hay en el fichero.
 
 ## Publicar
 

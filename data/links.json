@@ -102,18 +102,6 @@
     "status": "review"
   },
   {
-    "name": "iGram",
-    "url": "https://igram.io/es/",
-    "description": "Descarga vídeos, fotos y álbumes de Instagram",
-    "category": "utilidades",
-    "subcategory": "descargas",
-    "tags": [
-      "español",
-      "online"
-    ],
-    "status": "dead"
-  },
-  {
     "name": "RedditSave",
     "url": "https://redditsave.com/",
     "description": "Descarga vídeos de Reddit con sonido",
@@ -123,17 +111,6 @@
       "online"
     ],
     "status": "ok"
-  },
-  {
-    "name": "RedKetchup Twitter Downloader",
-    "url": "https://redketchup.io/twitter-downloader",
-    "description": "Descargador de vídeos y GIFs de Twitter, servicio cerrado",
-    "category": "utilidades",
-    "subcategory": "descargas",
-    "tags": [
-      "online"
-    ],
-    "status": "dead"
   },
   {
     "name": "SaveTheVideo",
@@ -148,17 +125,6 @@
     "status": "ok"
   },
   {
-    "name": "SSSlideShare",
-    "url": "https://ssslideshare.com/",
-    "description": "Descarga presentaciones de SlideShare en PPT o PDF",
-    "category": "utilidades",
-    "subcategory": "descargas",
-    "tags": [
-      "online"
-    ],
-    "status": "dead"
-  },
-  {
     "name": "Transkriptor YouTube Audio Downloader",
     "url": "https://transkriptor.com/youtube-audio-downloader/",
     "description": "Descarga el audio de vídeos de YouTube",
@@ -168,17 +134,6 @@
       "online"
     ],
     "status": "review"
-  },
-  {
-    "name": "Y2Mate",
-    "url": "https://y2mate.nu/en-FzLi/",
-    "description": "Convierte vídeos de YouTube a MP3",
-    "category": "utilidades",
-    "subcategory": "descargas",
-    "tags": [
-      "online"
-    ],
-    "status": "dead"
   },
   {
     "name": "AppSorteos Equipos",
@@ -246,18 +201,6 @@
       "online"
     ],
     "status": "ok"
-  },
-  {
-    "name": "Cálculo de CUIT",
-    "url": "http://www0.unsl.edu.ar/~jolguin/cuit.php?tipo=Varones&dni=12312312&cuit=20-39839489-6&Calcula=Calcula",
-    "description": "Calcula el CUIT argentino a partir del DNI y el sexo",
-    "category": "utilidades",
-    "subcategory": "generadores",
-    "tags": [
-      "español",
-      "online"
-    ],
-    "status": "dead"
   },
   {
     "name": "Códigos QR",
@@ -882,17 +825,6 @@
       "online"
     ],
     "status": "ok"
-  },
-  {
-    "name": "Designer",
-    "url": "https://designer.io",
-    "description": "Editor gráfico online de CorelDRAW para diseño rápido",
-    "category": "diseno",
-    "subcategory": "edicion",
-    "tags": [
-      "online"
-    ],
-    "status": "dead"
   },
   {
     "name": "Fotor",
@@ -1589,17 +1521,6 @@
     "name": "Stable Diffusion Online",
     "url": "https://stablediffusionweb.com/#demo",
     "description": "Genera imágenes y vídeos con IA a partir de texto en el navegador",
-    "category": "ia",
-    "subcategory": "imagen",
-    "tags": [
-      "online"
-    ],
-    "status": "dead"
-  },
-  {
-    "name": "This Cat Does Not Exist",
-    "url": "https://thiscatdoesnotexist.com/",
-    "description": "Muestra imágenes de gatos inexistentes generadas por IA en cada recarga",
     "category": "ia",
     "subcategory": "imagen",
     "tags": [
