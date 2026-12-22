@@ -4112,6 +4112,17 @@
     "status": "ok"
   },
   {
+    "name": "InkDom",
+    "url": "https://inkdom.io/",
+    "description": "Juego multijugador de estrategia y conquista sobre un mapa del mundo real",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "NandGame",
     "url": "http://nandgame.com/",
     "description": "Juego para construir un ordenador desde cero con puertas NAND",
@@ -4359,6 +4370,17 @@
     "name": "If the Moon Were Only 1 Pixel",
     "url": "https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html",
     "description": "Recorrido a escala del sistema solar donde la Luna mide un píxel",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ride a Bike Through New York",
+    "url": "https://bikenyc.netlify.app/",
+    "description": "Paseo virtual en bici por las calles de Manhattan",
     "category": "curiosidades",
     "subcategory": "general",
     "tags": [
