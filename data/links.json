@@ -593,6 +593,19 @@
     "status": "ok"
   },
   {
+    "name": "Brechas.es",
+    "url": "https://brechas.es/",
+    "description": "Registro público de brechas de seguridad y filtraciones de datos en España",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "OSINT UI",
     "url": "https://osint-ui.com/",
     "description": "Laboratorio de inteligencia de fuentes abiertas en el navegador",
