@@ -3332,6 +3332,39 @@
     "status": "ok"
   },
   {
+    "name": "CodeCombat",
+    "url": "https://codecombat.com/",
+    "description": "Juego de aventuras para aprender Python y JavaScript escribiendo código",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Codepip",
+    "url": "https://codepip.com/",
+    "description": "Juegos para aprender CSS, HTML y JavaScript, como Flexbox Froggy y Grid Garden",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "CodinGame",
+    "url": "https://www.codingame.com/",
+    "description": "Retos y juegos para practicar programación en más de 25 lenguajes",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Comprehensive Rust",
     "url": "https://google.github.io/comprehensive-rust/welcome.html",
     "description": "Curso de Rust de Google para aprender el lenguaje",
@@ -3340,6 +3373,28 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "CyLab Security Academy (picoCTF)",
+    "url": "https://cylabacademy.org/",
+    "description": "Retos de ciberseguridad tipo CTF de la Universidad Carnegie Mellon",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DevOps Dream",
+    "url": "https://devops.games/",
+    "description": "Juego de estrategia sobre DevOps en el que diriges la tecnología de una empresa",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -3421,6 +3476,18 @@
     "status": "dead"
   },
   {
+    "name": "K8s Games",
+    "url": "https://k8sgames.com/",
+    "description": "Juego 3D para aprender Kubernetes desplegando pods y resolviendo incidencias",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "KodeKloud Kubernetes",
     "url": "https://kodekloud.com/learning-path/kubernetes",
     "description": "Ruta de aprendizaje de Kubernetes con laboratorios",
@@ -3457,6 +3524,29 @@
     "name": "Modern JavaScript by Example",
     "url": "https://www.modernjsbyexample.net/",
     "description": "Aprende JavaScript moderno mediante ejemplos prácticos",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Oh My Git!",
+    "url": "https://ohmygit.org/",
+    "description": "Juego descargable para aprender Git de forma visual",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OverTheWire",
+    "url": "https://overthewire.org/wargames/",
+    "description": "Juegos por SSH para aprender Linux y seguridad, empezando por Bandit",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -3529,6 +3619,29 @@
       "online"
     ],
     "status": "dead"
+  },
+  {
+    "name": "Scratch",
+    "url": "https://scratch.mit.edu/",
+    "description": "Programación por bloques para principiantes: crea juegos, historias y animaciones",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sololearn",
+    "url": "https://www.sololearn.com/",
+    "description": "Cursos cortos e interactivos para aprender a programar, también desde el móvil",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
   },
   {
     "name": "Techie Delight",
