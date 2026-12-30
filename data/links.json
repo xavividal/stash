@@ -9610,6 +9610,17 @@
     "status": "ok"
   },
   {
+    "name": "Benon",
+    "url": "https://knocco.com/es/benon.html",
+    "description": "Sintetizador de bombos para techno con tres capas y efectos; gratis, de Sanner Audio",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Bucket ONE",
     "url": "https://www.fullbucket.de/music/bucketone.html",
     "description": "Simulación de los Crumar BIT 01 y BIT 99; gratis, de Full Bucket Music",
@@ -10004,9 +10015,42 @@
     "status": "ok"
   },
   {
+    "name": "Plejaden Suite",
+    "url": "https://knocco.com/es/plejaden-suite.html",
+    "description": "Tres instrumentos: sintetizador, batería y granular; gratis, de Sanner Audio",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Podolski",
     "url": "https://u-he.com/products/podolski/",
     "description": "Sintetizador analógico virtual sencillo y ligero de u-he; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pulp & Pressure Trilogy",
+    "url": "https://knocco.com/es/trilogy.html",
+    "description": "Tres efectos de filtro, distorsión por aplastamiento y resonancia; gratis, de Sanner Audio",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Q-Triplets",
+    "url": "https://knocco.com/es/q-triplets.html",
+    "description": "Ecualizador, compresor de bajos y mastering automático; gratis, de Sanner Audio",
     "category": "musica",
     "subcategory": "plugins",
     "tags": [
@@ -10029,6 +10073,39 @@
     "name": "Redux",
     "url": "https://www.renoise.com/products/redux",
     "description": "Sampler y secuenciador de frases de Renoise en formato plugin; de pago",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Salvador",
+    "url": "https://knocco.com/es/salvador.html",
+    "description": "Sintetizador de válvulas para líneas de bajo; gratis, de Sanner Audio",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sanner One",
+    "url": "https://knocco.com/es/sanner-one.html",
+    "description": "Sintetizador de sonido analógico con válvulas y secuenciador ácido; gratis, de Sanner Audio",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Schranzel & Schretzel",
+    "url": "https://knocco.com/es/schranzel-schretzel.html",
+    "description": "Dos instrumentos de loops y síntesis granular para techno; gratis, de Sanner Audio",
     "category": "musica",
     "subcategory": "plugins",
     "tags": [
@@ -10151,6 +10228,17 @@
     "name": "Triple Cheese",
     "url": "https://u-he.com/products/triplecheese/",
     "description": "Sintetizador de u-he que usa filtros de peine como osciladores; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Trommler T1",
+    "url": "https://knocco.com/es/trommler-t1.html",
+    "description": "Caja de ritmos con 24 pads que combina síntesis y samples; gratis, de Sanner Audio",
     "category": "musica",
     "subcategory": "plugins",
     "tags": [
