@@ -11,6 +11,42 @@
     "status": "ok"
   },
   {
+    "name": "Abrir correos .eml y .msg",
+    "url": "https://www.microsas.tools/abrir-eml-msg/",
+    "description": "Lee correos guardados de Outlook sin tener Outlook",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Abrir winmail.dat",
+    "url": "https://www.microsas.tools/abrir-winmail-dat/",
+    "description": "Recupera los adjuntos de los winmail.dat que envía Outlook",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Abrir ZIP, RAR y 7z",
+    "url": "https://www.microsas.tools/descomprimir-zip-rar/",
+    "description": "Abre archivos comprimidos en el navegador, también en el móvil",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Anti-Twin",
     "url": "https://antitwin.org/en/",
     "description": "Busca y elimina archivos duplicados en el equipo",
@@ -55,12 +91,168 @@
     "status": "ok"
   },
   {
+    "name": "Comprimir archivos",
+    "url": "https://www.microsas.tools/comprimir-archivos/",
+    "description": "Reduce el peso de varios PDF e imágenes a la vez",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Conversor de archivos",
+    "url": "https://www.microsas.tools/convertir-archivos/",
+    "description": "Convierte entre imágenes, PDF, CSV, JSON y Excel",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Conversor de divisas",
+    "url": "https://www.microsas.tools/conversor-divisas/",
+    "description": "Cambia entre monedas con el tipo del Banco Central Europeo",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Conversor de ebooks",
+    "url": "https://www.microsas.tools/convertir-ebook/",
+    "description": "Convierte libros entre EPUB, MOBI, AZW3, PDF y más formatos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Conversor de tallas",
+    "url": "https://www.microsas.tools/conversor-tallas/",
+    "description": "Convierte tallas de ropa, zapatos y anillos entre países",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Conversor de unidades",
+    "url": "https://www.microsas.tools/conversor-unidades/",
+    "description": "Convierte longitud, peso, temperatura, volumen y más",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cortar audio",
+    "url": "https://www.microsas.tools/cortar-audio/",
+    "description": "Recorta canciones y crea tonos de llamada",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Crear ZIP",
+    "url": "https://www.microsas.tools/comprimir-zip/",
+    "description": "Empaqueta archivos o carpetas en un ZIP, con contraseña opcional",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Editor de CSV",
+    "url": "https://www.microsas.tools/editor-csv/",
+    "description": "Edita archivos CSV como si fueran una hoja de cálculo",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Grabadora de voz",
+    "url": "https://www.microsas.tools/grabadora-voz/",
+    "description": "Graba con el micrófono y guarda el resultado en MP3 o WAV",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HEIC a JPG",
+    "url": "https://www.microsas.tools/heic-a-jpg/",
+    "description": "Convierte fotos del iPhone a JPG, PNG o WebP",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "HEIC to JPG",
     "url": "https://ratrecordsnexus.com/pages/heic-to-jpg",
     "description": "Convierte por lotes fotos HEIC del iPhone a JPG",
     "category": "utilidades",
     "subcategory": "conversores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Imagen a texto",
+    "url": "https://www.microsas.tools/extraer-texto-imagen/",
+    "description": "Reconoce el texto de fotos, capturas y escaneos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Lector de ebooks",
+    "url": "https://www.microsas.tools/lector-ebook/",
+    "description": "Lee EPUB, MOBI, PDF y otros libros electrónicos en el navegador",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -111,12 +303,108 @@
     "status": "ok"
   },
   {
+    "name": "MP4 a MP3",
+    "url": "https://www.microsas.tools/convertir-audio/",
+    "description": "Extrae el audio de un vídeo o lo convierte entre formatos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "MP4 to MP3",
     "url": "https://ratrecordsnexus.com/pages/mp4-to-mp3",
     "description": "Extrae el audio de un vídeo en MP3 o WAV",
     "category": "utilidades",
     "subcategory": "conversores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Número a letras",
+    "url": "https://www.microsas.tools/numero-a-letras/",
+    "description": "Escribe cantidades en palabras, también en euros y céntimos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Números romanos",
+    "url": "https://www.microsas.tools/numeros-romanos/",
+    "description": "Convierte números a romanos y al revés, paso a paso",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Quitar ruido de fondo",
+    "url": "https://www.microsas.tools/quitar-ruido-audio/",
+    "description": "Limpia el ruido de notas de voz, pódcast y vídeos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Quitar silencios",
+    "url": "https://www.microsas.tools/quitar-silencios/",
+    "description": "Acorta las pausas de un audio o un vídeo",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Renombrar archivos en lote",
+    "url": "https://www.microsas.tools/renombrar-archivos/",
+    "description": "Cambia el nombre de muchos archivos a la vez con reglas",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Traductor de fórmulas de Excel",
+    "url": "https://www.microsas.tools/formulas-excel/",
+    "description": "Traduce fórmulas de Excel y Google Sheets entre inglés y español",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Unir audios",
+    "url": "https://www.microsas.tools/unir-audios/",
+    "description": "Junta varios audios con silencios o fundidos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -301,6 +589,18 @@
     "status": "ok"
   },
   {
+    "name": "Amigo invisible",
+    "url": "https://www.microsas.tools/amigo-invisible/",
+    "description": "Sortea el amigo invisible con exclusiones y enlaces secretos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "AppSorteos Equipos",
     "url": "https://app-sorteos.com/en/apps/random-teams-generator",
     "description": "Divide una lista en grupos o equipos aleatorios",
@@ -323,6 +623,18 @@
     "status": "dead"
   },
   {
+    "name": "Birrete de graduación con mensajes",
+    "url": "https://www.microsas.tools/birrete-de-graduacion/",
+    "description": "Birrete virtual con dibujos y mensajes de los amigos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Business Name Generator",
     "url": "https://businessnamegenerator.com/",
     "description": "Genera ideas de nombres para empresas y negocios",
@@ -334,12 +646,72 @@
     "status": "ok"
   },
   {
+    "name": "Búsqueda del tesoro con QR",
+    "url": "https://www.microsas.tools/busqueda-del-tesoro-qr/",
+    "description": "Monta una yincana con pistas en códigos QR",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cara o cruz",
+    "url": "https://www.microsas.tools/cara-o-cruz/",
+    "description": "Lanza una moneda de euro en 3D",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "CardGuru",
     "url": "https://cardguru.io/",
     "description": "Genera números de tarjeta válidos para pruebas",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cartel de «Se busca»",
+    "url": "https://www.microsas.tools/cartel-se-busca/",
+    "description": "Crea carteles de mascotas, personas u objetos perdidos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Carteles con QR",
+    "url": "https://www.microsas.tools/cartel-qr/",
+    "description": "Crea carteles con QR para bares, restaurantes y tiendas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Chapa QR para mascotas",
+    "url": "https://www.microsas.tools/chapa-qr-mascota/",
+    "description": "Crea una chapa identificativa para mascotas, llaves o maletas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -390,6 +762,42 @@
     "status": "ok"
   },
   {
+    "name": "Data Matrix",
+    "url": "https://www.microsas.tools/generador-data-matrix/",
+    "description": "Crea y lee códigos Data Matrix",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Entradas con QR",
+    "url": "https://www.microsas.tools/entradas-con-qr/",
+    "description": "Crea entradas numeradas con QR para eventos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Etiquetas con código de barras",
+    "url": "https://www.microsas.tools/etiquetas-codigo-barras/",
+    "description": "Imprime etiquetas con código, nombre y precio desde una lista",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Fake Name Generator",
     "url": "https://www.fakenamegenerator.com",
     "description": "Genera identidades falsas con nombre, dirección y datos de prueba",
@@ -423,9 +831,81 @@
     "status": "ok"
   },
   {
+    "name": "Generador de currículum",
+    "url": "https://www.microsas.tools/generador-cv/",
+    "description": "Crea un currículum en PDF con varias plantillas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de códigos de barras",
+    "url": "https://www.microsas.tools/codigos-de-barras/",
+    "description": "Crea códigos EAN, UPC, Code 128 y otros",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Generador de DNI",
     "url": "https://generadordni.es/",
     "description": "Genera números de DNI españoles válidos para pruebas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de facturas",
+    "url": "https://www.microsas.tools/generador-facturas/",
+    "description": "Crea facturas en PDF con IVA y retención de IRPF",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de números aleatorios",
+    "url": "https://www.microsas.tools/numero-aleatorio/",
+    "description": "Saca números al azar dentro de un rango, con o sin repetición",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de presupuestos",
+    "url": "https://www.microsas.tools/generador-presupuestos/",
+    "description": "Crea presupuestos profesionales en PDF",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de QR",
+    "url": "https://www.microsas.tools/generador-qr/",
+    "description": "Crea códigos QR para webs, wifi, WhatsApp o contactos",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
@@ -441,6 +921,18 @@
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hacer memes",
+    "url": "https://www.microsas.tools/hacer-memes/",
+    "description": "Añade texto a tu foto o a un fondo para crear un meme",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -479,12 +971,36 @@
     "status": "ok"
   },
   {
+    "name": "Inventario con el móvil",
+    "url": "https://www.microsas.tools/inventario-con-movil/",
+    "description": "Haz recuentos de almacén leyendo códigos con la cámara",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Invoice Generator",
     "url": "https://ratrecordsnexus.com/pages/invoice-generator",
     "description": "Genera presupuestos y facturas en PDF, con impuestos y pagos",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Lanzar dados",
+    "url": "https://www.microsas.tools/lanzar-dados/",
+    "description": "Lanza dados normales o de rol, de d4 a d100",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -501,6 +1017,90 @@
     "status": "ok"
   },
   {
+    "name": "Lector de QR",
+    "url": "https://www.microsas.tools/leer-qr/",
+    "description": "Lee códigos QR desde una imagen o con la cámara",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Letras bonitas",
+    "url": "https://www.microsas.tools/letras-bonitas/",
+    "description": "Convierte texto a estilos decorativos para redes sociales",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Libro de condolencias",
+    "url": "https://www.microsas.tools/libro-de-condolencias/",
+    "description": "Libro online para compartir mensajes de pésame",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Libro de firmas de boda",
+    "url": "https://www.microsas.tools/libro-de-firmas-boda/",
+    "description": "Libro de firmas online para los invitados de una boda",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Libro de firmas de comunión y bautizo",
+    "url": "https://www.microsas.tools/libro-de-firmas-comunion/",
+    "description": "Árbol virtual con mensajes de los invitados",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Libro de firmas de XV años",
+    "url": "https://www.microsas.tools/libro-de-firmas-xv-anos/",
+    "description": "Tiara virtual con mensajes para una fiesta de quince años",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Maleta de despedida con mensajes",
+    "url": "https://www.microsas.tools/maleta-de-despedida/",
+    "description": "Maleta virtual con pegatinas y mensajes para quien se va",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Meme Generator",
     "url": "https://ratrecordsnexus.com/pages/meme-generator",
     "description": "Crea memes con imágenes, GIF o vídeo",
@@ -512,12 +1112,48 @@
     "status": "ok"
   },
   {
+    "name": "Mensaje secreto en un QR",
+    "url": "https://www.microsas.tools/mensaje-secreto-qr/",
+    "description": "Esconde un mensaje sorpresa dentro de un código QR",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Mensajes para la profe",
+    "url": "https://www.microsas.tools/mensajes-para-la-profe/",
+    "description": "Regalo de fin de curso con un mensaje de cada alumno",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Mobilefish htpasswd",
     "url": "https://www.mobilefish.com/services/htpasswd_generator/htpasswd_generator.php",
     "description": "Genera ficheros .htpasswd y .htaccess con contraseñas cifradas",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Modelos de cartas",
+    "url": "https://www.microsas.tools/modelos-cartas/",
+    "description": "Rellena y descarga cartas de baja, alegaciones y otros trámites",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -545,12 +1181,36 @@
     "status": "ok"
   },
   {
+    "name": "Ordenar una lista al azar",
+    "url": "https://www.microsas.tools/lista-aleatoria/",
+    "description": "Desordena una lista, elige elementos o crea grupos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Pokécardmaker",
     "url": "https://pokecardmaker.net/creator",
     "description": "Editor online para crear cartas Pokémon personalizadas",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "QR 3D para llaveros",
+    "url": "https://www.microsas.tools/qr-llavero-3d/",
+    "description": "Genera llaveros, placas y posavasos con QR para imprimir en 3D",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -567,12 +1227,72 @@
     "status": "ok"
   },
   {
+    "name": "QR de evento y ubicación",
+    "url": "https://www.microsas.tools/qr-evento-ubicacion/",
+    "description": "Crea un QR que guarda un evento o abre un lugar en el mapa",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "QR en lote",
+    "url": "https://www.microsas.tools/qr-en-lote/",
+    "description": "Crea cientos de códigos QR a partir de una lista o un Excel",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "QR para transferencia SEPA",
+    "url": "https://www.microsas.tools/qr-transferencia/",
+    "description": "Crea un QR con el IBAN, el importe y el concepto de un pago",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "QR Verifactu",
+    "url": "https://www.microsas.tools/qr-verifactu/",
+    "description": "Genera y comprueba el QR tributario de las facturas Verifactu",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "QR.io",
     "url": "https://qr.io/",
     "description": "Generador de códigos QR personalizables",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ramo de ánimo con mensajes",
+    "url": "https://www.microsas.tools/ramo-de-animo/",
+    "description": "Ramo virtual con mensajes para alguien que está enfermo",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -601,6 +1321,30 @@
     "status": "ok"
   },
   {
+    "name": "Recibo de alquiler",
+    "url": "https://www.microsas.tools/recibo-alquiler/",
+    "description": "Genera recibos de alquiler en PDF",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Recuerdo de una mascota",
+    "url": "https://www.microsas.tools/recuerdo-de-mascota/",
+    "description": "Tarjeta colectiva para quien ha perdido a su mascota",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Resume Builder",
     "url": "https://ratrecordsnexus.com/pages/resume-builder",
     "description": "Crea un currículum y lo exporta en PDF, DOCX o texto",
@@ -612,12 +1356,36 @@
     "status": "ok"
   },
   {
+    "name": "Revelación de sexo",
+    "url": "https://www.microsas.tools/revelacion-de-sexo/",
+    "description": "Juego online para revelar si será niño o niña",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Screenmessage",
     "url": "https://screenmessage.com/xerr",
     "description": "Muestra un mensaje a pantalla completa desde una URL",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sorteos online",
+    "url": "https://www.microsas.tools/sorteos/",
+    "description": "Ruleta de nombres y sorteos con ganadores y suplentes",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -645,12 +1413,84 @@
     "status": "ok"
   },
   {
+    "name": "Tablero de reconocimiento",
+    "url": "https://www.microsas.tools/tablero-de-reconocimiento/",
+    "description": "Tablero de mensajes para reconocer a un compañero de trabajo",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "TablesGenerator",
     "url": "https://www.tablesgenerator.com/markdown_tables",
     "description": "Generador de tablas Markdown online",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tarjeta de baby shower con mensajes",
+    "url": "https://www.microsas.tools/tarjeta-baby-shower/",
+    "description": "Móvil de bebé virtual con mensajes de los invitados",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tarjeta de casa nueva con mensajes",
+    "url": "https://www.microsas.tools/tarjeta-casa-nueva/",
+    "description": "Tarjeta colectiva para quien estrena casa",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tarjeta de jubilación con mensajes",
+    "url": "https://www.microsas.tools/tarjeta-de-jubilacion/",
+    "description": "Tarjeta colectiva en forma de huerto para quien se jubila",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tarjetas de visita con QR",
+    "url": "https://www.microsas.tools/tarjetas-de-visita-qr/",
+    "description": "Diseña tarjetas con un QR que guarda tu contacto",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tarta de cumpleaños con mensajes",
+    "url": "https://www.microsas.tools/tarta-de-cumpleanos/",
+    "description": "Tarta virtual en la que cada amigo pone una vela con un mensaje",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -700,12 +1540,204 @@
     "status": "ok"
   },
   {
+    "name": "Vales de descuento con QR",
+    "url": "https://www.microsas.tools/vales-descuento-qr/",
+    "description": "Crea vales y cupones para comercios",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Validar ISBN y códigos de barras",
+    "url": "https://www.microsas.tools/validar-isbn-ean/",
+    "description": "Comprueba si un ISBN, EAN o UPC es correcto",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "WiFi Card",
     "url": "https://wificard.io/",
     "description": "Crea una tarjeta imprimible con los datos de tu wifi",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Aplanar PDF",
+    "url": "https://www.microsas.tools/aplanar-pdf/",
+    "description": "Fija formularios, firmas y comentarios como parte de la página",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cambiar tamaño de página PDF",
+    "url": "https://www.microsas.tools/cambiar-tamano-pagina-pdf/",
+    "description": "Adapta las páginas a A4, A3, Carta u otra medida",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Censurar PDF",
+    "url": "https://www.microsas.tools/censurar-pdf/",
+    "description": "Tacha datos sensibles y elimina también el texto oculto",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comparar PDF",
+    "url": "https://www.microsas.tools/comparar-pdf/",
+    "description": "Muestra las diferencias entre dos versiones de un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprimir PDF",
+    "url": "https://www.microsas.tools/comprimir-pdf/",
+    "description": "Reduce el peso de un PDF para enviarlo o subirlo a un trámite",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Desbloquear PDF",
+    "url": "https://www.microsas.tools/desbloquear-pdf/",
+    "description": "Quita la contraseña que ya conoces o las restricciones de un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Editar PDF",
+    "url": "https://www.microsas.tools/editar-pdf/",
+    "description": "Escribe, dibuja, resalta o añade imágenes sobre un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Encabezado y pie de página PDF",
+    "url": "https://www.microsas.tools/encabezado-pie-pagina-pdf/",
+    "description": "Añade fecha, numeración o texto arriba y abajo de cada página",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Es seguro este PDF?",
+    "url": "https://www.microsas.tools/es-seguro-este-pdf/",
+    "description": "Analiza un PDF en busca de scripts, adjuntos y enlaces sospechosos",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Escanear a PDF",
+    "url": "https://www.microsas.tools/escanear-pdf/",
+    "description": "Digitaliza documentos con la cámara y los guarda en PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Extraer imágenes de un PDF",
+    "url": "https://www.microsas.tools/extraer-imagenes-pdf/",
+    "description": "Saca las imágenes de un PDF con su calidad original",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Firmar PDF",
+    "url": "https://www.microsas.tools/firmar-pdf/",
+    "description": "Añade tu firma dibujada, escrita o en foto a un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Firmar PDF con certificado digital",
+    "url": "https://www.microsas.tools/firmar-pdf-certificado/",
+    "description": "Firma un PDF con un certificado como el de la FNMT, sin AutoFirma",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HTML a PDF",
+    "url": "https://www.microsas.tools/html-a-pdf/",
+    "description": "Convierte páginas guardadas o código HTML a PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -733,6 +1765,42 @@
     "status": "ok"
   },
   {
+    "name": "Intercalar páginas PDF",
+    "url": "https://www.microsas.tools/intercalar-paginas-pdf/",
+    "description": "Combina las caras delanteras y traseras de un escaneo a doble cara",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Marca de agua PDF",
+    "url": "https://www.microsas.tools/marca-de-agua-pdf/",
+    "description": "Pone un texto o un logo como marca de agua en un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Markdown a PDF",
+    "url": "https://www.microsas.tools/markdown-a-pdf/",
+    "description": "Convierte Markdown o texto plano en un PDF con formato",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "MD2PDF",
     "url": "https://md2pdf.my/",
     "description": "Convierte Markdown a PDF online, compatible con Notion",
@@ -755,12 +1823,144 @@
     "status": "ok"
   },
   {
+    "name": "Metadatos de un PDF",
+    "url": "https://www.microsas.tools/metadatos-pdf/",
+    "description": "Consulta, cambia o borra los datos ocultos de un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Numerar páginas PDF",
+    "url": "https://www.microsas.tools/numerar-paginas-pdf/",
+    "description": "Añade números de página con el formato y la posición que elijas",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OCR PDF",
+    "url": "https://www.microsas.tools/ocr-pdf/",
+    "description": "Añade texto que se puede buscar y copiar a un PDF escaneado",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "OnlineOCR",
     "url": "https://www.onlineocr.net/",
     "description": "Extrae texto editable de imágenes y documentos escaneados",
     "category": "utilidades",
     "subcategory": "pdf",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Organizar PDF",
+    "url": "https://www.microsas.tools/organizar-pdf/",
+    "description": "Gira, elimina y reordena las páginas de un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF a blanco y negro",
+    "url": "https://www.microsas.tools/pdf-blanco-y-negro/",
+    "description": "Pasa un PDF a grises o a blanco y negro conservando el texto",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF a Excel",
+    "url": "https://www.microsas.tools/pdf-a-excel/",
+    "description": "Extrae las tablas de un PDF a una hoja de cálculo",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF a Markdown",
+    "url": "https://www.microsas.tools/pdf-a-markdown/",
+    "description": "Pasa un PDF a Markdown con títulos, tablas e imágenes",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF a PDF/A",
+    "url": "https://www.microsas.tools/pdf-a-pdfa/",
+    "description": "Convierte un PDF al formato de archivo que piden algunos trámites",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF a PowerPoint",
+    "url": "https://www.microsas.tools/pdf-a-powerpoint/",
+    "description": "Convierte cada página de un PDF en una diapositiva",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF a texto",
+    "url": "https://www.microsas.tools/pdf-a-texto/",
+    "description": "Extrae el texto de un PDF en orden de lectura",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF a Word",
+    "url": "https://www.microsas.tools/pdf-a-word/",
+    "description": "Convierte un PDF en un documento de Word editable",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -788,6 +1988,114 @@
     "status": "ok"
   },
   {
+    "name": "PowerPoint a PDF",
+    "url": "https://www.microsas.tools/powerpoint-a-pdf/",
+    "description": "Convierte presentaciones de PowerPoint a PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Preparar documentos para un trámite",
+    "url": "https://www.microsas.tools/preparar-documentos/",
+    "description": "Reúne fotos y PDF en un único archivo que no supere el peso máximo",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Proteger PDF",
+    "url": "https://www.microsas.tools/proteger-pdf/",
+    "description": "Cifra un PDF con contraseña y limita la impresión o la copia",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Quitar marca de agua de un PDF",
+    "url": "https://www.microsas.tools/quitar-marca-agua-pdf/",
+    "description": "Elimina de tus PDF marcas como «Borrador» o «Copia»",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Quitar páginas en blanco PDF",
+    "url": "https://www.microsas.tools/quitar-paginas-en-blanco-pdf/",
+    "description": "Detecta y elimina las páginas vacías de un PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Recortar PDF",
+    "url": "https://www.microsas.tools/recortar-pdf/",
+    "description": "Elimina márgenes o recorta el área visible de las páginas",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rellenar formulario PDF",
+    "url": "https://www.microsas.tools/rellenar-formulario-pdf/",
+    "description": "Completa los campos y casillas de formularios PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Reparar PDF",
+    "url": "https://www.microsas.tools/reparar-pdf/",
+    "description": "Intenta recuperar archivos PDF dañados que no se abren",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Separar PDF",
+    "url": "https://www.microsas.tools/separar-pdf/",
+    "description": "Divide un PDF o extrae solo las páginas que necesitas",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Soda PDF Online Tools",
     "url": "https://www.sodapdf.com/freeonlinetools/",
     "description": "Herramientas online gratuitas para editar y convertir PDF",
@@ -810,6 +2118,90 @@
     "status": "ok"
   },
   {
+    "name": "Traducir PDF",
+    "url": "https://www.microsas.tools/traducir-pdf/",
+    "description": "Traduce un PDF respetando su diseño",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Unir PDF",
+    "url": "https://www.microsas.tools/unir-pdf/",
+    "description": "Junta varios PDF e imágenes en un solo documento",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Varias páginas por hoja",
+    "url": "https://www.microsas.tools/varias-paginas-por-hoja/",
+    "description": "Coloca varias páginas en cada hoja o monta un folleto para imprimir",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Verificar firma digital de un PDF",
+    "url": "https://www.microsas.tools/verificar-firma-pdf/",
+    "description": "Comprueba quién ha firmado un PDF y con qué certificado",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Word a PDF",
+    "url": "https://www.microsas.tools/word-a-pdf/",
+    "description": "Convierte documentos de Word a PDF",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Actualizar el alquiler",
+    "url": "https://www.microsas.tools/actualizar-alquiler/",
+    "description": "Calcula la subida anual del alquiler según el IRAV o el IPC",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Alquilar o comprar?",
+    "url": "https://www.microsas.tools/alquilar-o-comprar/",
+    "description": "Compara comprar una vivienda con alquilar e invertir",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "AlternativeTo",
     "url": "https://alternativeto.net/",
     "description": "Buscador de alternativas a cualquier software y aplicación",
@@ -821,12 +2213,480 @@
     "status": "ok"
   },
   {
+    "name": "Cafeína al día",
+    "url": "https://www.microsas.tools/cafeina-al-dia/",
+    "description": "Suma la cafeína que tomas y la compara con el límite",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de baja médica",
+    "url": "https://www.microsas.tools/calculadora-baja-medica/",
+    "description": "Calcula cuánto se cobra durante una baja, día a día",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de calorías y macros",
+    "url": "https://www.microsas.tools/calculadora-calorias/",
+    "description": "Estima las calorías y los macronutrientes diarios",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de consumo eléctrico",
+    "url": "https://www.microsas.tools/consumo-electrico/",
+    "description": "Calcula cuánto gasta cada electrodoméstico en kWh y euros",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de deudas y revolving",
+    "url": "https://www.microsas.tools/calculadora-revolving/",
+    "description": "Calcula el plazo y los intereses de una tarjeta revolving",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de embarazo",
+    "url": "https://www.microsas.tools/calculadora-embarazo/",
+    "description": "Calcula las semanas de embarazo, el parto y los días fértiles",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de finiquito",
+    "url": "https://www.microsas.tools/calculadora-finiquito/",
+    "description": "Calcula el finiquito y la indemnización por despido",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de hipoteca",
+    "url": "https://www.microsas.tools/calculadora-hipoteca/",
+    "description": "Calcula la cuota de una hipoteca fija, variable o mixta",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de horas trabajadas",
+    "url": "https://www.microsas.tools/calculadora-horas/",
+    "description": "Suma las horas de la semana con entradas, salidas y pausas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de IPC e inflación",
+    "url": "https://www.microsas.tools/calculadora-ipc/",
+    "description": "Calcula cuánto valen hoy los euros o pesetas de otra época",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de metros cuadrados",
+    "url": "https://www.microsas.tools/calculadora-metros-cuadrados/",
+    "description": "Calcula superficies y la pintura o los azulejos necesarios",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de paga extra",
+    "url": "https://www.microsas.tools/calculadora-paga-extra/",
+    "description": "Calcula la paga extra en bruto y en neto",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de pensión de alimentos",
+    "url": "https://www.microsas.tools/pension-alimentos/",
+    "description": "Estima la pensión de alimentos con las tablas del CGPJ",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de plusvalía municipal",
+    "url": "https://www.microsas.tools/plusvalia-municipal/",
+    "description": "Calcula la plusvalía al vender, heredar o donar un inmueble",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de préstamo personal",
+    "url": "https://www.microsas.tools/calculadora-prestamo/",
+    "description": "Calcula la cuota y la TAE real de un préstamo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de ritmo de carrera",
+    "url": "https://www.microsas.tools/ritmo-de-carrera/",
+    "description": "Calcula el ritmo, el tiempo o la distancia al correr",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de sueldo neto",
+    "url": "https://www.microsas.tools/sueldo-neto/",
+    "description": "Calcula el sueldo neto mensual a partir del bruto anual en España",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de sueño",
+    "url": "https://www.microsas.tools/calculadora-sueno/",
+    "description": "Calcula a qué hora acostarte según los ciclos de sueño",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de vacaciones",
+    "url": "https://www.microsas.tools/calculadora-vacaciones/",
+    "description": "Calcula los días de vacaciones que te corresponden",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora del paro",
+    "url": "https://www.microsas.tools/calculadora-paro/",
+    "description": "Estima la cuantía y la duración de la prestación por desempleo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora del plan de pensiones",
+    "url": "https://www.microsas.tools/calculadora-plan-pensiones/",
+    "description": "Calcula el ahorro fiscal por aportar a un plan de pensiones",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadoras",
+    "url": "https://www.microsas.tools/calculadoras/",
+    "description": "Calculadora científica, de porcentajes, IVA, IMC y más",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calendario de limpieza",
+    "url": "https://www.microsas.tools/calendario-limpieza/",
+    "description": "Reparte las tareas de limpieza de casa por días y temporadas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calendario escolar 2026-2027",
+    "url": "https://www.microsas.tools/calendario-escolar/",
+    "description": "Fechas de clase y vacaciones de cada comunidad",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calendario laboral 2027",
+    "url": "https://www.microsas.tools/calendario-laboral/",
+    "description": "Festivos de cada comunidad, puentes y vacaciones",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calorías al caminar o correr",
+    "url": "https://www.microsas.tools/calorias-caminar-correr/",
+    "description": "Estima las calorías gastadas por pasos, distancia o tiempo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comparar dos nóminas",
+    "url": "https://www.microsas.tools/comparar-nominas/",
+    "description": "Compara dos nóminas y explica por qué ha cambiado el neto",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comparar textos",
+    "url": "https://www.microsas.tools/comparar-textos/",
+    "description": "Resalta las diferencias entre dos textos",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Conservación de alimentos",
+    "url": "https://www.microsas.tools/conservacion-alimentos/",
+    "description": "Indica cuánto dura un alimento en la nevera y el congelador",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Contador de días hábiles",
+    "url": "https://www.microsas.tools/calculadora-fechas/",
+    "description": "Cuenta los días naturales y hábiles entre dos fechas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Contador de palabras",
+    "url": "https://www.microsas.tools/contador-palabras/",
+    "description": "Cuenta palabras, caracteres, frases y párrafos",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Coste de un viaje en coche",
+    "url": "https://www.microsas.tools/coste-viaje-coche/",
+    "description": "Calcula el combustible y los peajes de un trayecto",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Creative Studio",
     "url": "https://ratrecordsnexus.com/pages/creative-studio",
     "description": "85 herramientas online gratuitas de imagen, vídeo, audio, pixel art y PDF",
     "category": "utilidades",
     "subcategory": "productividad",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cronómetro y temporizador",
+    "url": "https://www.microsas.tools/cronometro/",
+    "description": "Cronómetro, varios temporizadores y Pomodoro",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cuadrante de turnos",
+    "url": "https://www.microsas.tools/cuadrante-turnos/",
+    "description": "Organiza los turnos del mes y cuenta las horas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cuota de autónomos",
+    "url": "https://www.microsas.tools/cuota-autonomos/",
+    "description": "Calcula la cuota de autónomos según los ingresos reales",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuánta agua beber al día?",
+    "url": "https://www.microsas.tools/agua-al-dia/",
+    "description": "Estima el agua diaria recomendada",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuánta casa puedo pagar?",
+    "url": "https://www.microsas.tools/cuanta-casa-puedo-pagar/",
+    "description": "Estima el precio máximo de vivienda según sueldo y ahorros",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuánto cobrar por hora?",
+    "url": "https://www.microsas.tools/cuanto-cobrar-por-hora/",
+    "description": "Calcula la tarifa por hora de un autónomo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuánto falta para…?",
+    "url": "https://www.microsas.tools/cuanto-falta/",
+    "description": "Cuenta atrás para Navidad, Reyes o la fecha que elijas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -866,6 +2726,102 @@
     "status": "ok"
   },
   {
+    "name": "Diferencia horaria",
+    "url": "https://www.microsas.tools/diferencia-horaria/",
+    "description": "Compara la hora entre países y busca un momento para quedar",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Distancia para ver la tele",
+    "url": "https://www.microsas.tools/distancia-television/",
+    "description": "Calcula la distancia ideal según las pulgadas y la resolución",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Dividir la cuenta",
+    "url": "https://www.microsas.tools/dividir-cuenta/",
+    "description": "Reparte la cuenta de un restaurante con una foto del tique",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Edad de tu perro o gato",
+    "url": "https://www.microsas.tools/edad-perro-gato/",
+    "description": "Calcula la edad de una mascota en años humanos",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿En qué semana estamos?",
+    "url": "https://www.microsas.tools/que-semana-es/",
+    "description": "Muestra el número de semana de cualquier fecha",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Equivalencias de cocina",
+    "url": "https://www.microsas.tools/equivalencias-cocina/",
+    "description": "Convierte medidas y sustituye ingredientes",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Escalar recetas",
+    "url": "https://www.microsas.tools/escalar-recetas/",
+    "description": "Ajusta los ingredientes a otras raciones o moldes",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Explicador de nómina",
+    "url": "https://www.microsas.tools/explicador-nomina/",
+    "description": "Explica línea a línea los conceptos de una nómina",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Ferendum",
     "url": "https://ferendum.com/en/",
     "description": "Crea encuestas y votaciones online gratis",
@@ -889,12 +2845,408 @@
     "status": "ok"
   },
   {
+    "name": "Firma de correo",
+    "url": "https://www.microsas.tools/firma-correo/",
+    "description": "Diseña una firma de correo profesional con logo y redes",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gastos compartidos",
+    "url": "https://www.microsas.tools/gastos-compartidos/",
+    "description": "Calcula quién debe a quién en un viaje, una cena o un piso",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gastos de compra de vivienda",
+    "url": "https://www.microsas.tools/gastos-compra-vivienda/",
+    "description": "Calcula impuestos, notaría y registro al comprar un piso",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gastos de comunidad de vecinos",
+    "url": "https://www.microsas.tools/gastos-comunidad-vecinos/",
+    "description": "Reparte gastos y derramas entre los vecinos",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gastos hormiga y suscripciones",
+    "url": "https://www.microsas.tools/gastos-hormiga/",
+    "description": "Calcula lo que suman los pequeños gastos y las suscripciones",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Horario semanal",
+    "url": "https://www.microsas.tools/horario-semanal/",
+    "description": "Crea un horario de clases, trabajo o tareas con colores",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Horas extra y nocturnidad",
+    "url": "https://www.microsas.tools/horas-extra/",
+    "description": "Calcula el pago de horas extra, festivas y nocturnas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Impuesto de sucesiones y donaciones",
+    "url": "https://www.microsas.tools/impuesto-sucesiones/",
+    "description": "Estima el impuesto de una herencia o donación por comunidad",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Interés compuesto y ahorro",
+    "url": "https://www.microsas.tools/interes-compuesto/",
+    "description": "Calcula cómo crece un ahorro con aportaciones periódicas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ITP de coche de segunda mano",
+    "url": "https://www.microsas.tools/impuesto-coche-usado/",
+    "description": "Calcula el impuesto al comprar un vehículo usado a un particular",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "IVA e IRPF trimestral",
+    "url": "https://www.microsas.tools/iva-irpf-trimestral/",
+    "description": "Calcula los modelos 303 y 130 de un autónomo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Libro de gastos",
+    "url": "https://www.microsas.tools/libro-gastos/",
+    "description": "Extrae los datos de facturas y tiques para llevar los gastos",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Limpiar texto",
+    "url": "https://www.microsas.tools/limpiar-texto/",
+    "description": "Arregla saltos de línea y espacios de un texto pegado",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Medidor de anillos",
+    "url": "https://www.microsas.tools/medir-talla-anillo/",
+    "description": "Mide la talla de un anillo sobre la pantalla",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Menú semanal",
+    "url": "https://www.microsas.tools/menu-semanal/",
+    "description": "Planifica las comidas y saca la lista de la compra",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MicroSAS",
+    "url": "https://www.microsas.tools/",
+    "description": "Más de 300 herramientas y juegos gratuitos en español, sin registro",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Permiso por nacimiento y lactancia",
+    "url": "https://www.microsas.tools/permisos-nacimiento/",
+    "description": "Calcula las fechas y el importe del permiso por nacimiento",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Precio de venta con comisiones",
+    "url": "https://www.microsas.tools/precio-venta-comisiones/",
+    "description": "Calcula lo que ganas al vender en Wallapop, Vinted, eBay o Amazon",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Premios de la Lotería de Navidad",
+    "url": "https://www.microsas.tools/premios-loteria-navidad/",
+    "description": "Calcula lo que queda de un premio después de impuestos",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Premios de la Lotería del Niño",
+    "url": "https://www.microsas.tools/premios-loteria-nino/",
+    "description": "Calcula cuánto se cobra de un premio tras pagar a Hacienda",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Prescripción de deudas",
+    "url": "https://www.microsas.tools/prescripcion-deudas/",
+    "description": "Comprueba si una deuda ha prescrito",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Presupuesto familiar",
+    "url": "https://www.microsas.tools/presupuesto-familiar/",
+    "description": "Organiza los ingresos y gastos del mes en casa",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Propósitos de año nuevo",
+    "url": "https://www.microsas.tools/propositos-ano-nuevo/",
+    "description": "Convierte tus propósitos en objetivos semanales",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ración para tu perro o gato",
+    "url": "https://www.microsas.tools/racion-perro-gato/",
+    "description": "Calcula los gramos de pienso al día para una mascota",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Reclamar facturas impagadas",
+    "url": "https://www.microsas.tools/reclamar-factura/",
+    "description": "Calcula intereses de demora y redacta la reclamación",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Reducción de jornada",
+    "url": "https://www.microsas.tools/reduccion-jornada/",
+    "description": "Calcula el sueldo con una reducción por cuidado de familiares",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rentabilidad de un piso de alquiler",
+    "url": "https://www.microsas.tools/rentabilidad-alquiler/",
+    "description": "Calcula la rentabilidad bruta y neta de alquilar un piso",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Reparto de una herencia",
+    "url": "https://www.microsas.tools/reparto-herencia/",
+    "description": "Calcula cómo se reparte una herencia, con o sin testamento",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Resumir documentos",
+    "url": "https://www.microsas.tools/resumir-documentos/",
+    "description": "Resume un PDF, un Word o un texto largo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Reto de ahorro de 52 semanas",
+    "url": "https://www.microsas.tools/reto-ahorro-52-semanas/",
+    "description": "Tabla para ahorrar un poco cada semana durante un año",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Score7",
     "url": "https://score7.io/",
     "description": "Gestor online de torneos, clasificaciones y resultados",
     "category": "utilidades",
     "subcategory": "productividad",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Simulador de la Renta",
+    "url": "https://www.microsas.tools/simulador-renta/",
+    "description": "Estima si la declaración sale a pagar o a devolver",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Simulador de pensión de jubilación",
+    "url": "https://www.microsas.tools/pension-jubilacion/",
+    "description": "Estima la edad de jubilación y la pensión en España",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Subida de las pensiones en 2027",
+    "url": "https://www.microsas.tools/subida-pensiones-2027/",
+    "description": "Calcula cuánto sube una pensión en 2027",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -908,6 +3260,18 @@
     "tags": [
       "app",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tiempos de cocción",
+    "url": "https://www.microsas.tools/tiempos-de-coccion/",
+    "description": "Tiempos para huevos, pasta, arroz y legumbres, con temporizador",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
     ],
     "status": "ok"
   },
@@ -968,6 +3332,18 @@
     "status": "ok"
   },
   {
+    "name": "Anonimizar texto",
+    "url": "https://www.microsas.tools/anonimizar-texto/",
+    "description": "Tapa datos personales de un texto antes de compartirlo",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Brechas.es",
     "url": "https://brechas.es/",
     "description": "Registro público de brechas de seguridad y filtraciones de datos en España",
@@ -981,12 +3357,120 @@
     "status": "ok"
   },
   {
+    "name": "Cifrar archivo",
+    "url": "https://www.microsas.tools/cifrar-archivo/",
+    "description": "Protege archivos con contraseña y cifrado AES en el navegador",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cifrar mensaje",
+    "url": "https://www.microsas.tools/cifrar-mensaje/",
+    "description": "Cifra un texto con contraseña en el navegador",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprobar certificado SSL",
+    "url": "https://www.microsas.tools/comprobar-certificado-ssl/",
+    "description": "Consulta la caducidad y la validez del certificado de una web",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprobar hash de un archivo",
+    "url": "https://www.microsas.tools/comprobar-hash-archivo/",
+    "description": "Calcula el SHA-256, MD5 y otros hashes, y los compara",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprobar SPF, DKIM y DMARC",
+    "url": "https://www.microsas.tools/comprobar-spf-dkim-dmarc/",
+    "description": "Revisa la configuración antisuplantación del correo de un dominio",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Es estafa este mensaje?",
+    "url": "https://www.microsas.tools/detector-estafas/",
+    "description": "Busca señales de fraude en un SMS, un WhatsApp o un correo",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Es seguro este QR?",
+    "url": "https://www.microsas.tools/comprobar-qr/",
+    "description": "Muestra adónde lleva un QR y avisa de señales de fraude",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de contraseñas",
+    "url": "https://www.microsas.tools/generador-contrasenas/",
+    "description": "Crea contraseñas seguras o frases fáciles de recordar",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Have I Been Pwned",
     "url": "https://haveibeenpwned.com/",
     "description": "Comprueba si tu correo ha aparecido en alguna filtración de datos",
     "category": "utilidades",
     "subcategory": "seguridad",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Letra del DNI",
+    "url": "https://www.microsas.tools/letra-dni/",
+    "description": "Calcula la letra del DNI y valida NIE y CIF",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -1026,12 +3510,84 @@
     "status": "ok"
   },
   {
+    "name": "¿Se ha filtrado mi contraseña?",
+    "url": "https://www.microsas.tools/contrasena-filtrada/",
+    "description": "Comprueba si una contraseña aparece en filtraciones conocidas",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "TinEye",
     "url": "https://tineye.com/",
     "description": "Buscador de imágenes inverso para encontrar el origen de una foto",
     "category": "utilidades",
     "subcategory": "seguridad",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Validar IBAN",
+    "url": "https://www.microsas.tools/validar-iban/",
+    "description": "Comprueba si un IBAN es correcto y a qué banco pertenece",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Analizador web",
+    "url": "https://www.microsas.tools/analizar-web/",
+    "description": "Revisa el SEO, la seguridad y el acceso de las IA a una web",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprobar DNS",
+    "url": "https://www.microsas.tools/comprobar-dns/",
+    "description": "Consulta los registros DNS, el WHOIS y la propagación de un dominio",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprobar redirecciones",
+    "url": "https://www.microsas.tools/comprobar-redirecciones/",
+    "description": "Sigue la cadena de redirecciones de una o varias URL",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuál es mi IP?",
+    "url": "https://www.microsas.tools/cual-es-mi-ip/",
+    "description": "Muestra tu IP pública y tu operador",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -1127,6 +3683,30 @@
     "status": "ok"
   },
   {
+    "name": "Test de cámara y micrófono",
+    "url": "https://www.microsas.tools/test-camara-microfono/",
+    "description": "Prueba la cámara, el micrófono y los altavoces antes de una videollamada",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Test de velocidad",
+    "url": "https://www.microsas.tools/test-de-velocidad/",
+    "description": "Mide la descarga, la subida y la latencia de tu conexión",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Test My Site",
     "url": "https://testmysite.withgoogle.com/intl/en-gb",
     "description": "Test de velocidad y rendimiento de sitios web móviles de Google",
@@ -1136,6 +3716,18 @@
       "online"
     ],
     "status": "dead"
+  },
+  {
+    "name": "Vista previa de enlaces",
+    "url": "https://www.microsas.tools/vista-previa-enlaces/",
+    "description": "Muestra cómo se verá un enlace al compartirlo en redes",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
   },
   {
     "name": "webhint",
@@ -1248,6 +3840,18 @@
     "status": "ok"
   },
   {
+    "name": "Colores y paletas",
+    "url": "https://www.microsas.tools/colores/",
+    "description": "Convierte colores, crea paletas y comprueba el contraste",
+    "category": "diseno",
+    "subcategory": "color",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Coolors",
     "url": "https://coolors.co/",
     "description": "Generador rápido de paletas de color, con miles de combinaciones para explorar",
@@ -1349,6 +3953,18 @@
     "status": "ok"
   },
   {
+    "name": "Antes y después",
+    "url": "https://www.microsas.tools/antes-y-despues/",
+    "description": "Compara dos fotos con una barra deslizante",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "AutoDraw",
     "url": "https://www.autodraw.com/",
     "description": "Convierte garabatos en dibujos limpios, de Google",
@@ -1404,6 +4020,78 @@
     "status": "ok"
   },
   {
+    "name": "Collage de fotos",
+    "url": "https://www.microsas.tools/collage-fotos/",
+    "description": "Combina de 2 a 9 fotos con plantillas para redes o papel",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprimir imagen",
+    "url": "https://www.microsas.tools/comprimir-imagen/",
+    "description": "Reduce el peso de imágenes JPG, PNG y WebP",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Crear GIF con fotos",
+    "url": "https://www.microsas.tools/crear-gif/",
+    "description": "Monta un GIF animado a partir de varias fotos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cuadrícula para dibujar",
+    "url": "https://www.microsas.tools/cuadricula-para-dibujar/",
+    "description": "Superpone una cuadrícula a una foto o la convierte en dibujo",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Difuminar imagen",
+    "url": "https://www.microsas.tools/difuminar-imagen/",
+    "description": "Pixela o tapa caras, matrículas y datos en una foto",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Editor de fotos",
+    "url": "https://www.microsas.tools/editor-fotos/",
+    "description": "Ajusta luz y color, y añade filtros o texto a tus fotos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Ezgif",
     "url": "https://ezgif.com/",
     "description": "Crea, recorta, convierte y optimiza GIF y otras animaciones",
@@ -1415,12 +4103,36 @@
     "status": "ok"
   },
   {
+    "name": "Foto a dibujo para colorear",
+    "url": "https://www.microsas.tools/foto-para-colorear/",
+    "description": "Convierte una foto en una lámina para colorear",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Fotor",
     "url": "https://www.fotor.com/es/",
     "description": "Editor de fotos online con herramientas de retoque y diseño",
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Fotos para vender",
+    "url": "https://www.microsas.tools/fotos-para-vender/",
+    "description": "Prepara por lotes fotos de productos para Wallapop, Vinted o tu tienda",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -1492,6 +4204,18 @@
     "status": "ok"
   },
   {
+    "name": "Imagen a SVG",
+    "url": "https://www.microsas.tools/imagen-a-svg/",
+    "description": "Vectoriza fotos, logos y firmas",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Inpaint",
     "url": "https://theinpaint.com/",
     "description": "Borra objetos no deseados y repara imperfecciones en fotos",
@@ -1543,6 +4267,54 @@
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Miniatura para YouTube",
+    "url": "https://www.microsas.tools/miniatura-youtube/",
+    "description": "Diseña la miniatura de un vídeo con foto y texto",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Mockup de móvil",
+    "url": "https://www.microsas.tools/mockup-movil/",
+    "description": "Coloca una captura dentro de un móvil, tableta u ordenador",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Partir imagen en trozos",
+    "url": "https://www.microsas.tools/partir-imagen/",
+    "description": "Divide una foto en cuadrícula, por ejemplo para Instagram",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Patrón de punto de cruz",
+    "url": "https://www.microsas.tools/patron-punto-de-cruz/",
+    "description": "Convierte una foto en un patrón de bordado con hilos DMC",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -1632,6 +4404,30 @@
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Quitar fondo",
+    "url": "https://www.microsas.tools/quitar-fondo/",
+    "description": "Quita el fondo de una imagen con IA y la guarda en PNG o SVG",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Redimensionar imagen",
+    "url": "https://www.microsas.tools/redimensionar-imagen/",
+    "description": "Cambia el tamaño de una imagen por píxeles, porcentaje o red social",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -2369,6 +5165,30 @@
     "category": "ia",
     "subcategory": "audio",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Texto a voz",
+    "url": "https://www.microsas.tools/texto-a-voz/",
+    "description": "Convierte texto en audio MP3 con voces naturales en 39 idiomas",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Transcribir audio",
+    "url": "https://www.microsas.tools/transcribir-audio/",
+    "description": "Pasa a texto notas de voz, entrevistas y vídeos",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -3161,6 +5981,30 @@
     "status": "ok"
   },
   {
+    "name": "Generador de degradados y sombras CSS",
+    "url": "https://www.microsas.tools/generador-css/",
+    "description": "Crea degradados y sombras CSS de forma visual",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de favicon",
+    "url": "https://www.microsas.tools/generador-favicon/",
+    "description": "Crea un favicon desde un logo, una letra o un emoji",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Laws of UX",
     "url": "https://lawsofux.com/",
     "description": "Principios de psicología aplicados al diseño de interfaces",
@@ -3749,6 +6593,18 @@
     "status": "ok"
   },
   {
+    "name": "Expresiones cron",
+    "url": "https://www.microsas.tools/expresiones-cron/",
+    "description": "Explica expresiones cron en español y ayuda a crearlas",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "FreeFormatter XML Formatter",
     "url": "https://www.freeformatter.com/xml-formatter.html#before-output",
     "description": "Formatea y embellece XML online",
@@ -3771,12 +6627,84 @@
     "status": "ok"
   },
   {
+    "name": "Generador de .htaccess",
+    "url": "https://www.microsas.tools/generador-htaccess/",
+    "description": "Crea un .htaccess con redirecciones, caché y seguridad",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de datos estructurados",
+    "url": "https://www.microsas.tools/generador-schema/",
+    "description": "Crea marcado Schema.org en JSON-LD",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de meta tags",
+    "url": "https://www.microsas.tools/generador-meta-tags/",
+    "description": "Crea las etiquetas SEO y sociales de una web con vista previa",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de robots.txt",
+    "url": "https://www.microsas.tools/generador-robots-txt/",
+    "description": "Crea un robots.txt, con reglas para los robots de IA",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Generador de sitemap.xml",
+    "url": "https://www.microsas.tools/generador-sitemap/",
+    "description": "Crea el sitemap de una web rastreándola o desde una lista",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Google Static Markers",
     "url": "https://www.birdtheme.org/useful/staticmarkers.html",
     "description": "Generador de marcadores para la API de mapas estáticos de Google",
     "category": "desarrollo",
     "subcategory": "herramientas",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Herramientas para desarrolladores",
+    "url": "https://www.microsas.tools/herramientas-desarrolladores/",
+    "description": "Utilidades de JSON, YAML, Base64, binario y más",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -4416,6 +7344,18 @@
     "status": "ok"
   },
   {
+    "name": "Aprender la hora",
+    "url": "https://www.microsas.tools/aprender-la-hora/",
+    "description": "Juego para aprender a leer el reloj de agujas",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Blockchain Demo",
     "url": "https://anders.com/blockchain/",
     "description": "Demo visual e interactiva de cómo funciona una blockchain",
@@ -4460,6 +7400,54 @@
     "status": "ok"
   },
   {
+    "name": "Calculadora de nota de la PAU",
+    "url": "https://www.microsas.tools/nota-selectividad/",
+    "description": "Calcula la nota de acceso y de admisión a la universidad",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Calculadora de nota media",
+    "url": "https://www.microsas.tools/calcular-nota-media/",
+    "description": "Calcula la media simple o ponderada y la nota que necesitas",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Conjugador de verbos",
+    "url": "https://www.microsas.tools/conjugador-verbos/",
+    "description": "Conjuga verbos en español en todos los tiempos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Corregir examen tipo test",
+    "url": "https://www.microsas.tools/corregir-examen-test/",
+    "description": "Calcula la nota de un test, con o sin penalización",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Desmos",
     "url": "https://www.desmos.com/calculator",
     "description": "Calculadora gráfica online",
@@ -4493,12 +7481,48 @@
     "status": "ok"
   },
   {
+    "name": "Generador de citas APA y MLA",
+    "url": "https://www.microsas.tools/generador-citas-apa/",
+    "description": "Crea referencias bibliográficas en APA y MLA",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "GeoGebra",
     "url": "https://www.geogebra.org/?lang=es-ES",
     "description": "Herramientas matemáticas gratuitas de geometría, álgebra y cálculo",
     "category": "aprender",
     "subcategory": "ciencia",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Matemáticas paso a paso",
+    "url": "https://www.microsas.tools/matematicas-paso-a-paso/",
+    "description": "Resuelve fracciones, ecuaciones y reglas de tres explicando cada paso",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Planificador de estudio",
+    "url": "https://www.microsas.tools/planificador-de-estudio/",
+    "description": "Reparte el estudio de cada asignatura hasta los exámenes",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -4521,6 +7545,54 @@
     "category": "aprender",
     "subcategory": "ciencia",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Separar en sílabas",
+    "url": "https://www.microsas.tools/separar-silabas/",
+    "description": "Divide palabras en sílabas y señala la tónica",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tabla periódica interactiva",
+    "url": "https://www.microsas.tools/tabla-periodica/",
+    "description": "Consulta los datos de los 118 elementos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tablas de multiplicar",
+    "url": "https://www.microsas.tools/tablas-de-multiplicar/",
+    "description": "Juego para aprender las tablas, con fichas para imprimir",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tarjetas de estudio",
+    "url": "https://www.microsas.tools/tarjetas-de-estudio/",
+    "description": "Crea y repasa tarjetas de pregunta y respuesta",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -5653,6 +8725,30 @@
     "status": "ok"
   },
   {
+    "name": "Foto de carné",
+    "url": "https://www.microsas.tools/foto-carne/",
+    "description": "Prepara fotos con la medida del DNI, el pasaporte o un visado",
+    "category": "foto-video",
+    "subcategory": "fotografia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Quitar metadatos de fotos",
+    "url": "https://www.microsas.tools/quitar-metadatos-foto/",
+    "description": "Consulta y borra el GPS, la cámara y la fecha de tus fotos",
+    "category": "foto-video",
+    "subcategory": "fotografia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Audio Sync Fixer",
     "url": "https://ratrecordsnexus.com/pages/audio-sync-fixer",
     "description": "Corrige el desfase entre el audio y la imagen de un vídeo",
@@ -5670,6 +8766,18 @@
     "category": "foto-video",
     "subcategory": "video",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Audiograma",
+    "url": "https://www.microsas.tools/audiograma/",
+    "description": "Convierte un audio en un vídeo con la onda en movimiento",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -5697,6 +8805,54 @@
     "status": "ok"
   },
   {
+    "name": "Cambiar la voz",
+    "url": "https://www.microsas.tools/cambiar-voz/",
+    "description": "Transforma la voz de una grabación: grave, robot, radio o anónima",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Comprimir vídeo",
+    "url": "https://www.microsas.tools/comprimir-video/",
+    "description": "Reduce un vídeo hasta el peso que necesites",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cortar vídeo",
+    "url": "https://www.microsas.tools/cortar-video/",
+    "description": "Recorta un trozo de vídeo sin perder calidad",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Editor de vídeo",
+    "url": "https://www.microsas.tools/editor-video/",
+    "description": "Corta, añade música y subtítulos, y pasa vídeos a vertical",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Gameplay Reframer",
     "url": "https://ratrecordsnexus.com/pages/gameplay-reframer",
     "description": "Convierte partidas grabadas en clips verticales y recoloca el HUD",
@@ -5714,6 +8870,18 @@
     "category": "foto-video",
     "subcategory": "video",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Grabar pantalla",
+    "url": "https://www.microsas.tools/grabar-pantalla/",
+    "description": "Graba la pantalla con sonido, micrófono y cámara",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -5776,6 +8944,30 @@
     "status": "ok"
   },
   {
+    "name": "Poner subtítulos a un vídeo",
+    "url": "https://www.microsas.tools/poner-subtitulos-video/",
+    "description": "Genera subtítulos automáticos con IA y deja corregirlos",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rotar vídeo",
+    "url": "https://www.microsas.tools/rotar-video/",
+    "description": "Gira, voltea, recorta y cambia la velocidad de un vídeo",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Screen Recorder",
     "url": "https://ratrecordsnexus.com/pages/screen-recorder",
     "description": "Graba la pantalla o una pestaña, con el micrófono en una pista aparte",
@@ -5818,6 +9010,18 @@
     "status": "ok"
   },
   {
+    "name": "Unir vídeos",
+    "url": "https://www.microsas.tools/unir-videos/",
+    "description": "Junta varios clips en un solo vídeo",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Video Compressor",
     "url": "https://ratrecordsnexus.com/pages/video-compressor",
     "description": "Reduce un vídeo hasta el tamaño de archivo que elijas",
@@ -5851,12 +9055,84 @@
     "status": "ok"
   },
   {
+    "name": "Vídeo a foto",
+    "url": "https://www.microsas.tools/video-a-foto/",
+    "description": "Extrae fotogramas de un vídeo a resolución completa",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Vídeo a GIF",
+    "url": "https://www.microsas.tools/video-a-gif/",
+    "description": "Convierte un fragmento de vídeo en un GIF animado",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Vídeo en bucle",
+    "url": "https://www.microsas.tools/video-en-bucle/",
+    "description": "Repite un vídeo, lo invierte o lo hace de ida y vuelta",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "ABA Games",
     "url": "https://www.asahi-net.or.jp/~cs8k-cyu/",
     "description": "Colección de pequeños juegos arcade creados por un desarrollador japonés",
     "category": "juegos",
     "subcategory": "online",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Adivina el país",
+    "url": "https://www.microsas.tools/adivina-el-pais/",
+    "description": "Reconoce países por su silueta o su bandera",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ahorcado",
+    "url": "https://www.microsas.tools/ahorcado/",
+    "description": "Ahorcado con cinco palabras nuevas cada día",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ajedrez",
+    "url": "https://www.microsas.tools/ajedrez/",
+    "description": "Ajedrez contra la máquina o con un amigo",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -5873,12 +9149,84 @@
     "status": "ok"
   },
   {
+    "name": "Billar bola 8",
+    "url": "https://www.microsas.tools/billar/",
+    "description": "Billar americano con física realista",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Brisca",
+    "url": "https://www.microsas.tools/brisca/",
+    "description": "Brisca con baraja española, solo o con un amigo",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Buscaminas sin adivinar",
+    "url": "https://www.microsas.tools/buscaminas/",
+    "description": "Buscaminas que siempre se resuelve con lógica",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cara secreta",
+    "url": "https://www.microsas.tools/cara-secreta/",
+    "description": "Adivina el personaje con preguntas de sí o no",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Chinchón",
+    "url": "https://www.microsas.tools/chinchon/",
+    "description": "Chinchón con baraja española, solo o con amigos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Chronophoto",
     "url": "https://www.chronophoto.app/game.html",
     "description": "Juego para adivinar el año en que se tomó una foto",
     "category": "juegos",
     "subcategory": "online",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cinco letras",
+    "url": "https://www.microsas.tools/cinco-letras/",
+    "description": "Adivina una palabra de cinco letras en seis intentos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -5895,9 +9243,57 @@
     "status": "ok"
   },
   {
+    "name": "Cuatro en raya",
+    "url": "https://www.microsas.tools/cuatro-en-raya/",
+    "description": "Cuatro en raya contra la máquina o con un amigo",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Cuánto Crees",
     "url": "https://cuantocrees.com/",
     "description": "Juego para adivinar números y competir con amigos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Damas",
+    "url": "https://www.microsas.tools/damas/",
+    "description": "Damas con reglas españolas",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Dibuja y adivina",
+    "url": "https://www.microsas.tools/dibuja-y-adivina/",
+    "description": "Dibuja para que tus amigos adivinen la palabra",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Dominó",
+    "url": "https://www.microsas.tools/domino/",
+    "description": "Dominó individual o por parejas",
     "category": "juegos",
     "subcategory": "online",
     "tags": [
@@ -5929,12 +9325,48 @@
     "status": "ok"
   },
   {
+    "name": "Encuentra el color distinto",
+    "url": "https://www.microsas.tools/test-colores/",
+    "description": "Encuentra la casilla con un tono diferente",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Escalera de palabras",
+    "url": "https://www.microsas.tools/escalera-de-palabras/",
+    "description": "Pasa de una palabra a otra cambiando una letra cada vez",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Hop.Earth",
     "url": "https://hop.earth/",
     "description": "Juego web para recorrer el mundo saltando entre lugares",
     "category": "juegos",
     "subcategory": "online",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hundir la flota",
+    "url": "https://www.microsas.tools/hundir-la-flota/",
+    "description": "Coloca tus barcos y hunde los del rival",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -5951,12 +9383,48 @@
     "status": "ok"
   },
   {
+    "name": "Kakuro",
+    "url": "https://www.microsas.tools/kakuro/",
+    "description": "Crucigramas de sumas con solución única",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "NandGame",
     "url": "http://nandgame.com/",
     "description": "Juego para construir un ordenador desde cero con puertas NAND",
     "category": "juegos",
     "subcategory": "online",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Nonograma",
+    "url": "https://www.microsas.tools/nonograma/",
+    "description": "Descubre dibujos ocultos con pistas numéricas",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Parchís",
+    "url": "https://www.microsas.tools/parchis/",
+    "description": "Parchís contra la máquina o con amigos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -5974,12 +9442,144 @@
     "status": "ok"
   },
   {
+    "name": "Puzzle online",
+    "url": "https://www.microsas.tools/puzzle-online/",
+    "description": "Puzles de 24 a 1000 piezas, también con tu foto",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Quién fue?",
+    "url": "https://www.microsas.tools/quien-fue/",
+    "description": "Resuelve casos de asesinato con lógica",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Solitario",
+    "url": "https://www.microsas.tools/solitario/",
+    "description": "Solitario de cartas con partidas que tienen solución",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sopa de letras",
+    "url": "https://www.microsas.tools/sopa-de-letras/",
+    "description": "Juega por temas o crea e imprime la tuya",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Starfling",
     "url": "https://playstarfling.com/",
     "description": "Juego web de reflejos donde se lanza y encadena",
     "category": "juegos",
     "subcategory": "online",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¡Stop!",
+    "url": "https://www.microsas.tools/stop/",
+    "description": "El juego de las categorías y la letra, con salas para amigos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sudoku",
+    "url": "https://www.microsas.tools/sudoku/",
+    "description": "Sudokus de cuatro niveles con pistas",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Test de clics por segundo",
+    "url": "https://www.microsas.tools/test-clics/",
+    "description": "Mide lo rápido que haces clic",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Test de cálculo mental",
+    "url": "https://www.microsas.tools/calculo-mental/",
+    "description": "Operaciones contra el reloj cada vez más difíciles",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Test de mecanografía",
+    "url": "https://www.microsas.tools/test-mecanografia/",
+    "description": "Mide tu velocidad y precisión al teclear",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Test de memoria",
+    "url": "https://www.microsas.tools/test-memoria/",
+    "description": "Repite secuencias y patrones de casillas",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Test de reflejos",
+    "url": "https://www.microsas.tools/test-reflejos/",
+    "description": "Mide tu tiempo de reacción en milisegundos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -6095,6 +9695,42 @@
     "status": "ok"
   },
   {
+    "name": "Amanecer y atardecer",
+    "url": "https://www.microsas.tools/amanecer-atardecer/",
+    "description": "Muestra a qué hora sale y se pone el sol",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Aniversario de adopción de tu mascota",
+    "url": "https://www.microsas.tools/aniversario-adopcion-mascota/",
+    "description": "Calcula cuánto tiempo lleva una mascota en casa",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Aniversario de boda",
+    "url": "https://www.microsas.tools/aniversario-de-boda/",
+    "description": "Calcula los años de casados y qué bodas se celebran",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Blob Opera",
     "url": "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw?hl=en&cp=e30.",
     "description": "Experimento de Google para crear ópera con voces de blobs",
@@ -6126,6 +9762,54 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cuento con su nombre",
+    "url": "https://www.microsas.tools/cuento-con-su-nombre/",
+    "description": "Crea un cuento infantil personalizado con dibujos y voz",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuánto dura vuestra amistad?",
+    "url": "https://www.microsas.tools/cuanto-tiempo-somos-amigos/",
+    "description": "Calcula el tiempo desde que dos amigos se conocieron",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuánto tiempo llevas con tu familia?",
+    "url": "https://www.microsas.tools/cuanto-tiempo-llevamos-juntos-familia/",
+    "description": "Calcula los días compartidos con padres y abuelos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Cuánto tiempo lleváis juntos?",
+    "url": "https://www.microsas.tools/cuanto-tiempo-llevamos-juntos/",
+    "description": "Calcula el tiempo que lleva junta una pareja",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
     ],
     "status": "ok"
   },
@@ -6172,6 +9856,18 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Fases de la luna",
+    "url": "https://www.microsas.tools/fases-de-la-luna/",
+    "description": "Calendario lunar con la fase de cada día",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
     ],
     "status": "ok"
   },
@@ -6288,9 +9984,33 @@
     "status": "ok"
   },
   {
+    "name": "Mapa de las elecciones generales 2026",
+    "url": "https://www.microsas.tools/mapa-elecciones-generales-2026/",
+    "description": "Resultados electorales municipio a municipio",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "MuscleWiki",
     "url": "https://musclewiki.com/",
     "description": "Mapa muscular interactivo con ejercicios para cada músculo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "¿Qué día de la semana fue?",
+    "url": "https://www.microsas.tools/que-dia-de-la-semana-fue/",
+    "description": "Averigua en qué día cayó cualquier fecha",
     "category": "curiosidades",
     "subcategory": "general",
     "tags": [
@@ -6317,6 +10037,18 @@
     "category": "curiosidades",
     "subcategory": "general",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Santoral",
+    "url": "https://www.microsas.tools/santoral/",
+    "description": "Consulta qué santo se celebra cada día",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
