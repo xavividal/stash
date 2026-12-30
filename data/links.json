@@ -33,6 +33,28 @@
     "status": "ok"
   },
   {
+    "name": "Audio Trimmer & Joiner",
+    "url": "https://ratrecordsnexus.com/pages/audio-trimmer-joiner",
+    "description": "Corta, reordena y une archivos de audio",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HEIC to JPG",
+    "url": "https://ratrecordsnexus.com/pages/heic-to-jpg",
+    "description": "Convierte por lotes fotos HEIC del iPhone a JPG",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "MiniTools",
     "url": "https://getminitools.com/",
     "description": "Colección de herramientas online gratuitas sin registro",
@@ -67,6 +89,28 @@
     "status": "ok"
   },
   {
+    "name": "MP3 Converter",
+    "url": "https://ratrecordsnexus.com/pages/mp3-converter",
+    "description": "Convierte audio a MP3 por lotes, con recorte, etiquetas y portada",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MP4 to MP3",
+    "url": "https://ratrecordsnexus.com/pages/mp4-to-mp3",
+    "description": "Extrae el audio de un vídeo en MP3 o WAV",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "UnitJuggler",
     "url": "https://www.unitjuggler.com/index-es.html",
     "description": "Convertidor de unidades de medida online",
@@ -79,9 +123,31 @@
     "status": "ok"
   },
   {
+    "name": "Video Converter",
+    "url": "https://ratrecordsnexus.com/pages/video-converter",
+    "description": "Convierte vídeos a MP4, WebM, MP3 o GIF, con recorte",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Webatic HTML Entities",
     "url": "https://www.webatic.com/html-entities-convertor",
     "description": "Codifica y decodifica entidades HTML de forma rápida en el navegador",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WebP to PNG",
+    "url": "https://ratrecordsnexus.com/pages/webp-to-png",
+    "description": "Convierte WebP a PNG transparente y extrae fotogramas de animaciones",
     "category": "utilidades",
     "subcategory": "conversores",
     "tags": [
@@ -100,6 +166,50 @@
       "online"
     ],
     "status": "review"
+  },
+  {
+    "name": "Facebook Video & Reels Downloader",
+    "url": "https://ratrecordsnexus.com/pages/facebook-video-downloader",
+    "description": "Descarga vídeos y Reels públicos de Facebook en MP4",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Instagram Video Downloader",
+    "url": "https://ratrecordsnexus.com/pages/instagram-video-downloader",
+    "description": "Descarga Reels, portadas y fotos públicas de Instagram",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pinterest Video Downloader",
+    "url": "https://ratrecordsnexus.com/pages/pinterest-video-downloader",
+    "description": "Descarga en MP4 los vídeos de Pinterest",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Reddit Video Downloader",
+    "url": "https://ratrecordsnexus.com/pages/reddit-video-downloader",
+    "description": "Descarga vídeos de Reddit en MP4, con sonido cuando está disponible",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
   },
   {
     "name": "RedditSave",
@@ -125,6 +235,28 @@
     "status": "ok"
   },
   {
+    "name": "Threads Video Downloader",
+    "url": "https://ratrecordsnexus.com/pages/threads-video-downloader",
+    "description": "Descarga en MP4 los vídeos públicos de Threads",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TikTok Video Downloader",
+    "url": "https://ratrecordsnexus.com/pages/tiktok-video-downloader",
+    "description": "Comprueba si un TikTok se puede guardar y recorta tus propios clips",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Transkriptor YouTube Audio Downloader",
     "url": "https://transkriptor.com/youtube-audio-downloader/",
     "description": "Descarga el audio de vídeos de YouTube",
@@ -134,6 +266,28 @@
       "online"
     ],
     "status": "review"
+  },
+  {
+    "name": "X (Twitter) Video Downloader",
+    "url": "https://ratrecordsnexus.com/pages/x-video-downloader",
+    "description": "Descarga en MP4 los vídeos de una publicación de X",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "YouTube Video Downloader",
+    "url": "https://ratrecordsnexus.com/pages/youtube-video-downloader",
+    "description": "Descarga vídeos y Shorts públicos de YouTube en MP4",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
   },
   {
     "name": "AppSorteos Equipos",
@@ -247,6 +401,17 @@
     "status": "ok"
   },
   {
+    "name": "Fantasy Name Forge",
+    "url": "https://ratrecordsnexus.com/pages/fantasy-name-forge",
+    "description": "Genera nombres de fantasía para personajes, pueblos, dragones y objetos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Generador de DNI",
     "url": "https://generadordni.es/",
     "description": "Genera números de DNI españoles válidos para pruebas",
@@ -303,9 +468,31 @@
     "status": "ok"
   },
   {
+    "name": "Invoice Generator",
+    "url": "https://ratrecordsnexus.com/pages/invoice-generator",
+    "description": "Genera presupuestos y facturas en PDF, con impuestos y pagos",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "LCD/LED Screenshot Generator",
     "url": "http://avtanski.net/projects/lcd/",
     "description": "Genera capturas con estilo de pantalla LCD o LED",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Meme Generator",
+    "url": "https://ratrecordsnexus.com/pages/meme-generator",
+    "description": "Crea memes con imágenes, GIF o vídeo",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
@@ -358,6 +545,17 @@
     "status": "ok"
   },
   {
+    "name": "QR Code Generator",
+    "url": "https://ratrecordsnexus.com/pages/qr-code-generator",
+    "description": "Genera códigos QR con tu logo, en PNG o SVG",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "QR.io",
     "url": "https://qr.io/",
     "description": "Generador de códigos QR personalizables",
@@ -381,9 +579,31 @@
     "status": "ok"
   },
   {
+    "name": "Resume Builder",
+    "url": "https://ratrecordsnexus.com/pages/resume-builder",
+    "description": "Crea un currículum y lo exporta en PDF, DOCX o texto",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Screenmessage",
     "url": "https://screenmessage.com/xerr",
     "description": "Muestra un mensaje a pantalla completa desde una URL",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Spin the Wheel",
+    "url": "https://ratrecordsnexus.com/pages/spin-the-wheel",
+    "description": "Ruleta para elegir un ganador o sortear varios nombres sin repetir",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
@@ -417,6 +637,28 @@
     "name": "Testing Data Generator",
     "url": "https://testingdatagenerator.com/",
     "description": "Genera datos de prueba personalizados para testing",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tier List Maker",
+    "url": "https://ratrecordsnexus.com/pages/tier-list-maker",
+    "description": "Crea tier lists con imágenes, con tableros que se pueden guardar",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tournament Bracket Maker",
+    "url": "https://ratrecordsnexus.com/pages/bracket-maker",
+    "description": "Crea cuadros de torneo o ligas con marcadores y clasificación",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
@@ -480,6 +722,28 @@
     "status": "ok"
   },
   {
+    "name": "PDF Converter",
+    "url": "https://ratrecordsnexus.com/pages/pdf-converter",
+    "description": "Une archivos en PDF y convierte sus páginas en imágenes o texto",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PDF OCR",
+    "url": "https://ratrecordsnexus.com/pages/pdf-ocr",
+    "description": "Convierte escaneos en PDF con búsqueda y texto editable",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Soda PDF Online Tools",
     "url": "https://www.sodapdf.com/freeonlinetools/",
     "description": "Herramientas online gratuitas para editar y convertir PDF",
@@ -505,6 +769,17 @@
     "name": "AlternativeTo",
     "url": "https://alternativeto.net/",
     "description": "Buscador de alternativas a cualquier software y aplicación",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Creative Studio",
+    "url": "https://ratrecordsnexus.com/pages/creative-studio",
+    "description": "85 herramientas online gratuitas de imagen, vídeo, audio, pixel art y PDF",
     "category": "utilidades",
     "subcategory": "productividad",
     "tags": [
@@ -566,6 +841,17 @@
     "tags": [
       "app",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Word Counter",
+    "url": "https://ratrecordsnexus.com/pages/word-counter",
+    "description": "Cuenta palabras y caracteres y estima el tiempo de locución",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -662,9 +948,42 @@
     "status": "ok"
   },
   {
+    "name": "Gamepad Tester",
+    "url": "https://ratrecordsnexus.com/pages/gamepad-tester",
+    "description": "Prueba el mando y mide la deriva de los sticks",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "GTmetrix",
     "url": "https://gtmetrix.com/",
     "description": "Analiza la velocidad y el rendimiento de una página web",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Keyboard Tester",
+    "url": "https://ratrecordsnexus.com/pages/keyboard-tester",
+    "description": "Prueba el teclado y detecta pulsaciones perdidas o dobles",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Microphone Test",
+    "url": "https://ratrecordsnexus.com/pages/mic-test",
+    "description": "Prueba el micrófono: compara voz y ruido de sala y detecta saturación",
     "category": "utilidades",
     "subcategory": "web",
     "tags": [
@@ -773,9 +1092,53 @@
     "status": "ok"
   },
   {
+    "name": "Pixel Art Character Creator",
+    "url": "https://ratrecordsnexus.com/pages/pixel-art-character-creator",
+    "description": "Crea personajes de RPG en pixel art, con hoja de animación o GIF",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pixel Art Profile Picture Maker",
+    "url": "https://ratrecordsnexus.com/pages/pixel-art-profile-picture-maker",
+    "description": "Crea fotos de perfil en pixel art",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "HexPalette",
     "url": "https://hexpalette.com",
     "description": "Generador de paletas de color y laboratorio de colores",
+    "category": "diseno",
+    "subcategory": "color",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pixel Art Palette Generator",
+    "url": "https://ratrecordsnexus.com/pages/pixel-art-palette-generator",
+    "description": "Extrae una paleta de colores de cualquier foto",
+    "category": "diseno",
+    "subcategory": "color",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sprite Palette Swapper",
+    "url": "https://ratrecordsnexus.com/pages/sprite-palette-swapper",
+    "description": "Cambia la paleta de colores de una hoja de sprites completa",
     "category": "diseno",
     "subcategory": "color",
     "tags": [
@@ -818,6 +1181,39 @@
     "status": "ok"
   },
   {
+    "name": "Album Cover Maker",
+    "url": "https://ratrecordsnexus.com/pages/album-cover-maker",
+    "description": "Diseña portadas de discos con plantillas, hasta 4000 × 4000",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Background Remover",
+    "url": "https://ratrecordsnexus.com/pages/background-remover",
+    "description": "Quita el fondo de imágenes por lotes con IA y retoca los bordes",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Band Merch Mockup Maker",
+    "url": "https://ratrecordsnexus.com/pages/band-merch-mockup-maker",
+    "description": "Previsualiza diseños en camisetas, sudaderas y carátulas de discos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "BeFunky",
     "url": "https://www.befunky.com/es/",
     "description": "Editor de fotos, collages y diseño gráfico online",
@@ -851,6 +1247,17 @@
     "status": "ok"
   },
   {
+    "name": "GIF Resizer & Optimizer",
+    "url": "https://ratrecordsnexus.com/pages/gif-resizer-optimizer",
+    "description": "Redimensiona y comprime GIF por píxeles, porcentaje o peso",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Hotpot AI",
     "url": "https://hotpot.ai/tools",
     "description": "Herramientas de IA para generar arte, mejorar fotos y quitar fondos",
@@ -865,6 +1272,39 @@
     "name": "iLoveIMG",
     "url": "https://www.iloveimg.com/",
     "description": "Herramientas online para redimensionar, comprimir y editar imágenes",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Image Compressor",
+    "url": "https://ratrecordsnexus.com/pages/image-compressor",
+    "description": "Comprime imágenes por lotes hasta un tamaño máximo en KB",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Image Resizer",
+    "url": "https://ratrecordsnexus.com/pages/image-resizer",
+    "description": "Redimensiona imágenes por píxeles, porcentaje, impresión o peso",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Image to Pixel Art Converter",
+    "url": "https://ratrecordsnexus.com/pages/image-to-pixel-art",
+    "description": "Convierte una foto en pixel art o en un sprite de 32 × 32",
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
@@ -895,9 +1335,31 @@
     "status": "ok"
   },
   {
+    "name": "Logo Maker",
+    "url": "https://ratrecordsnexus.com/pages/logo-maker",
+    "description": "Crea logos y escudos para grupos, equipos o gremios",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "LunaPic",
     "url": "https://www2.lunapic.com/editor/",
     "description": "Editor de fotos online gratuito con muchos efectos y ajustes",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Photo Collage Maker",
+    "url": "https://ratrecordsnexus.com/pages/collage-maker",
+    "description": "Crea collages de hasta 12 fotos para imprimir o para redes",
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
@@ -917,9 +1379,31 @@
     "status": "ok"
   },
   {
+    "name": "Pixel Art Studio",
+    "url": "https://ratrecordsnexus.com/pages/rat-records-pixel-studio",
+    "description": "Editor para dibujar y animar sprites, con capas y papel cebolla",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Pixlr",
     "url": "https://pixlr.com/es/",
     "description": "Editor de fotos online con herramientas de IA y diseño",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PNG to SVG Converter",
+    "url": "https://ratrecordsnexus.com/pages/png-to-svg",
+    "description": "Convierte logos y sprites PNG en SVG con capas de color editables",
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
@@ -1074,6 +1558,17 @@
     "name": "Thiings",
     "url": "https://www.thiings.co/",
     "description": "Colección de iconos 3D de objetos cotidianos",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Twitch & Discord Emote Maker",
+    "url": "https://ratrecordsnexus.com/pages/emote-maker",
+    "description": "Crea emotes para Twitch y Discord en todos los tamaños",
     "category": "diseno",
     "subcategory": "iconos-emoji",
     "tags": [
@@ -1275,6 +1770,28 @@
     "status": "ok"
   },
   {
+    "name": "Bitmap Font Maker",
+    "url": "https://ratrecordsnexus.com/pages/bitmap-font-maker",
+    "description": "Editor de fuentes pixeladas que exporta un atlas para videojuegos",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Font Finder",
+    "url": "https://ratrecordsnexus.com/pages/font-finder",
+    "description": "Compara las letras de una imagen con 30 fuentes abiertas y las tuyas",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Fonts In Use",
     "url": "https://fontsinuse.com",
     "description": "Archivo de ejemplos de tipografías usadas en diseños reales",
@@ -1293,6 +1810,17 @@
     "subcategory": "tipografias",
     "tags": [
       "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pixel Art Text Generator",
+    "url": "https://ratrecordsnexus.com/pages/pixel-art-text-generator",
+    "description": "Crea títulos y logos de texto pixelado con fondo transparente",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -1387,6 +1915,39 @@
     "status": "ok"
   },
   {
+    "name": "AI Audio Mastering",
+    "url": "https://ratrecordsnexus.com/pages/ai-audio-mastering",
+    "description": "Masteriza una mezcla con IA y la exporta en WAV",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "AI Noise Remover",
+    "url": "https://ratrecordsnexus.com/pages/ai-noise-remover",
+    "description": "Limpia la voz con IA y reduce siseos, zumbidos y ruido de fondo",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "AI Subtitle Generator",
+    "url": "https://ratrecordsnexus.com/pages/ai-subtitle-generator",
+    "description": "Genera subtítulos con IA a partir de la voz y los exporta en SRT o VTT",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Audimee",
     "url": "https://www.audimee.com/",
     "description": "Cantante con IA, cambio de voz y clonación de voz",
@@ -1409,6 +1970,28 @@
     "status": "ok"
   },
   {
+    "name": "Music Stem Splitter",
+    "url": "https://ratrecordsnexus.com/pages/music-stem-splitter",
+    "description": "Separa una canción en voces, bajo, batería e instrumentos",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Spanish to English Audio Translator",
+    "url": "https://ratrecordsnexus.com/pages/spanish-to-english-audio-translator",
+    "description": "Traduce grabaciones del español al inglés y muestra ambos textos",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Suno",
     "url": "https://suno.com/",
     "description": "Genera canciones completas con voz a partir de texto con IA",
@@ -1420,9 +2003,31 @@
     "status": "ok"
   },
   {
+    "name": "Text to Speech",
+    "url": "https://ratrecordsnexus.com/pages/text-to-speech",
+    "description": "Convierte texto en voz con 20 voces en inglés",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "TTS Tool",
     "url": "https://ttstool.com/",
     "description": "Convierte texto en voz con distintas voces",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Vocal Remover",
+    "url": "https://ratrecordsnexus.com/pages/vocal-remover",
+    "description": "Separa la voz y la música de una canción para hacer karaoke",
     "category": "ia",
     "subcategory": "audio",
     "tags": [
@@ -1479,6 +2084,17 @@
     "name": "Generated Photos Anonymizer",
     "url": "https://generated.photos/anonymizer",
     "description": "Genera rostros similares para proteger la identidad en fotos",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Image and Video Upscaler",
+    "url": "https://ratrecordsnexus.com/pages/ai-image-upscaler",
+    "description": "Restaura fotos antiguas y amplía imágenes hasta 8× y vídeos cortos hasta 4×",
     "category": "ia",
     "subcategory": "imagen",
     "tags": [
@@ -2657,6 +3273,17 @@
     "status": "ok"
   },
   {
+    "name": "Game Asset Optimizer",
+    "url": "https://ratrecordsnexus.com/pages/game-asset-optimizer",
+    "description": "Detecta recursos duplicados y comprime texturas para videojuegos",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Google Static Markers",
     "url": "https://www.birdtheme.org/useful/staticmarkers.html",
     "description": "Generador de marcadores para la API de mapas estáticos de Google",
@@ -2836,6 +3463,28 @@
     "status": "ok"
   },
   {
+    "name": "Pixel Art Tileset Tester",
+    "url": "https://ratrecordsnexus.com/pages/tileset-tester",
+    "description": "Prueba tilesets en un mapa y detecta costuras antes de usarlos en un juego",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Procedural Dungeon Generator",
+    "url": "https://ratrecordsnexus.com/pages/dungeon-generator",
+    "description": "Genera mazmorras para videojuegos y las exporta en PNG, JSON o Tiled",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "regex101",
     "url": "https://regex101.com/",
     "description": "Probador y depurador online de expresiones regulares con explicación",
@@ -2850,6 +3499,28 @@
     "name": "ReqBin",
     "url": "https://reqbin.com/",
     "description": "Herramienta online para probar peticiones a APIs",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sprite Sheet Lab",
+    "url": "https://ratrecordsnexus.com/pages/sprite-sheet-lab",
+    "description": "Divide una hoja de sprites, ordena los fotogramas y previsualiza la animación",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sprite Sheet Packer",
+    "url": "https://ratrecordsnexus.com/pages/sprite-sheet-packer",
+    "description": "Une fotogramas sueltos en una sola textura para videojuegos",
     "category": "desarrollo",
     "subcategory": "herramientas",
     "tags": [
@@ -3852,6 +4523,17 @@
     "status": "ok"
   },
   {
+    "name": "Artist EPK Builder",
+    "url": "https://ratrecordsnexus.com/pages/epk-builder",
+    "description": "Crea un dosier de prensa de una página para músicos y grupos",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Ditto Music",
     "url": "https://dittomusic.com/",
     "description": "Servicio de distribución de música a plataformas de streaming",
@@ -3932,6 +4614,17 @@
     "status": "ok"
   },
   {
+    "name": "Pocket Beat Studio",
+    "url": "https://ratrecordsnexus.com/pages/pocket-beat-studio",
+    "description": "Caja de ritmos para programar patrones y exportarlos en WAV o MIDI",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "ReaPack",
     "url": "https://reapack.com/",
     "description": "Gestor de paquetes para instalar scripts y extensiones en REAPER",
@@ -3968,6 +4661,17 @@
     "subcategory": "daw",
     "tags": [
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "8-Bit Sound Effect Generator",
+    "url": "https://ratrecordsnexus.com/pages/8-bit-sound-effect-generator",
+    "description": "Genera efectos de sonido retro para videojuegos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -4052,6 +4756,17 @@
     "status": "ok"
   },
   {
+    "name": "Seamless Audio Loop Maker",
+    "url": "https://ratrecordsnexus.com/pages/seamless-audio-loop-maker",
+    "description": "Crea bucles de audio sin cortes, con puntos de bucle precisos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "SFZ Instruments",
     "url": "https://sfzinstruments.github.io/",
     "description": "Catálogo de instrumentos y samples en formato SFZ de libre uso",
@@ -4059,6 +4774,39 @@
     "subcategory": "plugins",
     "tags": [
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Soundboard Maker",
+    "url": "https://ratrecordsnexus.com/pages/soundboard",
+    "description": "Crea un tablero de sonidos propio con atajos de teclado",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Voice Changer",
+    "url": "https://ratrecordsnexus.com/pages/voice-changer",
+    "description": "Cambia la voz de una grabación con ocho efectos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Audio Loudness Meter",
+    "url": "https://ratrecordsnexus.com/pages/audio-loudness-meter",
+    "description": "Mide LUFS y picos, y compara dos mezclas al mismo volumen",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -4072,6 +4820,28 @@
       "online"
     ],
     "status": "review"
+  },
+  {
+    "name": "BPM & Key Detector",
+    "url": "https://ratrecordsnexus.com/pages/bpm-key-detector",
+    "description": "Detecta el tempo y la tonalidad de hasta 20 canciones",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Guitar Tuner",
+    "url": "https://ratrecordsnexus.com/pages/guitar-tuner",
+    "description": "Afinador de guitarra con micrófono o de oído, con varias afinaciones",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
   },
   {
     "name": "Interactive Circle of Fifths",
@@ -4088,6 +4858,28 @@
     "name": "muted.io",
     "url": "https://muted.io/",
     "description": "Herramientas interactivas para aprender teoría musical online",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pitch & Speed Changer",
+    "url": "https://ratrecordsnexus.com/pages/pitch-speed-changer",
+    "description": "Cambia el tono o la velocidad de una canción por separado",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Practice Metronome",
+    "url": "https://ratrecordsnexus.com/pages/metronome",
+    "description": "Metrónomo con acentos y compases en silencio, que exporta la pista de clic",
     "category": "musica",
     "subcategory": "teoria",
     "tags": [
@@ -4118,6 +4910,17 @@
     "status": "ok"
   },
   {
+    "name": "Virtual Piano",
+    "url": "https://ratrecordsnexus.com/pages/virtual-piano",
+    "description": "Piano para tocar con ratón o teclado, grabar y editar las notas",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "CameraSim",
     "url": "https://www.camerasim.com/original-camerasim",
     "description": "Simulador web para entender la exposición y ajustes de una cámara",
@@ -4138,6 +4941,72 @@
     "status": "ok"
   },
   {
+    "name": "Audio Sync Fixer",
+    "url": "https://ratrecordsnexus.com/pages/audio-sync-fixer",
+    "description": "Corrige el desfase entre el audio y la imagen de un vídeo",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Audio to Pixel Visualizer",
+    "url": "https://ratrecordsnexus.com/pages/audio-to-pixel-visualizer",
+    "description": "Crea vídeos musicales con pixel art animado al ritmo de la canción",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Auto Silence Remover",
+    "url": "https://ratrecordsnexus.com/pages/auto-silence-remover",
+    "description": "Detecta y recorta los silencios de un audio o vídeo",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Beat Sync Video Editor",
+    "url": "https://ratrecordsnexus.com/pages/beat-sync-video-editor",
+    "description": "Monta clips y fotos al ritmo de una canción",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gameplay Reframer",
+    "url": "https://ratrecordsnexus.com/pages/gameplay-reframer",
+    "description": "Convierte partidas grabadas en clips verticales y recoloca el HUD",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GIF Maker",
+    "url": "https://ratrecordsnexus.com/pages/gif-maker",
+    "description": "Crea GIF a partir de fotos o vídeo, con texto y tiempos a medida",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "HandBrake",
     "url": "https://handbrake.fr/",
     "description": "Transcodificador de vídeo de código abierto para convertir formatos",
@@ -4150,6 +5019,17 @@
     "status": "ok"
   },
   {
+    "name": "Karaoke Lyric Video Maker",
+    "url": "https://ratrecordsnexus.com/pages/lyric-video-maker",
+    "description": "Sincroniza la letra palabra por palabra y crea vídeos de karaoke",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Loom",
     "url": "https://www.loom.com/",
     "description": "Grabación de pantalla y mensajes de vídeo asíncronos para trabajo",
@@ -4157,6 +5037,39 @@
     "subcategory": "video",
     "tags": [
       "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Podcast Clip Finder",
+    "url": "https://ratrecordsnexus.com/pages/podcast-clip-finder",
+    "description": "Busca frases en un episodio de podcast y saca clips con subtítulos",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Screen Recorder",
+    "url": "https://ratrecordsnexus.com/pages/screen-recorder",
+    "description": "Graba la pantalla o una pestaña, con el micrófono en una pista aparte",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Stream Overlay Maker",
+    "url": "https://ratrecordsnexus.com/pages/stream-overlay-maker",
+    "description": "Crea escenas animadas y marcos de cámara para OBS y Twitch",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -4174,6 +5087,39 @@
     "name": "TV Explorer",
     "url": "https://tvexplorer.live/",
     "description": "Ver miles de canales de televisión en directo gratis",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Video Compressor",
+    "url": "https://ratrecordsnexus.com/pages/video-compressor",
+    "description": "Reduce un vídeo hasta el tamaño de archivo que elijas",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Video Sticker Maker",
+    "url": "https://ratrecordsnexus.com/pages/video-sticker-maker",
+    "description": "Convierte clips en stickers animados para Discord, Telegram y otros chats",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Video Thumbnail Maker",
+    "url": "https://ratrecordsnexus.com/pages/video-thumbnail-maker",
+    "description": "Busca fotogramas nítidos y diseña miniaturas de vídeo",
     "category": "foto-video",
     "subcategory": "video",
     "tags": [
