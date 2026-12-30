@@ -163,6 +163,17 @@
     "status": "ok"
   },
   {
+    "name": "ConvertCSV",
+    "url": "https://convertcsv.com/",
+    "description": "Convierte CSV y Excel a JSON, XML, SQL y otros formatos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Cortar audio",
     "url": "https://www.microsas.tools/cortar-audio/",
     "description": "Recorta canciones y crea tonos de llamada",
@@ -194,6 +205,17 @@
     "subcategory": "conversores",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GPS Visualizer",
+    "url": "https://www.gpsvisualizer.com/",
+    "description": "Convierte datos GPS en mapas y perfiles",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -350,6 +372,18 @@
     "status": "ok"
   },
   {
+    "name": "Online-Convert",
+    "url": "https://www.online-convert.com/",
+    "description": "Convierte vídeo, audio, imágenes, documentos y libros electrónicos",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Quitar ruido de fondo",
     "url": "https://www.microsas.tools/quitar-ruido-audio/",
     "description": "Limpia el ruido de notas de voz, pódcast y vídeos",
@@ -455,6 +489,18 @@
     "status": "ok"
   },
   {
+    "name": "cdlibre.org",
+    "url": "https://www.cdlibre.org/",
+    "description": "Recopilación de software libre y gratuito para Windows y Linux",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "app",
+      "español"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Download Twitter Video",
     "url": "https://www.downloadtwittervideo.com/es/",
     "description": "Descarga vídeos de Twitter en formato MP4 o MP3",
@@ -485,6 +531,40 @@
     "subcategory": "descargas",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "NewPipe",
+    "url": "https://newpipe.net/",
+    "description": "Reproductor ligero y libre de YouTube para Android",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ninite",
+    "url": "https://ninite.com/",
+    "description": "Instala varios programas de Windows de una vez",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "NirSoft",
+    "url": "https://www.nirsoft.net/",
+    "description": "Colección de pequeñas utilidades gratuitas para Windows",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "app"
     ],
     "status": "ok"
   },
@@ -534,6 +614,18 @@
     "status": "ok"
   },
   {
+    "name": "ShareDrop",
+    "url": "https://sharedrop.io/",
+    "description": "Envía archivos entre dispositivos directamente desde el navegador",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Threads Video Downloader",
     "url": "https://ratrecordsnexus.com/pages/threads-video-downloader",
     "description": "Descarga en MP4 los vídeos públicos de Threads",
@@ -565,6 +657,18 @@
       "online"
     ],
     "status": "review"
+  },
+  {
+    "name": "Ventoy",
+    "url": "https://www.ventoy.net/en/index.html",
+    "description": "Crea un USB arrancable en el que basta con copiar las imágenes ISO",
+    "category": "utilidades",
+    "subcategory": "descargas",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
   },
   {
     "name": "X (Twitter) Video Downloader",
@@ -705,6 +809,17 @@
     "status": "ok"
   },
   {
+    "name": "Chaotic Shiny",
+    "url": "https://chaoticshiny.com/",
+    "description": "Generadores de personajes, religiones, banderas y mundos para rol y escritura",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Chapa QR para mascotas",
     "url": "https://www.microsas.tools/chapa-qr-mascota/",
     "description": "Crea una chapa identificativa para mascotas, llaves o maletas",
@@ -727,6 +842,18 @@
       "online"
     ],
     "status": "dead"
+  },
+  {
+    "name": "City Generator",
+    "url": "https://maps.probabletrain.com/",
+    "description": "Genera mapas de ciudades ficticias",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
   },
   {
     "name": "Credit Card Generator",
@@ -1170,6 +1297,17 @@
     "status": "ok"
   },
   {
+    "name": "Namelix",
+    "url": "https://namelix.com/",
+    "description": "Ideas de nombres para negocios generadas con IA",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "O'RLY Cover Generator",
     "url": "https://make.orlybooks.com/",
     "description": "Genera portadas de libros al estilo O'Reilly",
@@ -1188,6 +1326,29 @@
     "subcategory": "generadores",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "patorjk.com",
+    "url": "https://patorjk.com/",
+    "description": "Generador de letras en ASCII y otras pequeñas aplicaciones web",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pic2Pat",
+    "url": "https://www.pic2pat.com/",
+    "description": "Convierte tus fotos en patrones de punto de cruz",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -1278,6 +1439,28 @@
     "name": "QR.io",
     "url": "https://qr.io/",
     "description": "Generador de códigos QR personalizables",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "QRCode Monkey",
+    "url": "https://www.qrcode-monkey.com/",
+    "description": "Códigos QR gratuitos con logo, colores y descarga vectorial",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "QRCodeChimp",
+    "url": "https://www.qrcodechimp.com/",
+    "description": "Códigos QR personalizados con seguimiento",
     "category": "utilidades",
     "subcategory": "generadores",
     "tags": [
@@ -1665,6 +1848,19 @@
     "category": "utilidades",
     "subcategory": "pdf",
     "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sejda",
+    "url": "https://www.sejda.com/es/",
+    "description": "Edita, divide, une y comprime PDF en el navegador",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "app",
       "español",
       "online"
     ],
@@ -2184,6 +2380,328 @@
     "category": "utilidades",
     "subcategory": "productividad",
     "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "AllTrails",
+    "url": "https://www.alltrails.com/",
+    "description": "Buscador de rutas de senderismo, bici y carrera",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "camelcamelcamel",
+    "url": "https://es.camelcamelcamel.com/",
+    "description": "Historial de precios de Amazon y avisos de bajada",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DAREBEE",
+    "url": "https://darebee.com/",
+    "description": "Miles de entrenamientos gratuitos para hacer en casa",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DeepL",
+    "url": "https://www.deepl.com/translator",
+    "description": "Traductor de textos y documentos",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "api",
+      "app",
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Diffchecker",
+    "url": "https://www.diffchecker.com/",
+    "description": "Compara textos, imágenes, PDF y otros archivos para ver qué cambia",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Disk Prices",
+    "url": "https://diskprices.com/",
+    "description": "Discos duros y SSD de Amazon ordenados por precio por terabyte",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "EloShapes",
+    "url": "https://www.eloshapes.com/",
+    "description": "Compara la forma y el tamaño de ratones para jugar",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Espanso",
+    "url": "https://espanso.org/",
+    "description": "Expande abreviaturas en textos completos en cualquier aplicación",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "f.lux",
+    "url": "https://justgetflux.com/",
+    "description": "Ajusta el color de la pantalla según la hora del día",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Facturas.ws",
+    "url": "https://facturas.ws/",
+    "description": "Crea facturas en PDF sin registro",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Firefly III",
+    "url": "https://firefly-iii.org/",
+    "description": "Gestor de finanzas personales que puedes alojar tú mismo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Floor Plan Creator",
+    "url": "https://floorplancreator.net/",
+    "description": "Dibuja planos de casas a escala y velos en 3D",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FutureMe",
+    "url": "https://www.futureme.org/",
+    "description": "Escribe una carta a tu yo del futuro y recíbela por correo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "gpx.studio",
+    "url": "https://gpx.studio/",
+    "description": "Crea y edita rutas GPX en el mapa",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "HomeByMe",
+    "url": "https://home.by.me/es/",
+    "description": "Dibuja el plano de tu casa y decórala en 3D",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Homestyler",
+    "url": "https://www.homestyler.com/",
+    "description": "Diseña y amuebla habitaciones en 3D",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "LanguageTool",
+    "url": "https://languagetool.org/es",
+    "description": "Corrector ortográfico y gramatical en varios idiomas",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "catalán",
+      "español",
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Obsidian",
+    "url": "https://obsidian.md/",
+    "description": "Notas enlazadas guardadas en archivos Markdown en tu equipo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Online Doc Translator",
+    "url": "https://www.onlinedoctranslator.com/es/",
+    "description": "Traduce documentos conservando su diseño",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Parcels",
+    "url": "https://parcelsapp.com/es",
+    "description": "Sigue paquetes de muchas empresas de transporte en un solo sitio",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rayon",
+    "url": "https://www.rayon.design/",
+    "description": "Herramienta colaborativa para planos e interiorismo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rome2Rio",
+    "url": "https://www.rome2rio.com/",
+    "description": "Compara cómo llegar de un sitio a otro en avión, tren, bus, coche o ferri",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Slidesgo",
+    "url": "https://slidesgo.com/es/",
+    "description": "Plantillas para PowerPoint y Google Slides",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Spritmonitor",
+    "url": "https://www.spritmonitor.de/es/",
+    "description": "Consumo real de coches según los datos de sus conductores",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SuperCook",
+    "url": "https://www.supercook.com/",
+    "description": "Busca recetas con los ingredientes que tienes en casa",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Man in Seat 61",
+    "url": "https://www.seat61.com/",
+    "description": "Guía muy completa para viajar en tren por el mundo",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Wikiloc",
+    "url": "https://es.wikiloc.com/",
+    "description": "Rutas de senderismo, bici y otras actividades compartidas por la comunidad",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "app",
       "español",
       "online"
     ],
@@ -3332,6 +3850,17 @@
     "status": "ok"
   },
   {
+    "name": "AccountKiller",
+    "url": "https://www.accountkiller.com/en/home",
+    "description": "Instrucciones para borrar tus cuentas de muchos servicios",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Anonimizar texto",
     "url": "https://www.microsas.tools/anonimizar-texto/",
     "description": "Tapa datos personales de un texto antes de compartirlo",
@@ -3412,6 +3941,97 @@
     "subcategory": "seguridad",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cover Your Tracks",
+    "url": "https://coveryourtracks.eff.org/",
+    "description": "Comprueba cuánto protege tu navegador frente al rastreo, de la EFF",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "O&O ShutUp10++",
+    "url": "https://www.oo-software.com/en/shutup10",
+    "description": "Controla los ajustes de privacidad de Windows 10 y 11",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Rawsec Inventory",
+    "url": "https://inventory.raw.pm/",
+    "description": "Inventario de herramientas y recursos de ciberseguridad",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Shodan",
+    "url": "https://www.shodan.io/",
+    "description": "Buscador de dispositivos y servicios conectados a internet",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Stolen Camera Finder",
+    "url": "https://www.stolencamerafinder.com/",
+    "description": "Base de datos de cámaras y móviles robados, perdidos y encontrados",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Trace Labs",
+    "url": "https://tracelabs.org/",
+    "description": "Comunidad que ayuda a buscar personas desaparecidas con fuentes abiertas",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "VirusTotal",
+    "url": "https://www.virustotal.com/",
+    "description": "Analiza archivos y enlaces con decenas de antivirus a la vez",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WhatsMyName",
+    "url": "https://whatsmyname.app/",
+    "description": "Comprueba en qué webs existe un nombre de usuario",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -3557,6 +4177,18 @@
     "status": "ok"
   },
   {
+    "name": "BreezeWiki",
+    "url": "https://breezewiki.com/",
+    "description": "Lee las wikis de Fandom sin anuncios ni distracciones",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Comprobar DNS",
     "url": "https://www.microsas.tools/comprobar-dns/",
     "description": "Consulta los registros DNS, el WHOIS y la propagación de un dominio",
@@ -3576,6 +4208,86 @@
     "subcategory": "web",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Dark Reader",
+    "url": "https://darkreader.org/",
+    "description": "Extensión que añade modo oscuro a cualquier web",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DNSlytics",
+    "url": "https://dnslytics.com/",
+    "description": "Investiga dominios, direcciones IP y proveedores",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Down for Everyone or Just Me",
+    "url": "https://downforeveryoneorjustme.com/",
+    "description": "Comprueba si una web está caída para todos o solo para ti",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Link Cleaner",
+    "url": "https://linkcleaner.app/",
+    "description": "Quita el rastreo y los parámetros sobrantes de un enlace",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PrintWhatYouLike",
+    "url": "https://www.printwhatyoulike.com/",
+    "description": "Elige qué partes de una web imprimir para ahorrar tinta y papel",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ViewDNS.info",
+    "url": "https://viewdns.info/",
+    "description": "Herramientas para consultar DNS, WHOIS, IP y puertos",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Wayback Machine",
+    "url": "https://web.archive.org/",
+    "description": "Consulta cómo era una web en el pasado",
+    "category": "utilidades",
+    "subcategory": "web",
+    "tags": [
+      "api",
       "online"
     ],
     "status": "ok"
@@ -3807,6 +4519,17 @@
     "status": "ok"
   },
   {
+    "name": "Picrew",
+    "url": "https://picrew.me/",
+    "description": "Crea avatares con miles de plantillas de ilustradores",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Pixel Art Character Creator",
     "url": "https://ratrecordsnexus.com/pages/pixel-art-character-creator",
     "description": "Crea personajes de RPG en pixel art, con hoja de animación o GIF",
@@ -4004,6 +4727,29 @@
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "BIRME",
+    "url": "https://www.birme.net/",
+    "description": "Recorta y redimensiona imágenes por lotes",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bulk Resize Photos",
+    "url": "https://bulkresizephotos.com/es",
+    "description": "Cambia el tamaño de muchas fotos a la vez",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -4216,6 +4962,18 @@
     "status": "ok"
   },
   {
+    "name": "Inkscape",
+    "url": "https://inkscape.org/",
+    "description": "Editor de gráficos vectoriales libre",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Inpaint",
     "url": "https://theinpaint.com/",
     "description": "Borra objetos no deseados y repara imperfecciones en fotos",
@@ -4234,6 +4992,18 @@
     "subcategory": "edicion",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JS Image Carver",
+    "url": "https://trekhleb.dev/js-image-carver/",
+    "description": "Redimensiona imágenes sin deformar lo importante",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -4291,6 +5061,28 @@
     "subcategory": "edicion",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MockUPhone",
+    "url": "https://mockuphone.com/",
+    "description": "Coloca tus capturas dentro de móviles, tabletas y otros dispositivos",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pano Stitch & Crop",
+    "url": "https://sisik.eu/pano",
+    "description": "Une fotos en una panorámica desde el navegador",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -4361,6 +5153,17 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pixel Art Converter",
+    "url": "https://app.monopro.org/pixel/",
+    "description": "Convierte una imagen en pixel art; interfaz en japonés",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -4455,6 +5258,17 @@
     "status": "review"
   },
   {
+    "name": "Silk",
+    "url": "https://weavesilk.com/",
+    "description": "Dibuja formas simétricas y brillantes con un solo gesto",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Squoosh",
     "url": "https://squoosh.app/",
     "description": "Comprime imágenes y compara el resultado en el navegador",
@@ -4511,6 +5325,17 @@
     "status": "ok"
   },
   {
+    "name": "ASCII Art Gallery",
+    "url": "https://ascii.co.uk/art",
+    "description": "Galería de dibujos hechos con texto, por temas",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "CopyChar",
     "url": "https://copychar.cc/",
     "description": "Copia al portapapeles símbolos y caracteres especiales",
@@ -4558,6 +5383,17 @@
     "name": "Flaticon (Freepik)",
     "url": "https://www.flaticon.com/authors/freepik",
     "description": "Iconos gratuitos diseñados por Freepik",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Font Awesome",
+    "url": "https://fontawesome.com/",
+    "description": "Biblioteca de iconos muy usada en webs",
     "category": "diseno",
     "subcategory": "iconos-emoji",
     "tags": [
@@ -4688,6 +5524,17 @@
     "status": "ok"
   },
   {
+    "name": "GraphicBurger",
+    "url": "https://graphicburger.com/",
+    "description": "Mockups, iconos y otros recursos gráficos gratuitos",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Gratisography",
     "url": "https://gratisography.com/",
     "description": "Fotos gratuitas de alta resolución con estilo peculiar",
@@ -4713,6 +5560,17 @@
     "name": "Morguefile",
     "url": "https://morguefile.com/",
     "description": "Banco de fotografías gratuitas para uso comercial",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Open Peeps",
+    "url": "https://openpeeps.com/",
+    "description": "Ilustraciones de personas dibujadas a mano para combinar",
     "category": "diseno",
     "subcategory": "imagenes",
     "tags": [
@@ -4903,6 +5761,18 @@
     "status": "ok"
   },
   {
+    "name": "DaFont",
+    "url": "https://www.dafont.com/es/",
+    "description": "Archivo de tipografías para descargar, muchas gratuitas para uso personal",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Font Finder",
     "url": "https://ratrecordsnexus.com/pages/font-finder",
     "description": "Compara las letras de una imagen con 30 fuentes abiertas y las tuyas",
@@ -4978,6 +5848,17 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WhatFontIs",
+    "url": "https://www.whatfontis.com/",
+    "description": "Identifica una tipografía a partir de una imagen",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -5071,6 +5952,17 @@
     "status": "ok"
   },
   {
+    "name": "QuillBot",
+    "url": "https://quillbot.com/",
+    "description": "Reescribe, corrige y resume textos",
+    "category": "ia",
+    "subcategory": "asistentes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "AI Audio Mastering",
     "url": "https://ratrecordsnexus.com/pages/ai-audio-mastering",
     "description": "Masteriza una mezcla con IA y la exporta en WAV",
@@ -5115,12 +6007,36 @@
     "status": "ok"
   },
   {
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io/",
+    "description": "Genera voces realistas a partir de texto",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "FakeYou",
     "url": "https://fakeyou.com/tts",
     "description": "Convierte texto en voz imitando voces de famosos y personajes con IA",
     "category": "ia",
     "subcategory": "audio",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Moises",
+    "url": "https://moises.ai/",
+    "description": "Separa voces e instrumentos de una canción para practicar",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "app",
       "online"
     ],
     "status": "ok"
@@ -5216,6 +6132,28 @@
     "status": "ok"
   },
   {
+    "name": "VocalRemover.org",
+    "url": "https://vocalremover.org/",
+    "description": "Separa la voz de la música, cambia el tono y corta canciones",
+    "category": "ia",
+    "subcategory": "audio",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Artbreeder",
+    "url": "https://www.artbreeder.com/",
+    "description": "Crea y mezcla imágenes con IA de forma colaborativa",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "ArtCraft",
     "url": "https://app.getartcraft.com/",
     "description": "Aplicación de escritorio abierta para crear imágenes y vídeo con IA",
@@ -5283,6 +6221,30 @@
     "status": "ok"
   },
   {
+    "name": "ImageColorizer",
+    "url": "https://imagecolorizer.com/es",
+    "description": "Da color a fotos en blanco y negro y restaura las antiguas",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ImgUpscaler",
+    "url": "https://imgupscaler.com/es",
+    "description": "Amplía imágenes con IA",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Infinite Slop",
     "url": "https://infiniteslop.ai/",
     "description": "Generador de imágenes con IA infinito creado por levelsio con fal.ai",
@@ -5325,6 +6287,17 @@
       "online"
     ],
     "status": "dead"
+  },
+  {
+    "name": "Skybox AI",
+    "url": "https://skybox.blockadelabs.com/",
+    "description": "Genera entornos de 360 grados a partir de una descripción",
+    "category": "ia",
+    "subcategory": "imagen",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
   },
   {
     "name": "Stable Diffusion Online",
@@ -5736,6 +6709,17 @@
     "status": "ok"
   },
   {
+    "name": "PikaPods",
+    "url": "https://www.pikapods.com/",
+    "description": "Aloja aplicaciones de código abierto sin administrar servidores",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Rufus",
     "url": "https://rufus.ie/es/",
     "description": "Crea unidades USB arrancables fácilmente",
@@ -5779,6 +6763,17 @@
     "subcategory": "devops",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ZeroTier",
+    "url": "https://www.zerotier.com/",
+    "description": "Conecta tus equipos en una red privada virtual",
+    "category": "desarrollo",
+    "subcategory": "devops",
+    "tags": [
+      "app"
     ],
     "status": "ok"
   },
@@ -6593,6 +7588,19 @@
     "status": "ok"
   },
   {
+    "name": "endoflife.date",
+    "url": "https://endoflife.date/",
+    "description": "Fechas de fin de soporte de lenguajes, sistemas y productos",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "api",
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Expresiones cron",
     "url": "https://www.microsas.tools/expresiones-cron/",
     "description": "Explica expresiones cron en español y ayuda a crearlas",
@@ -7012,6 +8020,18 @@
     "status": "ok"
   },
   {
+    "name": "Dwitter",
+    "url": "https://www.dwitter.net/",
+    "description": "Animaciones hechas con 140 caracteres de JavaScript",
+    "category": "desarrollo",
+    "subcategory": "javascript",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Three.js",
     "url": "https://threejs.org/",
     "description": "Biblioteca JavaScript para gráficos 3D en el navegador",
@@ -7344,6 +8364,50 @@
     "status": "ok"
   },
   {
+    "name": "100,000 Stars",
+    "url": "https://stars.chromeexperiments.com/",
+    "description": "Visualización 3D de las estrellas cercanas al Sol",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "507 Mechanical Movements",
+    "url": "https://507movements.com/",
+    "description": "Catálogo clásico de 507 mecanismos, muchos de ellos animados",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Animagraffs",
+    "url": "https://animagraffs.com/",
+    "description": "Explicaciones animadas en 3D de cómo funcionan máquinas y objetos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Apollo in Real Time",
+    "url": "https://apolloinrealtime.org/",
+    "description": "Revive las misiones Apolo minuto a minuto con su audio, vídeo y fotos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Aprender la hora",
     "url": "https://www.microsas.tools/aprender-la-hora/",
     "description": "Juego para aprender a leer el reloj de agujas",
@@ -7424,6 +8488,28 @@
     "status": "ok"
   },
   {
+    "name": "Chronas",
+    "url": "https://chronas.org/",
+    "description": "Mapa histórico interactivo para ver cambiar países, culturas y religiones año a año",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cite This For Me",
+    "url": "https://www.citethisforme.com/",
+    "description": "Genera citas y bibliografías en APA, MLA, Harvard y otros estilos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Conjugador de verbos",
     "url": "https://www.microsas.tools/conjugador-verbos/",
     "description": "Conjuga verbos en español en todos los tiempos",
@@ -7470,6 +8556,17 @@
     "status": "ok"
   },
   {
+    "name": "doi2bib",
+    "url": "https://www.doi2bib.org/",
+    "description": "Convierte un DOI en su cita BibTeX",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Estilector",
     "url": "http://www.estilector.com/",
     "description": "Programa de ayuda a la redacción de textos académicos",
@@ -7477,6 +8574,28 @@
     "subcategory": "ciencia",
     "tags": [
       "español"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Falstad Circuit Simulator",
+    "url": "https://falstad.com/circuit/",
+    "description": "Simulador de circuitos electrónicos que muestra cómo circula la corriente",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GBIF",
+    "url": "https://www.gbif.org/",
+    "description": "Base de datos abierta con registros de especies de todo el planeta",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -7504,6 +8623,18 @@
     "status": "ok"
   },
   {
+    "name": "Historia Hispánica",
+    "url": "https://historia-hispanica.rah.es/",
+    "description": "Mapa histórico y biografías de la Real Academia de la Historia",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Matemáticas paso a paso",
     "url": "https://www.microsas.tools/matematicas-paso-a-paso/",
     "description": "Resuelve fracciones, ecuaciones y reglas de tres explicando cada paso",
@@ -7516,6 +8647,17 @@
     "status": "ok"
   },
   {
+    "name": "OneZoom",
+    "url": "https://www.onezoom.org/",
+    "description": "Árbol de la vida interactivo por el que navegar haciendo zoom",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Planificador de estudio",
     "url": "https://www.microsas.tools/planificador-de-estudio/",
     "description": "Reparte el estudio de cada asignatura hasta los exámenes",
@@ -7523,6 +8665,17 @@
     "subcategory": "ciencia",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Scale of the Universe",
+    "url": "https://scaleofuniverse.com/en",
+    "description": "Zoom desde las partículas más pequeñas hasta el universo observable",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -7593,6 +8746,29 @@
     "subcategory": "ciencia",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Evolution of Trust",
+    "url": "https://ncase.me/trust/",
+    "description": "Juego breve que explica con teoría de juegos por qué confiamos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WebPlotDigitizer",
+    "url": "https://apps.automeris.io/wpd4/",
+    "description": "Extrae los datos numéricos de la imagen de una gráfica",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -7687,6 +8863,17 @@
     "status": "ok"
   },
   {
+    "name": "Codédex",
+    "url": "https://www.codedex.io/",
+    "description": "Aprende a programar con lecciones en forma de aventura",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Comprehensive Rust",
     "url": "https://google.github.io/comprehensive-rust/welcome.html",
     "description": "Curso de Rust de Google para aprender el lenguaje",
@@ -7699,9 +8886,31 @@
     "status": "ok"
   },
   {
+    "name": "CTFtime",
+    "url": "https://ctftime.org/",
+    "description": "Calendario, equipos y soluciones de competiciones de hacking CTF",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "CyLab Security Academy (picoCTF)",
     "url": "https://cylabacademy.org/",
     "description": "Retos de ciberseguridad tipo CTF de la Universidad Carnegie Mellon",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Darknet Diaries",
+    "url": "https://darknetdiaries.com/",
+    "description": "Podcast con historias reales de hackers y ciberdelincuencia",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -7732,12 +8941,35 @@
     "status": "ok"
   },
   {
+    "name": "edclub",
+    "url": "https://www.edclub.com/",
+    "description": "Cursos de mecanografía y otras materias; de los creadores de TypingClub",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Erlang by Example",
     "url": "http://erlangbyexample.org/",
     "description": "Aprende Erlang con ejemplos prácticos y breves",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GIS & Beers",
+    "url": "https://www.gisandbeers.com/",
+    "description": "Recursos y tutoriales en español sobre mapas y sistemas de información geográfica",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "español",
       "online"
     ],
     "status": "ok"
@@ -7757,6 +8989,17 @@
     "name": "Go Web Examples",
     "url": "https://gowebexamples.com/",
     "description": "Ejemplos prácticos para crear aplicaciones web con Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hack The Box",
+    "url": "https://www.hackthebox.com/",
+    "description": "Laboratorios y retos para practicar hacking ético",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -7832,6 +9075,17 @@
     "status": "ok"
   },
   {
+    "name": "keybr",
+    "url": "https://www.keybr.com/",
+    "description": "Práctica de mecanografía que se adapta a las teclas que más te cuestan",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "KodeKloud Kubernetes",
     "url": "https://kodekloud.com/learning-path/kubernetes",
     "description": "Ruta de aprendizaje de Kubernetes con laboratorios",
@@ -7843,9 +9097,31 @@
     "status": "ok"
   },
   {
+    "name": "Learn Anything",
+    "url": "https://learn-anything.xyz/",
+    "description": "Recursos para aprender casi cualquier tema, organizados y conectados entre sí",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Learn You Some Erlang",
     "url": "https://learnyousomeerlang.com/",
     "description": "Libro online para aprender Erlang paso a paso",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "LingoClip",
+    "url": "https://lingoclip.com/",
+    "description": "Aprende idiomas completando letras de canciones; antes LyricsTraining",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -7868,6 +9144,17 @@
     "name": "Modern JavaScript by Example",
     "url": "https://www.modernjsbyexample.net/",
     "description": "Aprende JavaScript moderno mediante ejemplos prácticos",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "NetworkLessons",
+    "url": "https://networklessons.com/",
+    "description": "Lecciones de redes explicadas con lenguaje sencillo",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -7988,6 +9275,17 @@
     "status": "ok"
   },
   {
+    "name": "Spreeder",
+    "url": "https://spreeder.com/",
+    "description": "Entrena la lectura rápida con tus propios textos",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Techie Delight",
     "url": "https://www.techiedelight.com/",
     "description": "Problemas de algoritmos y estructuras de datos para entrevistas",
@@ -8021,9 +9319,31 @@
     "status": "ok"
   },
   {
+    "name": "TypingAcademy",
+    "url": "https://typing.academy/",
+    "description": "Curso gratuito para escribir con los diez dedos",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Unexpected Go",
     "url": "https://unexpected-go.com/",
     "description": "Colección de comportamientos inesperados y curiosidades del lenguaje Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "VulnHub",
+    "url": "https://vulnhub.com/",
+    "description": "Máquinas virtuales vulnerables para practicar seguridad en local",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -8061,6 +9381,17 @@
     "subcategory": "libros",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "dBooks",
+    "url": "https://www.dbooks.org/",
+    "description": "Libros técnicos de acceso abierto para descargar en PDF",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -8163,12 +9494,69 @@
     "status": "ok"
   },
   {
+    "name": "A Soft Murmur",
+    "url": "https://asoftmurmur.com/",
+    "description": "Mezcla lluvia, olas, viento, fuego y otros sonidos",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bensound",
+    "url": "https://www.bensound.com/",
+    "description": "Música con licencia para usar en vídeos",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Defonic",
     "url": "http://defonic.com/",
     "description": "Generador de ruido ambiental configurable para concentrarse o relajarse",
     "category": "musica",
     "subcategory": "ambiente",
     "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "lofi.cafe",
+    "url": "https://www.lofi.cafe/",
+    "description": "Emisoras de música lofi para estudiar o trabajar",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Moodil",
+    "url": "https://www.moodil.com/",
+    "description": "Mezclador de sonidos de la naturaleza",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "myNoise",
+    "url": "https://mynoise.net/",
+    "description": "Cientos de paisajes sonoros ajustables con ecualizador",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "app",
       "online"
     ],
     "status": "ok"
@@ -8219,9 +9607,31 @@
     "status": "ok"
   },
   {
+    "name": "SimplyNoise",
+    "url": "https://simplynoise.com/",
+    "description": "Ruido blanco, rosa y marrón para concentrarse o dormir",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Tapedeck",
     "url": "https://www.tapedeck.org/",
     "description": "Reproductor web de ambiente nostálgico con sonido de cinta de casete",
+    "category": "musica",
+    "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The 90s Button",
+    "url": "https://the90sbutton.com/",
+    "description": "Un botón que pone canciones de los 90 al azar",
     "category": "musica",
     "subcategory": "ambiente",
     "tags": [
@@ -8261,6 +9671,61 @@
     "status": "ok"
   },
   {
+    "name": "Dusted Wax Kingdom",
+    "url": "https://dustedwax.org/",
+    "description": "Sello online de trip hop y downtempo con licencias Creative Commons",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Encyclopaedia Metallum",
+    "url": "https://www.metal-archives.com/",
+    "description": "Enciclopedia de grupos y discos de metal",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Every Noise at Once",
+    "url": "https://everynoise.com/",
+    "description": "Mapa de miles de géneros musicales con ejemplos para escuchar",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Gnoosic",
+    "url": "https://www.gnoosic.com/",
+    "description": "Recomienda música a partir de tres grupos que te gustan",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ishkur's Guide to Electronic Music",
+    "url": "https://music.ishkur.com/",
+    "description": "Historia de la música electrónica en un mapa con ejemplos",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Linux Audio Plugin Development",
     "url": "https://linuxaudio.dev/",
     "description": "Comunidad y recursos para desarrollar plugins de audio en Linux",
@@ -8268,6 +9733,17 @@
     "subcategory": "comunidad",
     "tags": [
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Music-Map",
+    "url": "https://www.music-map.com/",
+    "description": "Muestra artistas parecidos al que busques en forma de mapa",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -8292,12 +9768,36 @@
     "status": "ok"
   },
   {
+    "name": "setlist.fm",
+    "url": "https://www.setlist.fm/",
+    "description": "Listas de canciones tocadas en conciertos",
+    "category": "musica",
+    "subcategory": "comunidad",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "TuneCore",
     "url": "https://www.tunecore.com/",
     "description": "Servicio para distribuir música en plataformas de streaming y cobrar royalties",
     "category": "musica",
     "subcategory": "comunidad",
     "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "BandLab",
+    "url": "https://www.bandlab.com/",
+    "description": "Estudio de grabación online y comunidad de músicos",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "app",
+      "online"
+    ],
     "status": "ok"
   },
   {
@@ -8573,6 +10073,29 @@
     "status": "ok"
   },
   {
+    "name": "Chordify",
+    "url": "https://chordify.net/",
+    "description": "Saca los acordes de una canción y los muestra al compás",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GProTab",
+    "url": "https://gprotab.net/",
+    "description": "Tablaturas de Guitar Pro con reproductor en el navegador",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Guitar Tuner",
     "url": "https://ratrecordsnexus.com/pages/guitar-tuner",
     "description": "Afinador de guitarra con micrófono o de oído, con varias afinaciones",
@@ -8725,6 +10248,18 @@
     "status": "ok"
   },
   {
+    "name": "DOF Simulator",
+    "url": "https://dofsimulator.net/en/",
+    "description": "Simula la profundidad de campo según cámara, objetivo y distancia",
+    "category": "foto-video",
+    "subcategory": "fotografia",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Foto de carné",
     "url": "https://www.microsas.tools/foto-carne/",
     "description": "Prepara fotos con la medida del DNI, el pasaporte o un visado",
@@ -8744,6 +10279,18 @@
     "subcategory": "fotografia",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Shadowmap",
+    "url": "https://shadowmap.org/",
+    "description": "Simula en 3D el sol y las sombras de cualquier lugar, fecha y hora",
+    "category": "foto-video",
+    "subcategory": "fotografia",
+    "tags": [
+      "app",
       "online"
     ],
     "status": "ok"
@@ -8917,6 +10464,17 @@
     "subcategory": "video",
     "tags": [
       "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Panzoid",
+    "url": "https://panzoid.com/",
+    "description": "Crea intros y animaciones para vídeos",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -9138,6 +10696,40 @@
     "status": "ok"
   },
   {
+    "name": "AnyDice",
+    "url": "https://anydice.com/",
+    "description": "Calcula probabilidades de tiradas de dados para rol y juegos de mesa",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Back Of Your Hand",
+    "url": "https://backofyourhand.com/",
+    "description": "Pon a prueba cuánto conoces las calles de tu zona",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Backloggd",
+    "url": "https://backloggd.com/",
+    "description": "Lleva la cuenta de los videojuegos que tienes, juegas y valoras",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Beat the Couch",
     "url": "https://beatthecouch.com/",
     "description": "Juego para probar si sabes ganar al S&P 500 invirtiendo",
@@ -9291,6 +10883,17 @@
     "status": "ok"
   },
   {
+    "name": "DoesItPlay?",
+    "url": "https://www.doesitplay.org/",
+    "description": "Comprueba si un juego físico funciona sin conexión ni descargas",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Dominó",
     "url": "https://www.microsas.tools/domino/",
     "description": "Dominó individual o por parejas",
@@ -9349,6 +10952,28 @@
     "status": "ok"
   },
   {
+    "name": "Framed",
+    "url": "https://framed.wtf/",
+    "description": "Adivina la película del día con seis fotogramas",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "GG.deals",
+    "url": "https://gg.deals/",
+    "description": "Compara precios y ofertas de juegos de PC",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Hop.Earth",
     "url": "https://hop.earth/",
     "description": "Juego web para recorrer el mundo saltando entre lugares",
@@ -9383,6 +11008,18 @@
     "status": "ok"
   },
   {
+    "name": "IsThereAnyDeal",
+    "url": "https://isthereanydeal.com/",
+    "description": "Ofertas e historial de precios de juegos de PC",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Kakuro",
     "url": "https://www.microsas.tools/kakuro/",
     "description": "Crucigramas de sumas con solución única",
@@ -9395,9 +11032,64 @@
     "status": "ok"
   },
   {
+    "name": "Krunker",
+    "url": "https://krunker.io/",
+    "description": "Juego de disparos multijugador en el navegador",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Liquipedia",
+    "url": "https://liquipedia.net/",
+    "description": "Enciclopedia de esports con torneos, equipos y jugadores",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Little Alchemy 2",
+    "url": "https://littlealchemy2.com/",
+    "description": "Combina elementos para descubrir cientos de objetos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Messenger",
+    "url": "https://messenger.abeto.co/",
+    "description": "Reparte cartas por un pequeño planeta en 3D",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "NandGame",
     "url": "http://nandgame.com/",
     "description": "Juego para construir un ordenador desde cero con puertas NAND",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Neal.fun",
+    "url": "https://neal.fun/",
+    "description": "Juegos y experimentos interactivos, como The Password Game o Infinite Craft",
     "category": "juegos",
     "subcategory": "online",
     "tags": [
@@ -9449,6 +11141,83 @@
     "subcategory": "online",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Quick, Draw!",
+    "url": "https://quickdraw.withgoogle.com/",
+    "description": "Dibuja mientras una red neuronal intenta adivinar qué es",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Roll20",
+    "url": "https://roll20.net/",
+    "description": "Mesa virtual para jugar a rol con amigos",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RubikSolve",
+    "url": "https://rubiksolve.com/",
+    "description": "Introduce los colores de tu cubo de Rubik y te dice cómo resolverlo",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Smash Karts",
+    "url": "https://smashkarts.io/",
+    "description": "Batallas de karts multijugador en el navegador",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SteamDB",
+    "url": "https://steamdb.info/",
+    "description": "Datos, precios y jugadores de los juegos de Steam",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Teuteuf Games",
+    "url": "https://teuteuf.fr/",
+    "description": "Juegos diarios de geografía, como Worldle",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ZType",
+    "url": "https://zty.pe/",
+    "description": "Juego de naves en el que disparas escribiendo palabras",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -9695,6 +11464,164 @@
     "status": "ok"
   },
   {
+    "name": "A Good Movie to Watch",
+    "url": "https://agoodmovietowatch.com/",
+    "description": "Películas y series bien valoradas pero poco conocidas",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "BestSimilar",
+    "url": "https://bestsimilar.com/",
+    "description": "Encuentra películas parecidas a las que te gustan",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JustWatch",
+    "url": "https://www.justwatch.com/es",
+    "description": "Dónde ver cada película o serie en streaming",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "LiberFilm",
+    "url": "https://www.liberfilm.com/es",
+    "description": "Buscador de películas con filtros por plataforma",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Netflix Codes",
+    "url": "https://www.netflix-codes.com/",
+    "description": "Códigos para abrir las categorías ocultas de Netflix",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PlayPhrase.me",
+    "url": "https://www.playphrase.me/",
+    "description": "Escribe una frase y mira escenas de cine donde se dice",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RunPee",
+    "url": "https://runpee.com/",
+    "description": "El mejor momento para ir al baño durante una película",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Short of the Week",
+    "url": "https://www.shortoftheweek.com/",
+    "description": "Selección de cortometrajes para ver online",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TasteDive",
+    "url": "https://tastedive.com/",
+    "description": "Recomienda cine, series, música, libros y juegos según tus gustos",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tunefind",
+    "url": "https://www.tunefind.com/",
+    "description": "Qué canciones suenan en cada serie o película",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TV Charts",
+    "url": "https://tvcharts.co/",
+    "description": "Gráfico con la nota de cada episodio de una serie",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "twoseven",
+    "url": "https://twoseven.xyz/",
+    "description": "Ve vídeos en sincronía con amigos a distancia",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Watch2Gether",
+    "url": "https://w2g.tv/",
+    "description": "Sala compartida para ver vídeos a la vez con amigos",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "What-song",
+    "url": "https://www.what-song.com/",
+    "description": "Bandas sonoras y canciones de películas y series, escena a escena",
+    "category": "cine-series",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Amanecer y atardecer",
     "url": "https://www.microsas.tools/amanecer-atardecer/",
     "description": "Muestra a qué hora sale y se pone el sol",
@@ -9731,9 +11658,43 @@
     "status": "ok"
   },
   {
+    "name": "Bitácora Hispana",
+    "url": "https://bitacorahispana.com/",
+    "description": "Qué ver en los pueblos de España, con monumentos y naturaleza",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Blitzortung",
+    "url": "https://map.blitzortung.org/",
+    "description": "Mapa en tiempo real de los rayos que caen",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Blob Opera",
     "url": "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw?hl=en&cp=e30.",
     "description": "Experimento de Google para crear ópera con voces de blobs",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Cameron's World",
+    "url": "https://www.cameronsworld.net/",
+    "description": "Collage con textos e imágenes de las antiguas páginas de GeoCities",
     "category": "curiosidades",
     "subcategory": "general",
     "tags": [
@@ -9773,6 +11734,398 @@
     "subcategory": "general",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "David Rumsey Map Collection",
+    "url": "https://www.davidrumsey.com/",
+    "description": "Gran colección digital de mapas históricos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Earth 2050",
+    "url": "https://2050.earth/",
+    "description": "Predicciones sobre cómo serán las ciudades y la vida en el futuro",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "EarthCam",
+    "url": "https://www.earthcam.com/",
+    "description": "Cámaras en directo de lugares turísticos del mundo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Explore.org Live Cams",
+    "url": "https://explore.org/livecams",
+    "description": "Cámaras en directo de osos, aves, océanos y otros animales",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FlipClocker",
+    "url": "https://flipclocker.com/",
+    "description": "Reloj retro de láminas a pantalla completa",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Floor796",
+    "url": "https://floor796.com/",
+    "description": "Enorme escena animada llena de guiños a películas, juegos y memes",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Google Arts & Culture",
+    "url": "https://artsandculture.google.com/",
+    "description": "Colecciones de museos, exposiciones y juegos sobre arte",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Hacker Typer",
+    "url": "https://hackertyper.net/",
+    "description": "Aporrea el teclado y parece que programas como en las películas",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Haltadefinizione",
+    "url": "https://www.haltadefinizione.com/",
+    "description": "Obras maestras del arte en altísima resolución",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Internet Live Stats",
+    "url": "https://www.internetlivestats.com/",
+    "description": "Contadores en vivo del uso de internet",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MapCrunch",
+    "url": "https://www.mapcrunch.com/",
+    "description": "Te lleva a un punto al azar de Google Street View",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "McBroken",
+    "url": "https://mcbroken.com/",
+    "description": "Mapa de las máquinas de helado averiadas de McDonald's",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Notable People",
+    "url": "https://tjukanovt.github.io/notable-people",
+    "description": "Mapa con la persona más destacada nacida en cada lugar",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OCEARCH Shark Tracker",
+    "url": "https://ocearch.org/tracker/",
+    "description": "Sigue a tiburones y otros animales marinos marcados por científicos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OMFGDOGS",
+    "url": "https://www.omfgdogs.com/",
+    "description": "Perros corriendo sin fin sobre un arcoíris; imágenes parpadeantes",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Patatap",
+    "url": "https://patatap.com/",
+    "description": "Cada tecla lanza un sonido y una animación; tiene imágenes parpadeantes",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pink Trombone",
+    "url": "https://dood.al/pinktrombone/",
+    "description": "Simulador del aparato vocal que puedes mover con el ratón",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pixel Thoughts",
+    "url": "https://www.pixelthoughts.co/",
+    "description": "Mete un pensamiento agobiante en una estrella y míralo alejarse",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pointer Pointer",
+    "url": "https://pointerpointer.com/",
+    "description": "Encuentra una foto de alguien señalando justo tu cursor",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "RSOE EDIS",
+    "url": "https://rsoe-edis.org/eventMap",
+    "description": "Mapa mundial de emergencias y desastres",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Satellites.pro",
+    "url": "https://satellites.pro/",
+    "description": "Mapa del mundo con vistas de satélite",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Sigma",
+    "url": "https://www.aligajani.com/research/sigma/index.html",
+    "description": "Red interactiva de quién influyó en quién a lo largo de la historia",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Silicon Pr0n",
+    "url": "https://siliconpr0n.org/",
+    "description": "Fotos de microscopio en alta resolución de chips por dentro",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Submarine Cable Map",
+    "url": "https://www.submarinecablemap.com/",
+    "description": "Mapa de los cables submarinos que conectan internet",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Sea We Breathe",
+    "url": "https://www.bluemarinefoundation.com/the-sea-we-breathe/",
+    "description": "Viaje interactivo por el océano y su papel frente al cambio climático",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Secret Door",
+    "url": "https://secretdoor.notepadwebdevelopment.com/",
+    "description": "Cruza una puerta y aparece en un lugar sorprendente del mundo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Useless Web",
+    "url": "https://theuselessweb.com/",
+    "description": "Un botón que te lleva a una web inútil al azar",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ventusky",
+    "url": "https://www.ventusky.com/",
+    "description": "Mapas animados de viento, lluvia y temperatura",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "VesselFinder",
+    "url": "https://www.vesselfinder.com/",
+    "description": "Posición de los barcos del mundo en tiempo real",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "VolcanoDiscovery",
+    "url": "https://earthquakes.volcanodiscovery.com/",
+    "description": "Mapa de terremotos recientes y volcanes activos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WebSDR",
+    "url": "http://websdr.ewi.utwente.nl:8901/",
+    "description": "Escucha la radio de onda corta con un receptor real en Países Bajos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "What If a Nuclear Bomb Went Off?",
+    "url": "https://outrider.org/nuclear-weapons/interactive/bomb-blast",
+    "description": "Simula en el mapa los efectos de una bomba nuclear",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WiGLE",
+    "url": "https://wigle.net/",
+    "description": "Mapa mundial de redes wifi creado por voluntarios",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "api",
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WikiBarrio",
+    "url": "https://www.wikibarrio.es/",
+    "description": "Renta, población, estudios y voto de cada barrio de España",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WindowSwap",
+    "url": "https://www.window-swap.com/",
+    "description": "Mira por la ventana de otra persona en algún lugar del mundo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
       "online"
     ],
     "status": "ok"
