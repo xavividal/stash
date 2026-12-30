@@ -73,8 +73,9 @@
     "name": "Música",
     "icon": "🎵",
     "subcategories": [
-      { "slug": "plugins", "name": "Plugins y samples" },
       { "slug": "daw", "name": "DAWs" },
+      { "slug": "plugins", "name": "Plugins" },
+      { "slug": "samples", "name": "Samples y sonidos" },
       { "slug": "teoria", "name": "Teoría y producción" },
       { "slug": "ambiente", "name": "Sonidos ambientales" },
       { "slug": "comunidad", "name": "Comunidad y distribución" }

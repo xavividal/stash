@@ -9494,6 +9494,803 @@
     "status": "ok"
   },
   {
+    "name": "BandLab",
+    "url": "https://www.bandlab.com/",
+    "description": "Estudio de grabación online y comunidad de músicos",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Paketti",
+    "url": "https://esaruoho.github.io/paketti-manual/",
+    "description": "Manual de Paketti, conjunto de herramientas y scripts para Renoise",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Pocket Beat Studio",
+    "url": "https://ratrecordsnexus.com/pages/pocket-beat-studio",
+    "description": "Caja de ritmos para programar patrones y exportarlos en WAV o MIDI",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ReaPack",
+    "url": "https://reapack.com/",
+    "description": "Gestor de paquetes para instalar scripts y extensiones en REAPER",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "ReaPack Repositories",
+    "url": "https://reapack.com/repos",
+    "description": "Lista de repositorios de ReaPack con scripts y extensiones para REAPER",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Simple Pianoroll",
+    "url": "https://www.renoise.com/tools/simple-pianoroll",
+    "description": "Herramienta de piano roll sencilla para Renoise",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Audio Plugins for Free",
+    "url": "https://www.audiopluginsforfree.com/",
+    "description": "Directorio de plugins VST y de audio gratuitos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bazille",
+    "url": "https://u-he.com/products/bazille/",
+    "description": "Gran sintetizador modular polifónico de u-he, con FM y distorsión de fase; de pago",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bucket ONE",
+    "url": "https://www.fullbucket.de/music/bucketone.html",
+    "description": "Simulación de los Crumar BIT 01 y BIT 99; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Bucket Pops",
+    "url": "https://www.fullbucket.de/music/bucketpops.html",
+    "description": "Simulación de la caja de ritmos Korg Mini Pops-7; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Dexed",
+    "url": "https://asb2m10.github.io/dexed/",
+    "description": "Sintetizador FM que recrea el Yamaha DX7",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DrumTraqs",
+    "url": "https://www.fullbucket.de/music/drumtraqs.html",
+    "description": "Simulación de la caja de ritmos Drumtraks; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "DSP Ports JSFX",
+    "url": "https://github.com/chmaha/DSP-Ports-JSFX",
+    "description": "Repositorio de ReaPack con efectos DSP portados a JSFX para REAPER",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB Brigade Delay",
+    "url": "https://www.fullbucket.de/music/fbdelay.html",
+    "description": "Simulación de un delay analógico BBD; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB Phaser",
+    "url": "https://www.fullbucket.de/music/fbphaser.html",
+    "description": "Simulación de un phaser analógico; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB Subverb",
+    "url": "https://www.fullbucket.de/music/fbsubverb.html",
+    "description": "Reverb algorítmica de sonido lo-fi; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB-02",
+    "url": "https://www.fullbucket.de/music/fb02.html",
+    "description": "Simulación del módulo FM Yamaha FB-01; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB-3100",
+    "url": "https://www.fullbucket.de/music/fb3100.html",
+    "description": "Simulación del Korg PS-3100; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB-3200",
+    "url": "https://www.fullbucket.de/music/fb3200.html",
+    "description": "Simulación del Korg PS-3200; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB-3300",
+    "url": "https://www.fullbucket.de/music/fb3300.html",
+    "description": "Simulación del sintetizador semimodular Korg PS-3300; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FB-7999",
+    "url": "https://www.fullbucket.de/music/fb7999.html",
+    "description": "Simulación de los Korg DW-6000 y DW-8000; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FBVC",
+    "url": "https://www.fullbucket.de/music/fbvc.html",
+    "description": "Simulación del vocoder Korg VC-10; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Free VST Plugins",
+    "url": "https://bedroomproducersblog.com/free-vst-plugins/",
+    "description": "Listado de plugins VST gratuitos de Bedroom Producers Blog",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Full Bucket Music",
+    "url": "https://www.fullbucket.de/music/",
+    "description": "Plugins y samples gratuitos de Full Bucket Music, sobre todo sintetizadores",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Full Bucket Plugs 3",
+    "url": "https://fullbucket.bandcamp.com/album/plugs-3",
+    "description": "Álbum de Bandcamp con plugins y samples de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Fury-68",
+    "url": "https://www.fullbucket.de/music/fury68.html",
+    "description": "Simulación del Korg Poly-61; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Fury-800",
+    "url": "https://www.fullbucket.de/music/fury800.html",
+    "description": "Simulación del Korg Poly-800; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Helm",
+    "url": "https://tytel.org/helm/",
+    "description": "Sintetizador polifónico libre con modulación muy visual",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "JSFX para Reaper",
+    "url": "https://github.com/JoepVanlier/JSFX",
+    "description": "Colección de efectos y scripts JSFX para Reaper",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Kern",
+    "url": "https://www.fullbucket.de/music/kern.html",
+    "description": "Sintetizador pensado para tocar en directo; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MeldaProduction Effects",
+    "url": "https://www.meldaproduction.com/effects",
+    "description": "Catálogo de plugins de efectos de audio de MeldaProduction",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "ModSynthMono",
+    "url": "https://labo.different10.com/product/modsynthmono/",
+    "description": "Sintetizador monofónico con matriz de modulación de D10Labo; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ModulAir",
+    "url": "https://www.fullbucket.de/music/modulair.html",
+    "description": "Sintetizador modular polifónico; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Monique",
+    "url": "https://surge-synth-team.org/monique/",
+    "description": "Sintetizador monofónico de Thomas Arndt, ahora de código abierto",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Mono/Fury",
+    "url": "https://www.fullbucket.de/music/monofury.html",
+    "description": "Simulación del Korg Mono/Poly; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Nabla",
+    "url": "https://www.fullbucket.de/music/nabla.html",
+    "description": "Simulación del Korg Delta DL-50; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ny",
+    "url": "https://www.fullbucket.de/music/ny.html",
+    "description": "Simulación del Korg Lambda; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OB-Xf",
+    "url": "https://surge-synth-team.org/ob-xf/",
+    "description": "Sintetizador inspirado en los polifónicos clásicos de los 80, basado en OB-Xd",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Odin 2",
+    "url": "https://thewavewarden.com/pages/odin-2",
+    "description": "Sintetizador semimodular polifónico de TheWaveWarden; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Open Source VST",
+    "url": "https://opensourcevst.com/",
+    "description": "Directorio de plugins VST, sintetizadores y efectos de código abierto gratuitos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Oxid",
+    "url": "https://www.fullbucket.de/music/oxid.html",
+    "description": "Simulación del sintetizador de cuerdas ARP Omni-2; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OXO Synth2",
+    "url": "https://oxo-music.com/products/oxo_synth2",
+    "description": "Recreación del clásico Synth1 que carga sus mismos presets",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Paralogy",
+    "url": "https://www.fullbucket.de/music/paralogy.html",
+    "description": "Simulación de los Crumar Trilogy y Stratus; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "PECS",
+    "url": "https://www.fullbucket.de/music/pecs.html",
+    "description": "Simulación del Korg PE-2000; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Podolski",
+    "url": "https://u-he.com/products/podolski/",
+    "description": "Sintetizador analógico virtual sencillo y ligero de u-he; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ragnarök",
+    "url": "https://www.fullbucket.de/music/ragnarok.html",
+    "description": "Sintetizador pensado para tocar en directo; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Redux",
+    "url": "https://www.renoise.com/products/redux",
+    "description": "Sampler y secuenciador de frases de Renoise en formato plugin; de pago",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Stigma",
+    "url": "https://www.fullbucket.de/music/stigma.html",
+    "description": "Simulación del Korg Sigma KP-30; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Surge XT",
+    "url": "https://surge-synth-team.org/surge-xt/",
+    "description": "Sintetizador híbrido con muchos tipos de síntesis, filtros y efectos",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TAL-Chorus-LX",
+    "url": "https://tal-software.com/products/tal-chorus-lx",
+    "description": "Emula el chorus del Juno-60; gratis, de TAL Software",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TAL-NoiseMaker",
+    "url": "https://tal-software.com/products/tal-noisemaker",
+    "description": "Sintetizador analógico virtual con efectos; gratis, de TAL Software",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TAL-Reverb-4",
+    "url": "https://tal-software.com/products/tal-reverb-4",
+    "description": "Reverb de placa con carácter de los 80; gratis, de TAL Software",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "TAL-Vocoder",
+    "url": "https://tal-software.com/products/tal-vocoder",
+    "description": "Vocoder con sonido de los 80; gratis, de TAL Software",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The blooo",
+    "url": "https://www.fullbucket.de/music/blooo.html",
+    "description": "Sintetizador polifónico; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Deputy Mark II",
+    "url": "https://www.fullbucket.de/music/deputy.html",
+    "description": "Sintetizador de cuerdas; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The scrooo",
+    "url": "https://www.fullbucket.de/music/scrooo.html",
+    "description": "Sintetizador espectral de formantes; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tricent mk III",
+    "url": "https://www.fullbucket.de/music/tricent.html",
+    "description": "Simulación del Korg Trident; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Triple Cheese",
+    "url": "https://u-he.com/products/triplecheese/",
+    "description": "Sintetizador de u-he que usa filtros de peine como osciladores; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tukan Studios Plugins",
+    "url": "https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS",
+    "description": "Plugins JSFX gratuitos para REAPER de Tukan Studios",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Valhalla Supermassive",
+    "url": "https://valhalladsp.com/shop/reverb/valhalla-supermassive/",
+    "description": "Reverbs y ecos enormes para sonidos espaciales; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WhispAir",
+    "url": "https://www.fullbucket.de/music/whispair.html",
+    "description": "Sintetizador de tabla de ondas; gratis, de Full Bucket Music",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Zebra Legacy",
+    "url": "https://u-he.com/products/zebra-legacy/",
+    "description": "Paquete de u-he con los sintetizadores Zebra2 y ZebraHZ; de pago",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ZebraCM",
+    "url": "https://u-he.com/products/zebracm/",
+    "description": "Versión reducida de Zebra2, creada para la revista Computer Music; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Zebralette 3",
+    "url": "https://u-he.com/products/plug-ins/zebralette3/",
+    "description": "Un solo oscilador de Zebra 3 convertido en sintetizador; gratis",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "8-Bit Sound Effect Generator",
+    "url": "https://ratrecordsnexus.com/pages/8-bit-sound-effect-generator",
+    "description": "Genera efectos de sonido retro para videojuegos",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "BBC Sound Effects",
+    "url": "https://sound-effects.bbcrewind.co.uk/",
+    "description": "Archivo de efectos de sonido de la BBC",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Freesound",
+    "url": "https://freesound.org/",
+    "description": "Base de datos colaborativa de sonidos con licencia Creative Commons",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Looperman Acapellas",
+    "url": "https://www.looperman.com/acapellas",
+    "description": "Biblioteca gratuita de acapellas, voces y raps para producir música",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Producer Presets",
+    "url": "https://www.producerpresets.com",
+    "description": "Presets, samples y recursos gratuitos para productores musicales",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Seamless Audio Loop Maker",
+    "url": "https://ratrecordsnexus.com/pages/seamless-audio-loop-maker",
+    "description": "Crea bucles de audio sin cortes, con puntos de bucle precisos",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SFZ Instruments",
+    "url": "https://sfzinstruments.github.io/",
+    "description": "Catálogo de instrumentos y samples en formato SFZ de libre uso",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Soundboard Maker",
+    "url": "https://ratrecordsnexus.com/pages/soundboard",
+    "description": "Crea un tablero de sonidos propio con atajos de teclado",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Voice Changer",
+    "url": "https://ratrecordsnexus.com/pages/voice-changer",
+    "description": "Cambia la voz de una grabación con ocho efectos",
+    "category": "musica",
+    "subcategory": "samples",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "A Soft Murmur",
     "url": "https://asoftmurmur.com/",
     "description": "Mezcla lluvia, olas, viento, fuego y otros sonidos",
@@ -9786,257 +10583,6 @@
     "category": "musica",
     "subcategory": "comunidad",
     "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "BandLab",
-    "url": "https://www.bandlab.com/",
-    "description": "Estudio de grabación online y comunidad de músicos",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [
-      "app",
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "DSP Ports JSFX",
-    "url": "https://github.com/chmaha/DSP-Ports-JSFX",
-    "description": "Repositorio de ReaPack con efectos DSP portados a JSFX para REAPER",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [
-      "open-source"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "JSFX para Reaper",
-    "url": "https://github.com/JoepVanlier/JSFX",
-    "description": "Colección de efectos y scripts JSFX para Reaper",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [
-      "open-source"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Paketti",
-    "url": "https://esaruoho.github.io/paketti-manual/",
-    "description": "Manual de Paketti, conjunto de herramientas y scripts para Renoise",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "Pocket Beat Studio",
-    "url": "https://ratrecordsnexus.com/pages/pocket-beat-studio",
-    "description": "Caja de ritmos para programar patrones y exportarlos en WAV o MIDI",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "ReaPack",
-    "url": "https://reapack.com/",
-    "description": "Gestor de paquetes para instalar scripts y extensiones en REAPER",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "ReaPack Repositories",
-    "url": "https://reapack.com/repos",
-    "description": "Lista de repositorios de ReaPack con scripts y extensiones para REAPER",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "Simple Pianoroll",
-    "url": "https://www.renoise.com/tools/simple-pianoroll",
-    "description": "Herramienta de piano roll sencilla para Renoise",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [
-      "app"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Tukan Studios Plugins",
-    "url": "https://github.com/TukanStudios/TUKAN_STUDIOS_PLUGINS",
-    "description": "Plugins JSFX gratuitos para REAPER de Tukan Studios",
-    "category": "musica",
-    "subcategory": "daw",
-    "tags": [
-      "open-source"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "8-Bit Sound Effect Generator",
-    "url": "https://ratrecordsnexus.com/pages/8-bit-sound-effect-generator",
-    "description": "Genera efectos de sonido retro para videojuegos",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Audio Plugins for Free",
-    "url": "https://www.audiopluginsforfree.com/",
-    "description": "Directorio de plugins VST y de audio gratuitos",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "BBC Sound Effects",
-    "url": "https://sound-effects.bbcrewind.co.uk/",
-    "description": "Archivo de efectos de sonido de la BBC",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Free VST Plugins",
-    "url": "https://bedroomproducersblog.com/free-vst-plugins/",
-    "description": "Listado de plugins VST gratuitos de Bedroom Producers Blog",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "Freesound",
-    "url": "https://freesound.org/",
-    "description": "Base de datos colaborativa de sonidos con licencia Creative Commons",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Full Bucket Music",
-    "url": "https://www.fullbucket.de/music/",
-    "description": "Plugins y samples gratuitos de Full Bucket Music, sobre todo sintetizadores",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "Full Bucket Plugs 3",
-    "url": "https://fullbucket.bandcamp.com/album/plugs-3",
-    "description": "Álbum de Bandcamp con plugins y samples de Full Bucket Music",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "Looperman Acapellas",
-    "url": "https://www.looperman.com/acapellas",
-    "description": "Biblioteca gratuita de acapellas, voces y raps para producir música",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "MeldaProduction Effects",
-    "url": "https://www.meldaproduction.com/effects",
-    "description": "Catálogo de plugins de efectos de audio de MeldaProduction",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [],
-    "status": "ok"
-  },
-  {
-    "name": "Open Source VST",
-    "url": "https://opensourcevst.com/",
-    "description": "Directorio de plugins VST, sintetizadores y efectos de código abierto gratuitos",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "open-source"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Producer Presets",
-    "url": "https://www.producerpresets.com",
-    "description": "Presets, samples y recursos gratuitos para productores musicales",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Seamless Audio Loop Maker",
-    "url": "https://ratrecordsnexus.com/pages/seamless-audio-loop-maker",
-    "description": "Crea bucles de audio sin cortes, con puntos de bucle precisos",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "SFZ Instruments",
-    "url": "https://sfzinstruments.github.io/",
-    "description": "Catálogo de instrumentos y samples en formato SFZ de libre uso",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "open-source"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Soundboard Maker",
-    "url": "https://ratrecordsnexus.com/pages/soundboard",
-    "description": "Crea un tablero de sonidos propio con atajos de teclado",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
-    "status": "ok"
-  },
-  {
-    "name": "Voice Changer",
-    "url": "https://ratrecordsnexus.com/pages/voice-changer",
-    "description": "Cambia la voz de una grabación con ocho efectos",
-    "category": "musica",
-    "subcategory": "plugins",
-    "tags": [
-      "online"
-    ],
     "status": "ok"
   },
   {
