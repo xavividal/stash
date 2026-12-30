@@ -44,6 +44,17 @@
     "status": "ok"
   },
   {
+    "name": "CloudConvert",
+    "url": "https://cloudconvert.com/",
+    "description": "Convierte entre más de 200 formatos de archivo",
+    "category": "utilidades",
+    "subcategory": "conversores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "HEIC to JPG",
     "url": "https://ratrecordsnexus.com/pages/heic-to-jpg",
     "description": "Convierte por lotes fotos HEIC del iPhone a JPG",
@@ -579,6 +590,17 @@
     "status": "ok"
   },
   {
+    "name": "Rasterbator",
+    "url": "https://rasterbator.net/",
+    "description": "Convierte una imagen en un póster gigante para imprimir por hojas",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Resume Builder",
     "url": "https://ratrecordsnexus.com/pages/resume-builder",
     "description": "Crea un currículum y lo exporta en PDF, DOCX o texto",
@@ -678,6 +700,17 @@
     "status": "ok"
   },
   {
+    "name": "WiFi Card",
+    "url": "https://wificard.io/",
+    "description": "Crea una tarjeta imprimible con los datos de tu wifi",
+    "category": "utilidades",
+    "subcategory": "generadores",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "iLovePDF",
     "url": "https://www.ilovepdf.com/",
     "description": "Herramientas online para unir, dividir y convertir PDF",
@@ -714,6 +747,17 @@
     "name": "MergedPDF",
     "url": "https://www.mergedpdf.com/",
     "description": "Edita y convierte archivos PDF online rápidamente",
+    "category": "utilidades",
+    "subcategory": "pdf",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "OnlineOCR",
+    "url": "https://www.onlineocr.net/",
+    "description": "Extrae texto editable de imágenes y documentos escaneados",
     "category": "utilidades",
     "subcategory": "pdf",
     "tags": [
@@ -811,6 +855,17 @@
     "status": "ok"
   },
   {
+    "name": "Dictation",
+    "url": "https://dictation.io/",
+    "description": "Escribe hablando, con reconocimiento de voz en el navegador",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Ferendum",
     "url": "https://ferendum.com/en/",
     "description": "Crea encuestas y votaciones online gratis",
@@ -818,6 +873,18 @@
     "subcategory": "productividad",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "FilePizza",
+    "url": "https://file.pizza/",
+    "description": "Envía archivos directamente de un navegador a otro",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -856,6 +923,17 @@
     "status": "ok"
   },
   {
+    "name": "Wormhole",
+    "url": "https://wormhole.app/",
+    "description": "Comparte archivos cifrados con un enlace que caduca",
+    "category": "utilidades",
+    "subcategory": "productividad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Xiuxiuejar",
     "url": "https://xiuxiuejar.com/inici",
     "description": "Plataforma en catalán para susurrar y compartir mensajes de forma anónima",
@@ -863,6 +941,17 @@
     "subcategory": "productividad",
     "tags": [
       "catalán",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "10 Minute Mail",
+    "url": "https://10minutemail.com/",
+    "description": "Correo temporal que se autodestruye a los diez minutos",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -892,6 +981,17 @@
     "status": "ok"
   },
   {
+    "name": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/",
+    "description": "Comprueba si tu correo ha aparecido en alguna filtración de datos",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "OSINT UI",
     "url": "https://osint-ui.com/",
     "description": "Laboratorio de inteligencia de fuentes abiertas en el navegador",
@@ -899,6 +999,18 @@
     "subcategory": "seguridad",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Privacy Guides",
+    "url": "https://www.privacyguides.org/en/",
+    "description": "Guías y recomendaciones independientes sobre privacidad y seguridad",
+    "category": "utilidades",
+    "subcategory": "seguridad",
+    "tags": [
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -1070,6 +1182,17 @@
     "status": "ok"
   },
   {
+    "name": "Lukasz Adam",
+    "url": "https://lukaszadam.com/illustrations",
+    "description": "Ilustraciones SVG gratuitas con licencia CC0",
+    "category": "diseno",
+    "subcategory": "avatares",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Ouch",
     "url": "https://icons8.com/ouch",
     "description": "Ilustraciones vectoriales gratuitas de Icons8",
@@ -1114,6 +1237,28 @@
     "status": "ok"
   },
   {
+    "name": "Adobe Color",
+    "url": "https://color.adobe.com/create/color-wheel",
+    "description": "Rueda de color para crear paletas armónicas o sacarlas de una foto",
+    "category": "diseno",
+    "subcategory": "color",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Coolors",
+    "url": "https://coolors.co/",
+    "description": "Generador rápido de paletas de color, con miles de combinaciones para explorar",
+    "category": "diseno",
+    "subcategory": "color",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "HexPalette",
     "url": "https://hexpalette.com",
     "description": "Generador de paletas de color y laboratorio de colores",
@@ -1143,6 +1288,18 @@
     "subcategory": "color",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "draw.io",
+    "url": "https://app.diagrams.net/",
+    "description": "Editor gratuito de diagramas y diagramas de flujo, sin registro",
+    "category": "diseno",
+    "subcategory": "diagramas",
+    "tags": [
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -1192,6 +1349,17 @@
     "status": "ok"
   },
   {
+    "name": "AutoDraw",
+    "url": "https://www.autodraw.com/",
+    "description": "Convierte garabatos en dibujos limpios, de Google",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Background Remover",
     "url": "https://ratrecordsnexus.com/pages/background-remover",
     "description": "Quita el fondo de imágenes por lotes con IA y retoca los bordes",
@@ -1228,6 +1396,17 @@
     "name": "Cleanup.pictures",
     "url": "https://cleanup.pictures/",
     "description": "Elimina objetos, personas y defectos de las fotos con IA",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Ezgif",
+    "url": "https://ezgif.com/",
+    "description": "Crea, recorta, convierte y optimiza GIF y otras animaciones",
     "category": "diseno",
     "subcategory": "edicion",
     "tags": [
@@ -1335,6 +1514,18 @@
     "status": "ok"
   },
   {
+    "name": "JS Paint",
+    "url": "https://jspaint.app/",
+    "description": "El Paint clásico de Windows en el navegador, con funciones extra",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Logo Maker",
     "url": "https://ratrecordsnexus.com/pages/logo-maker",
     "description": "Crea logos y escudos para grupos, equipos o gremios",
@@ -1368,6 +1559,17 @@
     "status": "ok"
   },
   {
+    "name": "Photo Gradient",
+    "url": "https://photogradient.com/",
+    "description": "Convierte una foto en un degradado de malla",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Photopea",
     "url": "https://www.photopea.com/",
     "description": "Editor de imágenes en el navegador similar a Photoshop",
@@ -1375,6 +1577,18 @@
     "subcategory": "edicion",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Piskel",
+    "url": "https://www.piskelapp.com/",
+    "description": "Editor online de sprites y pixel art animado",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -1445,6 +1659,29 @@
     "status": "review"
   },
   {
+    "name": "Squoosh",
+    "url": "https://squoosh.app/",
+    "description": "Comprime imágenes y compara el resultado en el navegador",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "SVG Pattern Builder",
+    "url": "https://svg.designcode.io/",
+    "description": "Crea y personaliza patrones SVG animados",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "TextStudio",
     "url": "https://www.textstudio.com/",
     "description": "Generador de fuentes y efectos de texto 3D online",
@@ -1461,6 +1698,28 @@
     "description": "Editor online sencillo de modelado 3D y circuitos",
     "category": "diseno",
     "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Tooooools",
+    "url": "https://www.tooooools.app/",
+    "description": "Aplica efectos lo-fi a imágenes y vídeos: tramado, semitonos y patrones",
+    "category": "diseno",
+    "subcategory": "edicion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "CopyChar",
+    "url": "https://copychar.cc/",
+    "description": "Copia al portapapeles símbolos y caracteres especiales",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
     "tags": [
       "online"
     ],
@@ -1544,6 +1803,29 @@
     "status": "ok"
   },
   {
+    "name": "Lucide",
+    "url": "https://lucide.dev/",
+    "description": "Conjunto de iconos coherente creado por la comunidad",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Noun Project",
+    "url": "https://thenounproject.com/",
+    "description": "Millones de iconos en SVG y PNG para cualquier concepto",
+    "category": "diseno",
+    "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "theSVG",
     "url": "https://github.com/glincker/thesvg",
     "description": "Más de 5.600 iconos SVG de marcas listos para usar",
@@ -1582,6 +1864,28 @@
     "description": "Lista oficial completa de emojis de Unicode",
     "category": "diseno",
     "subcategory": "iconos-emoji",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "3Dassets.one",
+    "url": "https://3dassets.one/",
+    "description": "Buscador de texturas, modelos y otros recursos 3D",
+    "category": "diseno",
+    "subcategory": "imagenes",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "ambientCG",
+    "url": "https://ambientcg.com/",
+    "description": "Texturas, HDRI y modelos 3D gratuitos con licencia CC0",
+    "category": "diseno",
+    "subcategory": "imagenes",
     "tags": [
       "online"
     ],
@@ -1741,6 +2045,17 @@
     "status": "ok"
   },
   {
+    "name": "Land-book",
+    "url": "https://land-book.com/",
+    "description": "Galería de diseños web seleccionados a mano",
+    "category": "diseno",
+    "subcategory": "inspiracion",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Simon Stålenhag",
     "url": "https://www.simonstalenhag.se/index.html",
     "description": "Galería de ilustraciones retrofuturistas de paisajes con máquinas",
@@ -1781,6 +2096,17 @@
     "status": "ok"
   },
   {
+    "name": "Calligraphr",
+    "url": "https://www.calligraphr.com/en/",
+    "description": "Convierte tu letra manuscrita en una tipografía instalable",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Font Finder",
     "url": "https://ratrecordsnexus.com/pages/font-finder",
     "description": "Compara las letras de una imagen con 30 fuentes abiertas y las tuyas",
@@ -1795,6 +2121,17 @@
     "name": "Fonts In Use",
     "url": "https://fontsinuse.com",
     "description": "Archivo de ejemplos de tipografías usadas en diseños reales",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Free Faces",
+    "url": "https://www.freefaces.gallery/",
+    "description": "Selección de tipografías con licencias gratuitas",
     "category": "diseno",
     "subcategory": "tipografias",
     "tags": [
@@ -1829,6 +2166,29 @@
     "name": "Programming Fonts",
     "url": "https://app.programmingfonts.org/#agave",
     "description": "Prueba tipografías de programación en un editor online",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Wakamai Fondue",
+    "url": "https://wakamaifondue.com/",
+    "description": "Muestra todo lo que puede hacer una fuente y genera su CSS",
+    "category": "diseno",
+    "subcategory": "tipografias",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WhatTheFont",
+    "url": "https://www.myfonts.com/pages/whatthefont",
+    "description": "Identifica la tipografía de una imagen",
     "category": "diseno",
     "subcategory": "tipografias",
     "tags": [
@@ -2233,6 +2593,31 @@
     "subcategory": "apis",
     "tags": [
       "api"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Free Public APIs",
+    "url": "https://www.freepublicapis.com/",
+    "description": "Colección de API públicas gratuitas que se prueban a diario",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "LibreTranslate",
+    "url": "https://libretranslate.com/",
+    "description": "Traductor automático libre con API",
+    "category": "desarrollo",
+    "subcategory": "apis",
+    "tags": [
+      "api",
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -2664,6 +3049,17 @@
     "status": "ok"
   },
   {
+    "name": "Can I use",
+    "url": "https://caniuse.com/",
+    "description": "Consulta qué navegadores soportan cada función web",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Chart.js",
     "url": "https://www.chartjs.org/",
     "description": "Librería JavaScript de código abierto para gráficos en HTML5",
@@ -2671,6 +3067,39 @@
     "subcategory": "frontend",
     "tags": [
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Checklist Design",
+    "url": "https://www.checklist.design/",
+    "description": "Listas de comprobación para diseñar interfaces",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Corner Inverter",
+    "url": "https://corner-inverter.douiri.org/",
+    "description": "Genera esquinas con radio invertido para CSS",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "CSS Gradient",
+    "url": "https://cssgradient.io/",
+    "description": "Generador visual de degradados CSS",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -2683,6 +3112,17 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Easing Wizard",
+    "url": "https://easingwizard.com/",
+    "description": "Editor y generador de curvas de animación CSS",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -2717,6 +3157,17 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Laws of UX",
+    "url": "https://lawsofux.com/",
+    "description": "Principios de psicología aplicados al diseño de interfaces",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -2842,6 +3293,18 @@
     "status": "ok"
   },
   {
+    "name": "Uiverse",
+    "url": "https://uiverse.io/",
+    "description": "Biblioteca de componentes de interfaz hechos con CSS o Tailwind",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "URL-encoder for SVG",
     "url": "https://yoksel.github.io/url-encoder/",
     "description": "Codifica SVG para usarlo en URLs de CSS",
@@ -2871,6 +3334,17 @@
     "subcategory": "frontend",
     "tags": [
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "WebAIM",
+    "url": "https://webaim.org/",
+    "description": "Recursos y herramientas de accesibilidad web",
+    "category": "desarrollo",
+    "subcategory": "frontend",
+    "tags": [
+      "online"
     ],
     "status": "ok"
   },
@@ -3239,6 +3713,19 @@
     "status": "ok"
   },
   {
+    "name": "Blockbench",
+    "url": "https://www.blockbench.net/",
+    "description": "Editor de modelos 3D de pocos polígonos y pixel art",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "app",
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "cuid",
     "url": "http://usecuid.org/",
     "description": "Generador de identificadores únicos resistentes a colisiones",
@@ -3430,6 +3917,18 @@
     "status": "ok"
   },
   {
+    "name": "LiveCodes",
+    "url": "https://livecodes.io/",
+    "description": "Entorno para probar código en el navegador",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Markdown Cheat Sheet",
     "url": "https://www.markdownguide.org/cheat-sheet/",
     "description": "Chuleta con la sintaxis básica y extendida de Markdown",
@@ -3437,6 +3936,18 @@
     "subcategory": "herramientas",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "microStudio",
+    "url": "https://microstudio.dev/",
+    "description": "Motor de videojuegos gratuito, online o sin conexión",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -3521,6 +4032,17 @@
     "name": "Sprite Sheet Packer",
     "url": "https://ratrecordsnexus.com/pages/sprite-sheet-packer",
     "description": "Une fotogramas sueltos en una sola textura para videojuegos",
+    "category": "desarrollo",
+    "subcategory": "herramientas",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "StackBlitz",
+    "url": "https://stackblitz.com/",
+    "description": "Entorno de desarrollo web completo en el navegador",
     "category": "desarrollo",
     "subcategory": "herramientas",
     "tags": [
@@ -3849,6 +4371,18 @@
     "status": "ok"
   },
   {
+    "name": "Mockaroo",
+    "url": "https://mockaroo.com/",
+    "description": "Genera datos de prueba realistas en CSV, JSON, SQL o Excel",
+    "category": "desarrollo",
+    "subcategory": "testing",
+    "tags": [
+      "api",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "MockServer",
     "url": "https://www.mock-server.com/",
     "description": "Servidor para simular y verificar APIs HTTP en pruebas",
@@ -3926,6 +4460,17 @@
     "status": "ok"
   },
   {
+    "name": "Desmos",
+    "url": "https://www.desmos.com/calculator",
+    "description": "Calculadora gráfica online",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Diode",
     "url": "https://www.withdiode.com/",
     "description": "Simulador para diseñar, programar y simular hardware electrónico",
@@ -3981,6 +4526,29 @@
     "status": "ok"
   },
   {
+    "name": "Wolfram Alpha",
+    "url": "https://www.wolframalpha.com/",
+    "description": "Motor de respuestas para matemáticas, ciencia y datos",
+    "category": "aprender",
+    "subcategory": "ciencia",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "30 seconds of code",
+    "url": "https://www.30secondsofcode.org/",
+    "description": "Artículos y fragmentos de código breves para mejorar programando",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "A Tour of Go",
     "url": "https://go.dev/tour/",
     "description": "Tutorial interactivo oficial para aprender Go",
@@ -3995,6 +4563,17 @@
     "name": "Algorithms with Go",
     "url": "https://algorithmswithgo.com/",
     "description": "Curso para aprender algoritmos y estructuras de datos con Go",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Class Central",
+    "url": "https://www.classcentral.com/",
+    "description": "Buscador de cursos online de universidades y plataformas",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -4117,6 +4696,28 @@
     "name": "How to GraphQL",
     "url": "https://www.howtographql.com/",
     "description": "Tutorial completo para aprender GraphQL",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "iFixit",
+    "url": "https://www.ifixit.com/",
+    "description": "Manuales de reparación gratuitos hechos por la comunidad",
+    "category": "aprender",
+    "subcategory": "cursos",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Instructables",
+    "url": "https://www.instructables.com/",
+    "description": "Guías paso a paso para construir casi cualquier cosa",
     "category": "aprender",
     "subcategory": "cursos",
     "tags": [
@@ -4424,6 +5025,29 @@
     "status": "ok"
   },
   {
+    "name": "LibriVox",
+    "url": "https://librivox.org/",
+    "description": "Audiolibros gratuitos de dominio público",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Open Library",
+    "url": "https://openlibrary.org/",
+    "description": "Catálogo abierto de libros, con préstamo digital",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "OpenLibra",
     "url": "https://openlibra.com/",
     "description": "Biblioteca de libros gratuitos sobre informática y tecnología en español",
@@ -4434,6 +5058,17 @@
       "online"
     ],
     "status": "dead"
+  },
+  {
+    "name": "OpenStax",
+    "url": "https://openstax.org/",
+    "description": "Libros de texto universitarios gratuitos",
+    "category": "aprender",
+    "subcategory": "libros",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
   },
   {
     "name": "Packt Free Learning",
@@ -4517,6 +5152,17 @@
     "description": "Reproductor web de ambiente nostálgico con sonido de cinta de casete",
     "category": "musica",
     "subcategory": "ambiente",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "1001 Albums Generator",
+    "url": "https://1001albumsgenerator.com/",
+    "description": "Te propone un disco al día de la lista de los 1001 que hay que escuchar",
+    "category": "musica",
+    "subcategory": "comunidad",
     "tags": [
       "online"
     ],
@@ -4687,12 +5333,34 @@
     "status": "ok"
   },
   {
+    "name": "BBC Sound Effects",
+    "url": "https://sound-effects.bbcrewind.co.uk/",
+    "description": "Archivo de efectos de sonido de la BBC",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Free VST Plugins",
     "url": "https://bedroomproducersblog.com/free-vst-plugins/",
     "description": "Listado de plugins VST gratuitos de Bedroom Producers Blog",
     "category": "musica",
     "subcategory": "plugins",
     "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Freesound",
+    "url": "https://freesound.org/",
+    "description": "Base de datos colaborativa de sonidos con licencia Creative Commons",
+    "category": "musica",
+    "subcategory": "plugins",
+    "tags": [
+      "online"
+    ],
     "status": "ok"
   },
   {
@@ -4844,6 +5512,17 @@
     "status": "ok"
   },
   {
+    "name": "IMSLP",
+    "url": "https://imslp.org/wiki/Main_Page",
+    "description": "Biblioteca de partituras gratuitas en PDF",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Interactive Circle of Fifths",
     "url": "https://randscullard.com/CircleOfFifths/",
     "description": "Círculo de quintas interactivo para aprender armonía y tonalidades",
@@ -4855,9 +5534,31 @@
     "status": "ok"
   },
   {
+    "name": "JustinGuitar",
+    "url": "https://www.justinguitar.com/",
+    "description": "Cursos gratuitos para aprender a tocar la guitarra",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "muted.io",
     "url": "https://muted.io/",
     "description": "Herramientas interactivas para aprender teoría musical online",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Noteflight",
+    "url": "https://www.noteflight.com/",
+    "description": "Editor online para escribir, escuchar e imprimir partituras",
     "category": "musica",
     "subcategory": "teoria",
     "tags": [
@@ -4880,6 +5581,17 @@
     "name": "Practice Metronome",
     "url": "https://ratrecordsnexus.com/pages/metronome",
     "description": "Metrónomo con acentos y compases en silencio, que exporta la pista de clic",
+    "category": "musica",
+    "subcategory": "teoria",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Songsterr",
+    "url": "https://www.songsterr.com/",
+    "description": "Tablaturas de guitarra, bajo y batería con reproducción",
     "category": "musica",
     "subcategory": "teoria",
     "tags": [
@@ -5042,6 +5754,17 @@
     "status": "ok"
   },
   {
+    "name": "Pikimov",
+    "url": "https://pikimov.com/",
+    "description": "Editor de vídeo y animación gráfica gratuito en el navegador",
+    "category": "foto-video",
+    "subcategory": "video",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Podcast Clip Finder",
     "url": "https://ratrecordsnexus.com/pages/podcast-clip-finder",
     "description": "Busca frases en un episodio de podcast y saca clips con subtítulos",
@@ -5161,6 +5884,17 @@
     "status": "ok"
   },
   {
+    "name": "Cookie Clicker",
+    "url": "https://orteil.dashnet.org/cookieclicker/",
+    "description": "El clásico juego de hacer galletas a base de clics",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Cuánto Crees",
     "url": "https://cuantocrees.com/",
     "description": "Juego para adivinar números y competir con amigos",
@@ -5168,6 +5902,28 @@
     "subcategory": "online",
     "tags": [
       "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "donjon",
+    "url": "https://donjon.bin.sh/",
+    "description": "Generadores aleatorios para Dungeons & Dragons y otros juegos de rol",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Dungeon Scrawl",
+    "url": "https://www.dungeonscrawl.com/",
+    "description": "Crea mapas para juegos de rol de mesa, sin registro",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
       "online"
     ],
     "status": "ok"
@@ -5202,6 +5958,18 @@
     "subcategory": "online",
     "tags": [
       "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Pokémon Showdown",
+    "url": "https://pokemonshowdown.com/",
+    "description": "Simulador online de combates Pokémon",
+    "category": "juegos",
+    "subcategory": "online",
+    "tags": [
+      "online",
+      "open-source"
     ],
     "status": "ok"
   },
@@ -5256,6 +6024,19 @@
     "category": "juegos",
     "subcategory": "retro",
     "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Flashpoint Archive",
+    "url": "https://flashpointarchive.org/",
+    "description": "Proyecto que conserva juegos y animaciones web, como los de Flash",
+    "category": "juegos",
+    "subcategory": "retro",
+    "tags": [
+      "app",
+      "online",
+      "open-source"
+    ],
     "status": "ok"
   },
   {
@@ -5360,6 +6141,17 @@
     "status": "ok"
   },
   {
+    "name": "Email is Easy",
+    "url": "https://e-mail.wtf/",
+    "description": "Cuestionario sobre qué direcciones de correo son válidas de verdad",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "ES-Alert Simulator",
     "url": "https://esalert-simulator.com/",
     "description": "Simulador de alertas ES-Alert de Protección Civil en Cataluña",
@@ -5387,6 +6179,17 @@
     "name": "Flight Atlas",
     "url": "https://flights.theojaffee.net/",
     "description": "Mapa interactivo para explorar rutas y datos de vuelos",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Flightradar24",
+    "url": "https://www.flightradar24.com/",
+    "description": "Mapa del tráfico aéreo mundial en tiempo real",
     "category": "curiosidades",
     "subcategory": "general",
     "tags": [
@@ -5450,6 +6253,64 @@
     "status": "ok"
   },
   {
+    "name": "iNaturalist",
+    "url": "https://www.inaturalist.org/",
+    "description": "Comunidad para registrar e identificar plantas y animales",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "KeepTrack",
+    "url": "https://keeptrack.space/",
+    "description": "Visor 3D de miles de satélites en tiempo real",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online",
+      "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Library of Babel",
+    "url": "https://libraryofbabel.info/",
+    "description": "La biblioteca infinita de Borges hecha web",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "MuscleWiki",
+    "url": "https://musclewiki.com/",
+    "description": "Mapa muscular interactivo con ejercicios para cada músculo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "español",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Radio Garden",
+    "url": "https://radio.garden/",
+    "description": "Escucha emisoras de todo el mundo girando un globo terráqueo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Ride a Bike Through New York",
     "url": "https://bikenyc.netlify.app/",
     "description": "Paseo virtual en bici por las calles de Manhattan",
@@ -5475,6 +6336,17 @@
     "name": "The History of Microsoft Flight Simulator",
     "url": "https://s-macke.github.io/FSHistory/",
     "description": "Recorrido visual por la evolución de Microsoft Flight Simulator",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "The Nicest Place",
+    "url": "https://thenicestplace.net/",
+    "description": "Una web de abrazos para los días malos",
     "category": "curiosidades",
     "subcategory": "general",
     "tags": [
@@ -5524,6 +6396,30 @@
     "tags": [
       "online",
       "open-source"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "what3words",
+    "url": "https://what3words.com/",
+    "description": "Identifica cada cuadrado de 3 metros del mundo con tres palabras",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Windy",
+    "url": "https://www.windy.com/",
+    "description": "Mapa animado del viento y el tiempo",
+    "category": "curiosidades",
+    "subcategory": "general",
+    "tags": [
+      "app",
+      "online"
     ],
     "status": "ok"
   }
