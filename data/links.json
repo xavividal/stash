@@ -9506,6 +9506,17 @@
     "status": "ok"
   },
   {
+    "name": "FL Studio",
+    "url": "https://www.image-line.com/",
+    "description": "DAW de Image-Line para componer, grabar y mezclar por patrones; de pago, con prueba gratuita",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
     "name": "Paketti",
     "url": "https://esaruoho.github.io/paketti-manual/",
     "description": "Manual de Paketti, conjunto de herramientas y scripts para Renoise",
@@ -9541,6 +9552,28 @@
     "category": "musica",
     "subcategory": "daw",
     "tags": [],
+    "status": "ok"
+  },
+  {
+    "name": "Reaper",
+    "url": "https://www.reaper.fm/",
+    "description": "DAW completo, ligero y muy personalizable; de pago, con 60 días de prueba",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "app"
+    ],
+    "status": "ok"
+  },
+  {
+    "name": "Renoise",
+    "url": "https://www.renoise.com/",
+    "description": "DAW basado en tracker para componer, grabar y editar por patrones",
+    "category": "musica",
+    "subcategory": "daw",
+    "tags": [
+      "app"
+    ],
     "status": "ok"
   },
   {
